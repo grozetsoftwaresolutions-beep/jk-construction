@@ -53,7 +53,7 @@ export function EstimationPageEditor({
   // 1. Page Header & Disclaimer
   const [pageTitle, setPageTitle] = useState(pageEntry?.data.title || 'House construction cost calculator');
   const [pageSummary, setPageSummary] = useState(
-    pageEntry?.data.summary || 'Plan your build floor by floor. Compare FM Builders packages and build an itemised estimate.',
+    pageEntry?.data.summary || 'Plan your build floor by floor. Compare JK Construction & Promoters packages and build an itemised estimate.',
   );
   const [disclaimer, setDisclaimer] = useState(initialCatalog.disclaimer);
 

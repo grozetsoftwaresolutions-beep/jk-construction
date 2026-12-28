@@ -1,9 +1,9 @@
 import styles from './whatsapp-float.module.css';
 
 const WHATSAPP_HREF =
-  'https://wa.me/919566305001?text=' +
+  'https://wa.me/919940850190?text=' +
   encodeURIComponent(
-    'Hello FM Builders, I would like to enquire about planning and constructing a project.',
+    'Hello JK Construction & Promoters, I would like to enquire about planning and constructing a project.',
   );
 
 export function WhatsappFloat() {
@@ -13,7 +13,7 @@ export function WhatsappFloat() {
       target="_blank"
       rel="noopener noreferrer"
       className={styles.floatBtn}
-      aria-label="Chat with FM Builders on WhatsApp"
+      aria-label="Chat with JK Construction & Promoters on WhatsApp"
       title="Chat on WhatsApp"
     >
       <svg viewBox="0 0 48 48" aria-hidden="true">

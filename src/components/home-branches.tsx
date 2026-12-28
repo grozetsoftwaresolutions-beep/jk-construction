@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { ExternalLink, MapPin } from 'lucide-react';
 import styles from './home-branches.module.css';
 
-const OFFICE_MAPS_URL = 'https://maps.app.goo.gl/6HMiHcu6WgWr7amp9';
+const OFFICE_MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=Keela+Salai+Main+Road+AJ+Complex+Thirubuvanam+612103+Thanjavur+Tamil+Nadu';
 
 export function HomeBranches() {
   return (
@@ -11,8 +11,8 @@ export function HomeBranches() {
         <div className={styles.header}>
           <div>
             <p className={styles.eyebrow}>Our Office</p>
-            <h2 id="home-branches-title">Visit FM Builders in Kumbakonam</h2>
-            <p>Meet our civil engineering team at our office in Kumbakonam.</p>
+            <h2 id="home-branches-title">Visit JK Construction &amp; Promoters in Thirubuvanam</h2>
+            <p>Meet our civil engineering team at our office in Thirubuvanam, Thanjavur Dt.</p>
           </div>
           <Link className="text-link" href="/contact">View contact options</Link>
         </div>
@@ -25,14 +25,14 @@ export function HomeBranches() {
                 <MapPin size={19} />
               </span>
             </div>
-            <h3>A.R.R. Road Office</h3>
+            <h3>Thirubuvanam Office</h3>
             <p className={styles.address}>
-              No. 76, A.R.R. Road (Opposite A.R.R. Wedding Hall / Mahal), Kumbakonam, Tamil Nadu
+              Keela Salai Main Road, AJ Complex 1st Floor, Thirubuvanam - 612103, Thanjavur Dt
             </p>
             <div className={styles.hours}>
-              <p><strong>Office working hours:</strong> Monday – Saturday, 10:00 AM – 8:30 PM</p>
-              <p><strong>Consulting time:</strong> 6:30 PM – 8:30 PM</p>
-              <p><strong>Site working hours:</strong> Monday – Saturday, 9:30 AM – 6:00 PM (Friday 12:30 PM – 3:00 PM Jumma hours)</p>
+              <p><strong>Phone:</strong> <a href="tel:+919940850190">+91 99408 50190</a> · <a href="tel:+919791384384">+91 97913 84384</a></p>
+              <p><strong>Email:</strong> <a href="mailto:jkconstructionpromoters@gmail.com">jkconstructionpromoters@gmail.com</a></p>
+              <p><strong>Motto:</strong> Your Satisfaction is Our Priority</p>
             </div>
             <div className={styles.actions}>
               <a
@@ -53,15 +53,16 @@ export function HomeBranches() {
             target="_blank"
             rel="noopener noreferrer"
             className={styles.mapCard}
-            aria-label="View on Google Maps — FM Builders A.R.R. Road office location"
+            aria-label="View on Google Maps — JK Construction & Promoters Thirubuvanam office location"
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/office-map-view.webp"
-              alt="Satellite top view of FM Builders A.R.R. Road office in Kumbakonam"
+              src="/images/jk-construction-logo.png"
+              alt="JK Construction & Promoters — Thirubuvanam, Thanjavur Dt"
               className={styles.mapImg}
-              width={900}
-              height={540}
+              width={512}
+              height={512}
+              style={{ objectFit: 'contain', background: '#ffffff', padding: '24px' }}
               loading="lazy"
               decoding="async"
             />

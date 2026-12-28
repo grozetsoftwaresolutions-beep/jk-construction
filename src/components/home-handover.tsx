@@ -3,7 +3,7 @@ import { Handshake, Settings, Truck } from 'lucide-react';
 import styles from './home-handover.module.css';
 
 const moments = [
-  { image: 'framed-gift', alt: 'A family and an FM Builders representative holding a framed gift at home' },
+  { image: 'framed-gift', alt: 'A family and a JK Construction & Promoters representative holding a framed gift at home' },
   { image: 'pink-wrapped-gift', alt: 'A group holding a pink wrapped gift at a home handover' },
 ];
 

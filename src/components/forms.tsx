@@ -53,7 +53,7 @@ export function LeadForm({source='contact',type='SERVICE',service,project,tier,r
     </div>
     <label>Project requirements (optional)<textarea name="notes" rows={4} maxLength={1800}/></label>
     <label hidden aria-hidden="true">Website<input tabIndex={-1} name="website" autoComplete="off"/></label>
-    <label className="check"><input type="checkbox" name="consent" value="yes" required/><span>I agree that FM Builders may use these details to respond to my request. Read the <Link href="/privacy">privacy notice</Link>.</span></label>
+    <label className="check"><input type="checkbox" name="consent" value="yes" required/><span>I agree that JK Construction &amp; Promoters may use these details to respond to my request. Read the <Link href="/privacy">privacy notice</Link>.</span></label>
     {type==='REFERRAL'&&<label className="check"><input type="checkbox" name="permission" value="yes" required/><span>The referred person gave me permission to share their contact information.</span></label>}{detail('permission')}
     <button className="button" disabled={pending}>{pending?'Sending…':'Send enquiry'}</button>
   </form>;
@@ -83,7 +83,7 @@ export function ApplicationForm({job,enabled}:{job:string;enabled:boolean}) {
     <label>Relevant experience (optional)<input name="experience" maxLength={100}/></label>
     <label>Notes (optional)<textarea name="notes" maxLength={1500}/></label>
     <label>Resume as PDF (up to 5 MB)<input name="resume" type="file" accept="application/pdf,.pdf" required/></label>
-    <label className="check"><input type="checkbox" name="consent" value="yes" required/><span>I agree that FM Builders may use my details and resume for recruitment. See <Link href="/privacy">privacy</Link>.</span></label>
+    <label className="check"><input type="checkbox" name="consent" value="yes" required/><span>I agree that JK Construction &amp; Promoters may use my details and resume for recruitment. See <Link href="/privacy">privacy</Link>.</span></label>
     <button className="button" disabled={pending}>{pending?'Submitting…':'Submit application'}</button>
   </form>}</div>;
 }

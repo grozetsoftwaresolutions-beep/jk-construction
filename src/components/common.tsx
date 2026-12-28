@@ -15,23 +15,23 @@ export function Brand({title,tagline,logo,fullLogo=false}:{title:string;tagline:
   const taglineText=tagline&&<span className="brand-tagline">{tagline}</span>;
   if (!logo && fullLogo) {
     return <Link className="brand brand-lockup" href="/">
-      <Image src={brochureLogo} alt={title} width={98} height={92} unoptimized/>
+      <Image src={brochureLogo} alt={title} width={96} height={96} unoptimized/>
       {taglineText}
     </Link>;
   }
   return <Link className="brand" href="/">
     {logo?<Asset image={logo} alt="" className="brand-logo" sizes="54px"/>:
-      <Image className="brand-symbol" src={brochureSymbol} alt="" width={60} height={48} unoptimized loading="eager"/>}
+      <Image className="brand-symbol" src={brochureSymbol} alt="" width={54} height={54} unoptimized loading="eager"/>}
     <span className="brand-text"><span>{title}</span>{taglineText}</span>
   </Link>;
 }
 export const DEFAULT_TICKER_HIGHLIGHTS = [
-  'Packages starting from ₹2,500 / sq.ft (Ground) & ₹2,200 / sq.ft (1st–3rd floors)',
-  '220+ Projects Delivered across Kumbakonam & Delta District',
-  '187,000+ Sq.ft Completed',
-  'Six Months Maintenance-Free Support after Handover',
-  'Premium Package at ₹3,000 / sq.ft with UltraTech, Tata Tiscon & Jaquar',
-  'In-House Civil Engineering & QA/QC Supervision led by Er. S. A. Farith Ahamed',
+  'JK Construction & Promoters — Your Dream... Our Construction...',
+  'Residential & Commercial Construction · Interior Design · Planning & Design · Real Estate Solutions',
+  'Your Satisfaction is Our Priority — Quality Assurance · On-Time Delivery · Transparent Process · Dedicated Support',
+  'Call us: +91 99408 50190 | +91 97913 84384',
+  'Keela Salai Main Road, AJ Complex 1st Floor, Thirubuvanam - 612103, Thanjavur Dt',
+  'In-House Civil Engineering & Supervision led by Er. Abdur Rahman',
 ];
 
 export async function Header() {
@@ -39,7 +39,7 @@ export async function Header() {
   const [logo]=await publicImages(c.logo?[c.logo]:[]);
   const items=c.bannerItems.length?c.bannerItems:DEFAULT_TICKER_HIGHLIGHTS;
   return <header className="header">
-    <div className="top-ticker" aria-label="FM Builders highlights">
+    <div className="top-ticker" aria-label="JK Construction & Promoters highlights">
       <div className="top-ticker-track">
         {[0,1].map(copy=><ul key={copy} className="top-ticker-list" aria-hidden={copy===1||undefined}>
           {items.map((item,idx)=><li key={`${item}-${idx}`}><span className="top-ticker-dot" aria-hidden="true">◆</span>{item}</li>)}
@@ -53,6 +53,7 @@ export async function Channels() {
   const c=await company();
   return <ul className="contact-links">
     {c.phone&&<li><a href={'tel:'+c.phone}><Phone size={16}/>{c.phone}</a></li>}
+    {(!c.phone||c.phone==='+919940850190')&&<li><a href="tel:+919791384384"><Phone size={16}/>+91 97913 84384</a></li>}
     {c.email&&<li><a href={'mailto:'+c.email}><Mail size={16}/>{c.email}</a></li>}
     {c.whatsapp&&<li><a href={'https://wa.me/'+c.whatsapp.slice(1)}><MessageCircle size={16}/>WhatsApp</a></li>}
     {c.instagram&&<li><a href={c.instagram} className="channel-instagram"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><defs><radialGradient id="ig-channel-grad" cx="30%" cy="107%" r="150%"><stop offset="0%" stopColor="#fdf497"/><stop offset="5%" stopColor="#fdf497"/><stop offset="45%" stopColor="#fd5949"/><stop offset="60%" stopColor="#d6249f"/><stop offset="90%" stopColor="#285AEB"/></radialGradient></defs><rect width="24" height="24" rx="5.5" fill="url(#ig-channel-grad)"/><rect x="4.2" y="4.2" width="15.6" height="15.6" rx="4.5" fill="none" stroke="#fff" strokeWidth="1.8"/><circle cx="12" cy="12" r="3.6" fill="none" stroke="#fff" strokeWidth="1.8"/><circle cx="16.8" cy="7.2" r="1.15" fill="#fff"/></svg>Instagram</a></li>}
@@ -65,7 +66,7 @@ export async function Footer() {
   const [[logo],jv,referral]=await Promise.all([publicImages(c.logo?[c.logo]:[]),c.jv?entry('page','joint-venture'):null,c.referral?entry('page','referral'):null]);
   return <footer className="footer"><div className="wrap footer-grid">
     <div><Brand title={c.title} tagline={c.tagline} logo={logo} fullLogo/><p>{c.address||c.locality}</p><Channels/></div>
-    <div><h2>Explore</h2><Link href="/about">About FM Builders</Link><Link href="/projects">Projects</Link><Link href="/careers">Careers</Link></div>
+    <div><h2>Explore</h2><Link href="/about">About JK Construction &amp; Promoters</Link><Link href="/projects">Projects</Link><Link href="/careers">Careers</Link></div>
     <div><h2>Plan your build</h2><Link href="/services">Construction services</Link><Link href="/pricing">Compare packages</Link><Link href="/cost-calculator">Cost calculator</Link><Link href="/service-areas">Service areas</Link></div>
     <div><h2>Get in touch</h2><Link href="/contact">{c.quoteLabel}</Link>{jv&&<Link href="/joint-venture">Joint venture</Link>}{referral&&<Link href="/referral">Referral</Link>}<Link href="/privacy">Privacy</Link><Link href="/terms">Terms</Link><Link href="/estimate-disclaimer">Estimate disclaimer</Link></div>
     <div className="footer-bottom">

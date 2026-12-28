@@ -6,5 +6,5 @@ export const legalPaths = ['privacy','terms','estimate-disclaimer'] as const;
 export const corePaths = [...primary.map(p=>p[1]),'/cost-calculator','/pricing/residential','/pricing/design','/service-areas'];
 export const mediaSrc = (id:string,w=768) => '/api/media/'+id+'/'+w;
 
-export const brochureLogo='/images/fm-builders-logo.svg';
-export const brochureSymbol='/images/fm-builders-symbol.svg';
+export const brochureLogo='/images/jk-construction-logo.png';
+export const brochureSymbol='/images/jk-construction-logo.png';

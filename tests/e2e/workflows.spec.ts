@@ -26,7 +26,7 @@ test('owner publishes rates, keeps the original estimate, and controls access',a
   await page.getByLabel('Email').fill(process.env.FM_TEST_OWNER||'owner@example.test');
   await page.getByLabel('Password').fill(process.env.FM_TEST_PASSWORD||'local-fixture-only-previously-unused');
   await page.getByRole('button',{name:'Sign in'}).click();
-  await expect(page.getByRole('heading',{name:'FM Builders workspace'})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'JK Construction & Promoters workspace'})).toBeVisible();
   await page.getByRole('link',{name:'Construction Calculator Rates'}).click();
   await expect(page.getByRole('heading',{level:1})).toHaveText('Construction Calculator Rates');
   const owner=page.request;
@@ -193,7 +193,7 @@ test('owner publishes rates, keeps the original estimate, and controls access',a
   expect(draft.searchParams.get('text')).toBe([
     '*Free construction estimate request*',
     '',
-    "Hello FM Builders, I'd like a free estimate for my construction project.",
+    "Hello JK Construction & Promoters, I'd like a free estimate for my construction project.",
     '',
     'Name: Fixture Customer',
     'Phone: +919876543210',
@@ -221,10 +221,10 @@ test('homeowner videos play and reflect admin publishing',async({page,request})=
   await page.goto('/');
   await expect(stories.getByRole('listitem')).toHaveCount(5);
   await expect(stories.getByRole('link',{name:'Watch on YouTube'}).first()).toHaveAttribute('href',/youtube\.com/);
-  await expect(stories.getByRole('link',{name:'Watch on Instagram'})).toHaveAttribute('href','https://www.instagram.com/reel/Db5yXWNvr3O/?knvt=OWtrdmFtdDYyOXJz');
+  await expect(stories.getByRole('link',{name:'Watch on Instagram'})).toHaveAttribute('href','https://www.instagram.com/jk_construction_promoters?gwpx=MWdhZjRnb3Z2OXY5ZA==');
   await expect(stories.getByRole('link',{name:'Watch on Facebook'})).toHaveAttribute('href','https://www.facebook.com/share/v/1AJeA1URiU/');
-  await stories.getByRole('button',{name:'Play FM Builders project showcase'}).click();
-  await expect(page.getByRole('dialog',{name:'FM Builders project showcase'})).toBeVisible();
+  await stories.getByRole('button',{name:'Play JK Construction & Promoters project showcase'}).click();
+  await expect(page.getByRole('dialog',{name:'JK Construction & Promoters project showcase'})).toBeVisible();
   await expect.poll(()=>stories.locator('video').evaluate((video:HTMLVideoElement)=>video.currentTime)).toBeGreaterThan(0);
   await page.keyboard.press('Escape');
   await expect(stories.locator('video')).toHaveCount(0);
@@ -233,7 +233,7 @@ test('homeowner videos play and reflect admin publishing',async({page,request})=
   await page.getByLabel('Email').fill(process.env.FM_TEST_OWNER||'owner@example.test');
   await page.getByLabel('Password').fill(process.env.FM_TEST_PASSWORD||'local-fixture-only-previously-unused');
   await page.getByRole('button',{name:'Sign in'}).click();
-  await expect(page.getByRole('heading',{name:'FM Builders workspace'})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'JK Construction & Promoters workspace'})).toBeVisible();
   await page.goto('/admin/content/testimonial/new');
   await expect(page.getByLabel('Homeowner video HTTPS link (optional)')).toBeVisible();
 
@@ -259,7 +259,7 @@ test('owner can edit extras, remove extras and change package rates',async({page
   await page.getByLabel('Email').fill(process.env.FM_TEST_OWNER||'owner@example.test');
   await page.getByLabel('Password').fill(process.env.FM_TEST_PASSWORD||'local-fixture-only-previously-unused');
   await page.getByRole('button',{name:'Sign in'}).click();
-  await expect(page.getByRole('heading',{name:'FM Builders workspace'})).toBeVisible();
+  await expect(page.getByRole('heading',{name:'JK Construction & Promoters workspace'})).toBeVisible();
   const draft=await isAccepted(await send(page.request,rates,{
     family:'residential',action:'save',config:residentialPlanningRates,
     effective:new Date(Date.now()-3000).toISOString(),

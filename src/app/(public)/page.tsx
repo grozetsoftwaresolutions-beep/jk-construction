@@ -38,16 +38,16 @@ const processPhotos = [
 export async function generateMetadata():Promise<Metadata>{
   const [c,home]=await Promise.all([company(),entry('page','home')]);
   const title=home?.published.seoTitle||c.title+' | Construction & Civil Engineering in '+c.locality;
-  const description=home?.published.seoDescription||'FM Builders — Trusted civil engineering, architectural planning, and residential & commercial construction in Kumbakonam and the '+c.region+'.';
+  const description=home?.published.seoDescription||'JK Construction & Promoters — Trusted residential & commercial construction, interior design, planning & design, and real estate solutions in Thirubuvanam, '+c.region+'.';
   return {
     title:{absolute:title},
     description,
-    keywords:['FM Builders','fmbuilders','Kumbakonam construction','construction in Kumbakonam','building contractors in Kumbakonam','civil engineers Kumbakonam','house construction Kumbakonam'],
+    keywords:['JK Construction & Promoters','JK Construction','jkconstructionpromoters','Thirubuvanam construction','construction in Thirubuvanam','building contractors in Thanjavur','civil engineers Thirubuvanam','house construction Thirubuvanam','real estate solutions Thirubuvanam'],
     alternates:{canonical:absolute('/')},
     openGraph:{
       title,
       description,
-      siteName:'FM Builders',
+      siteName:'JK Construction & Promoters',
       locale:'en_IN',
       type:'website',
       url:absolute('/'),
@@ -63,22 +63,23 @@ export default async function Home() {
   const cards=services.slice(0,8).map(service=>{const edit=managed.find(item=>item.slug===service.slug)?.published;return edit?{...service,title:edit.title,summary:edit.summary||service.summary}:service;});
   const questions=faqs.filter(f=>!f.published.contexts.length||f.published.contexts.includes('home')).map(f=>[f.published.title,f.published.summary] as const);
   return <>
-    <Structured data={{'@type':'WebSite',name:c.title||'FM Builders',alternateName:['fmbuilders','FM Builders Kumbakonam'],url:absolute('/')}}/>
+    <Structured data={{'@type':'WebSite',name:c.title||'JK Construction & Promoters',alternateName:['JK Construction','JK Construction & Promoters Thirubuvanam'],url:absolute('/')}}/>
     <Structured data={{
       '@type':'GeneralContractor',
-      name:c.title||'FM Builders',
+      name:c.title||'JK Construction & Promoters',
       url:absolute('/'),
-      description:c.tagline||'Civil engineering, building design and construction across Kumbakonam and the Delta District.',
-      telephone:c.phone||'+91 95663 05001',
-      email:c.email||'fmbuilderskumbakonam@gmail.com',
+      description:c.tagline||'Your Dream... Our Construction... Residential & commercial construction, interior design, planning & design, and real estate solutions in Thirubuvanam, Thanjavur Dt.',
+      telephone:c.phone||'+91 99408 50190',
+      email:c.email||'jkconstructionpromoters@gmail.com',
       address:{
         '@type':'PostalAddress',
-        streetAddress:c.address||'No. 76, A.R.R. Road (Opposite A.R.R. Wedding Hall / Mahal)',
-        addressLocality:c.locality||'Kumbakonam',
+        streetAddress:c.address||'Keela Salai Main Road, AJ Complex 1st Floor',
+        addressLocality:c.locality||'Thirubuvanam',
         addressRegion:'Tamil Nadu',
+        postalCode:'612103',
         addressCountry:'IN',
       },
-      areaServed:['Kumbakonam','Thanjavur','Mayiladuthurai','Tiruvarur','Delta District','Tamil Nadu'],
+      areaServed:['Thirubuvanam','Kumbakonam','Thanjavur','Mayiladuthurai','Tiruvarur','Delta District','Tamil Nadu'],
       openingHoursSpecification:[{
         '@type':'OpeningHoursSpecification',
         dayOfWeek:['Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],
@@ -109,7 +110,7 @@ export default async function Home() {
         <div className="quick-estimate-card">
           <h2 id="quick-estimate-title">Get a free estimate</h2>
           <p>Share your project details for a no-obligation estimate.</p>
-          <WhatsAppEstimate recipient={c.whatsapp||c.phone||'+919566305001'} company={c.title}/>
+          <WhatsAppEstimate recipient={c.whatsapp||c.phone||'+919940850190'} company={c.title}/>
         </div>
       </div>
     </section>
@@ -120,7 +121,7 @@ export default async function Home() {
         <h2 id="home-about-title">Building homes with <em>a clear plan.</em></h2>
         <div className={aboutStyles.grid}>
           <div className={aboutStyles.copy}>
-            <p>We’re a civil engineering and construction firm based in <strong>Kumbakonam</strong>, working with house owners across the Delta District. We help you make the decisions that shape your home, from the layout and first estimate to the work on site.</p>
+            <p>We’re a civil engineering and construction firm based in <strong>Thirubuvanam, Thanjavur Dt</strong>, working with house owners across the Delta District. We help you make the decisions that shape your home, from the layout and first estimate to the work on site.</p>
             <p>Our team handles planning, structural design, approval support and construction. We agree on the scope with you, keep you informed as work progresses, and review the finished details together at handover.</p>
             <p>With <strong>220+ projects</strong> and <strong>180,000 sq. ft. completed</strong>, we carry that approach through to aftercare. Our brochure outlines six months of maintenance after completion, with the scope confirmed for your project.</p>
           </div>
@@ -153,7 +154,7 @@ export default async function Home() {
       </div>
       <ol className="timeline">{process.map(([title,text])=><li key={title}><div><h3>{title}</h3><p>{text}</p></div></li>)}</ol>
     </div></section>
-    <section className="section"><div className="wrap"><Blocks item={home}/><div className="section-title"><div><p className="eyebrow">Why FM Builders</p><h2>Engineering with your brief in mind.</h2></div><Link href="/about" className="text-link">Meet the team</Link></div>
+    <section className="section"><div className="wrap"><Blocks item={home}/><div className="section-title"><div><p className="eyebrow">Why JK Construction &amp; Promoters</p><h2>Your satisfaction is our priority.</h2></div><Link href="/about" className="text-link">Meet the team</Link></div>
       <ReasonCards showPhotos/>
     </div></section>
     <HomeSocial

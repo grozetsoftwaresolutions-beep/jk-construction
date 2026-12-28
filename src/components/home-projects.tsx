@@ -26,7 +26,7 @@ export async function HomeProjects({projects}:{projects:Entry[]}) {
       <header className={styles.header}>
         <div>
           <h2 id="home-projects-title">Our construction <em>projects</em></h2>
-          <p>{projects.length?'Explore FM Builders’ work across the Delta District.':'Explore design illustrations for homes in the Delta District.'}</p>
+          <p>{projects.length?'Explore JK Construction & Promoters’ work across Thanjavur and the Delta District.':'Explore design illustrations for homes in Thanjavur and the Delta District.'}</p>
         </div>
         <div className={styles.total}><strong>220+</strong><span>Projects</span></div>
       </header>

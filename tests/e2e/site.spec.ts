@@ -16,7 +16,7 @@ test('public routes, optional feature gates and correct quote fallback',async({p
   for(const path of ['/','/about','/services','/services/structural-design','/services/commercial-construction','/pricing','/pricing/design','/pricing/residential','/cost-calculator','/projects','/careers','/contact','/service-areas','/privacy','/terms','/estimate-disclaimer']){
     const response=await request.get(path);
     expect(response.status(),path).toBe(200);
-    expect(await response.text(),path).toContain('FM Builders');
+    expect(await response.text(),path).toContain('JK Construction &amp; Promoters');
   }
   for(const path of ['/joint-venture','/referral','/pricing/commercial','/projects/unpublished','/blog','/blog/no-post']){
     expect((await request.get(path)).status(),path).toBe(404);
@@ -80,7 +80,7 @@ test('loads the brochure branding and distinct hero art on desktop and mobile',a
   await hero.evaluate((img:HTMLImageElement)=>img.decode());
   await expect.poll(current).toContain('home-panorama-hero');
   await logo.evaluate((img:HTMLImageElement)=>img.decode());
-  await expect(logo).toHaveAttribute('src','/images/fm-builders-symbol.svg');
+  await expect(logo).toHaveAttribute('src','/images/jk-construction-logo.png');
   await loadGallery(page);
   await checkEstimatePhoto();
   await page.evaluate(()=>window.scrollTo(0,0));
@@ -98,7 +98,7 @@ test('loads the brochure branding and distinct hero art on desktop and mobile',a
 test('About shows the restored founder portrait, brochure roles and construction scenes',async({page})=>{
   await page.setViewportSize({width:1440,height:1000});
   await page.goto('/about');
-  const portrait=page.getByRole('img',{name:'Er. S. A. Farith Ahamed'});
+  const portrait=page.getByRole('img',{name:'Er. Abdur Rahman'});
   await portrait.scrollIntoViewIfNeeded();
   await portrait.evaluate((img:HTMLImageElement)=>img.decode());
   await expect(portrait).toHaveAttribute('src',/founder-portrait/);

@@ -108,7 +108,7 @@ export function ContentEditor({kind,entry,initial,canPublish,categories,assets}:
         fd.append('file',file);
         fd.append('alt',alt);
         fd.append('caption',alt);
-        fd.append('rights','FM Builders project photo');
+        fd.append('rights','JK Construction & Promoters project photo');
         const up=await fetch('/api/admin/upload',{method:'POST',body:fd});
         const upData=await up.json().catch(()=>({}));
         if(!up.ok||!upData.id){setPhotoErr(true);setPhotoMsg(upData.error||'Photo upload failed.');return;}
@@ -135,7 +135,7 @@ export function ContentEditor({kind,entry,initial,canPublish,categories,assets}:
       form.append('file',file);
       form.append('alt',(photoAlt||value.title||'Project photo').trim().slice(0,180));
       form.append('caption',(value.summary||value.title||'Project photo').trim().slice(0,300)||'Project photo');
-      form.append('rights','FM Builders owned project photo');
+      form.append('rights','JK Construction & Promoters owned project photo');
       const res=await fetch('/api/admin/upload',{method:'POST',body:form});
       const upData=(await res.json().catch(()=>({}))) as {id?:string;error?:string};
       if(!res.ok||!upData.id){setPhotoErr(true);setPhotoMsg(upData.error||'Could not upload replacement photo.');return;}

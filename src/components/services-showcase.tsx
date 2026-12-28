@@ -63,6 +63,10 @@ export const servicePhotos: Record<string, { src: string; alt: string }> = {
     src: '/images/services/sustainable-construction.webp',
     alt: 'Rooftop solar panels integrated on a residential house',
   },
+  'real-estate-solutions': {
+    src: '/images/free-estimate-house.webp',
+    alt: 'Residential property and real estate solutions by JK Construction & Promoters',
+  },
 };
 
 const groupMeta: Record<string, { id: string; eyebrow: string; intro: string }> = {
@@ -128,7 +132,7 @@ export function ServicesShowcase({
         const groupItems = items.filter((s) => s.group === group);
         const baseMeta = groupMeta[group] ?? {
           id: group.toLowerCase().replace(/[^a-z0-9]+/g, '-'),
-          eyebrow: 'FM Builders Services',
+          eyebrow: 'JK Construction & Promoters Services',
           intro: '',
         };
         const override = categoryOverrides?.[group];

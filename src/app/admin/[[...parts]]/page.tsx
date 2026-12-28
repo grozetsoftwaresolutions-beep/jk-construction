@@ -51,7 +51,7 @@ async function Dashboard({user}:{user:Actor}){
     owner?sql`SELECT count(*) FILTER(WHERE state='DEAD')::int AS dead,count(*) FILTER(WHERE state='QUEUED')::int AS queued FROM outbox`:[],
     owner?activeRate('residential'):null,
   ]);
-  return <><Heading title="FM Builders workspace" summary="Manage approved website content, enquiries and estimate rates."/>
+  return <><Heading title="JK Construction & Promoters workspace" summary="Manage approved website content, enquiries and estimate rates."/>
     <div className="metrics">{permits(user.role,'leads')&&<div><small>New enquiries</small><strong>{leads.find(l=>l.status==='NEW')?.total??0}</strong></div>}{permits(user.role,'jobs')&&<div><small>New applications</small><strong>{apps[0]?.total??0}</strong></div>}
       {owner&&<div><small>Residential rates</small><strong>{active?'Published':'Awaiting approval'}</strong></div>}</div>
     {Boolean(leads.length)&&<div className="panel"><h2>Enquiries by status</h2><ul>{leads.map(row=><li key={row.status}>{label(row.status)} · {row.total}</li>)}</ul></div>}
@@ -386,7 +386,7 @@ export default async function Admin({params,searchParams}:{params:Promise<{parts
   if((section==='login'||section==='accept-invite')&&!sub) {
     if(section==='login'&&await actor())redirect('/admin');
     const invite=section==='accept-invite';
-    return <main id="main" className="login grid-paper"><div className="panel"><Link href="/">FM Builders</Link><Heading title={invite?'Activate admin account':'Admin sign in'}/><AccountForm invite={invite} available={hasDb()}/></div></main>;
+    return <main id="main" className="login grid-paper"><div className="panel"><Link href="/">JK Construction &amp; Promoters</Link><Heading title={invite?'Activate admin account':'Admin sign in'}/><AccountForm invite={invite} available={hasDb()}/></div></main>;
   }
   const user=await actor();
   if(!user)redirect('/admin/login');
@@ -434,5 +434,5 @@ export default async function Admin({params,searchParams}:{params:Promise<{parts
     }
     return <Link href={href} key={href} data-active={currentPath===href?'true':undefined}><Icon size={17}/>{title}</Link>;
   })}</nav>;
-  return <div className="admin-frame"><aside className="admin-sidebar"><Link className="admin-brand" href="/admin">FM Builders</Link><p>{label(user.role)}</p><div className="desktop-admin-nav">{navigation}</div><details className="mobile-admin-nav"><summary>Workspace navigation</summary>{navigation}</details><Link href="/">View website</Link><Logout/></aside><main id="main" className="admin-main">{body}</main></div>;
+  return <div className="admin-frame"><aside className="admin-sidebar"><Link className="admin-brand" href="/admin">JK Construction &amp; Promoters</Link><p>{label(user.role)}</p><div className="desktop-admin-nav">{navigation}</div><details className="mobile-admin-nav"><summary>Workspace navigation</summary>{navigation}</details><Link href="/">View website</Link><Logout/></aside><main id="main" className="admin-main">{body}</main></div>;
 }

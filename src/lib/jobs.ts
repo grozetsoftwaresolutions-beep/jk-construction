@@ -11,7 +11,7 @@ async function sendNotification(event:{id:string;lead_id:string}) {
   if (!key||!from||!to)throw new Error('Notification provider settings are missing');
   const response=await fetch('https://api.resend.com/emails',{
     method:'POST',headers:{Authorization:'Bearer '+key,'Content-Type':'application/json','Idempotency-Key':'fm-lead-'+event.id},
-    body:JSON.stringify({from,to:[to],subject:'New FM Builders enquiry',text:'A new enquiry is available in the private workspace. '+new URL('/admin/enquiries/'+event.lead_id,origin()).href}),
+    body:JSON.stringify({from,to:[to],subject:'New JK Construction & Promoters enquiry',text:'A new enquiry is available in the private workspace. '+new URL('/admin/enquiries/'+event.lead_id,origin()).href}),
     signal:AbortSignal.timeout(10000),
   });
   if(!response.ok)throw new Error('Notification provider refused the request');

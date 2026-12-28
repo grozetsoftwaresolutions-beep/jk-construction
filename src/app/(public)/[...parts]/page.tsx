@@ -35,15 +35,15 @@ import {homeownerStoryVideos} from '@/lib/homeowner-videos';
 type Query=Record<string,string|string[]|undefined>;
 type Props={params:Promise<{parts:string[]}>;searchParams:Promise<Query>};
 const baseTitles:Record<string,string>={
-  about:'About FM Builders', services:'Construction services', pricing:'Construction packages',
+  about:'About JK Construction & Promoters', services:'Construction services', pricing:'Construction packages',
   'cost-calculator':'Construction cost calculator',projects:'Projects',careers:'Careers',
-  contact:'Contact FM Builders','service-areas':'Service areas','joint-venture':'Joint venture',referral:'Project referral',
+  contact:'Contact JK Construction & Promoters','service-areas':'Service areas','joint-venture':'Joint venture',referral:'Project referral',
   privacy:'Privacy notice',terms:'Website terms','estimate-disclaimer':'Estimate disclaimer',
 };
 const directories={
-  projects:{kind:'project',summary:'Explore FM Builders projects by construction status or type.'},
-  careers:{kind:'job',summary:'Explore open roles at FM Builders.'},
-  'service-areas':{kind:'area',summary:'Construction and consulting from our base in Kumbakonam.'},
+  projects:{kind:'project',summary:'Explore JK Construction & Promoters projects by construction status or type.'},
+  careers:{kind:'job',summary:'Explore open roles at JK Construction & Promoters.'},
+  'service-areas':{kind:'area',summary:'Construction and consulting from our base in Thirubuvanam, Thanjavur Dt.'},
 } as const;
 type Directory=keyof typeof directories;
 const directoryStories:Record<Directory,PhotoStory>={projects:'projects',careers:'careers','service-areas':'areas'};
@@ -101,7 +101,7 @@ async function DirectoryList({root,query}:{root:Directory;query:Query}) {
       <ConstructionPhotos story={directoryStories[root]}/></>;
   }
   return <><PageLead className={root==='careers'?'careers-page-lead':undefined} title={pageEntry?.published.title||baseTitles[root]} summary={pageEntry?.published.summary||def.summary}/><section className="section"><div className="wrap">
-    {items.length?<EntryCards items={items} base={'/'+root}/>:locationFallback?<div className="panel"><h2>{c.locality}</h2><p>Contact FM Builders to discuss a site in the {c.region}.</p>{c.areas.length>0&&<ul>{c.areas.map(a=><li key={a}>{a}</li>)}</ul>}<Link className="text-link" href="/contact">{c.quoteLabel}</Link></div>:
+    {items.length?<EntryCards items={items} base={'/'+root}/>:locationFallback?<div className="panel"><h2>{c.locality}</h2><p>Contact JK Construction &amp; Promoters to discuss a site in the {c.region}.</p>{c.areas.length>0&&<ul>{c.areas.map(a=><li key={a}>{a}</li>)}</ul>}<Link className="text-link" href="/contact">{c.quoteLabel}</Link></div>:
       <Empty><h2>{page>1||filters.size?'No matching results':root==='careers'?'No open roles at the moment':'No articles published yet'}</h2>
       <p>{root==='careers'?'Check this page for future vacancies.':'Browse our services and planning options.'}</p><Link className="text-link" href="/services">Explore services</Link></Empty>}
     {(page>1||next.length>0)&&<nav className="actions" aria-label="Pagination">{page>1&&<Link href={pageUrl(page-1)}>Previous page</Link>}<span>Page {page}</span>{next.length>0&&<Link href={pageUrl(page+1)}>Next page</Link>}</nav>}
@@ -159,7 +159,7 @@ async function About() {
     ?c.memberships.map(name=>[name,'',affiliationLogos.get(name.trim().toLowerCase())] as const)
     :founderAffiliations;
   return <>
-    <PageLead className="about-page-lead" title={item?.published.title||'About FM Builders'} summary={item?.published.summary||'A civil engineering and construction firm based in Kumbakonam, serving clients across the Delta District.'}/>
+    <PageLead className="about-page-lead" title={item?.published.title||'About JK Construction & Promoters'} summary={item?.published.summary||'A civil engineering and construction firm based in Thirubuvanam, Thanjavur Dt, serving clients across the Delta District.'}/>
     <section className="section founder-section">
       <div className="wrap founder-grid">
         {portrait?<Asset image={portrait} className="founder-photo" sizes="(max-width: 740px) 88vw, 34vw" showCaption/>:
@@ -170,7 +170,7 @@ async function About() {
         <div className="founder-copy">
           <p className="eyebrow">Founder</p>
           <h2>{c.founder}</h2>
-          <p>Farith Ahamed brings experience in civil engineering, site quality assurance and project delivery in India and the UAE to the work he leads at FM Builders.</p>
+          <p>{c.founder} leads civil engineering, planning, construction execution, and real estate solutions at JK Construction &amp; Promoters in Thirubuvanam, Thanjavur Dt.</p>
           <ol className="founder-timeline">
             {founderTimeline.map(([title,description])=><li key={title}><h3>{title}</h3><p>{description}</p></li>)}
           </ol>
@@ -181,7 +181,7 @@ async function About() {
       <div className="wrap">
         <div className="about-overview-row">
           <div className="about-overview"><h2>Planning, engineering and construction</h2>
-            <p>FM Builders coordinates architectural planning, elevation design, estimates, building approval support and structural design. Clients can choose a total contract, a labour contract or civil engineering consultancy according to what the project needs.</p>
+            <p>JK Construction &amp; Promoters coordinates residential construction, commercial construction, interior design, planning &amp; design, and real estate solutions tailored to each client’s site, scope and budget.</p>
             <p>{c.experience||'The company brochure cites 10 years of experience. It describes a focus on reliable work, clear communication and construction tailored to each client’s site, scope and budget.'}</p>
             <Blocks item={item}/>
           </div>
@@ -209,14 +209,14 @@ async function About() {
     </div></section>
     <section className="section section-sky about-office-section" aria-labelledby="about-office-title"><div className="wrap">
       <p className="eyebrow">Our office</p>
-      <h2 id="about-office-title">Inside our Kumbakonam studio &amp; office</h2>
+      <h2 id="about-office-title">Inside our Thirubuvanam studio &amp; office</h2>
       <div className="about-office-grid">
         <figure className="about-office-photo">
-          <Image src="/images/office-interior-1.webp" alt="FM Builders Kumbakonam office reception and client lounge"
+          <Image src="/images/office-interior-1.webp" alt="JK Construction & Promoters Thirubuvanam office reception and client lounge"
             width={1448} height={1086} sizes="(max-width: 720px) 46vw, 45vw"/>
         </figure>
         <figure className="about-office-photo">
-          <Image src="/images/office-interior-2.webp" alt="FM Builders Kumbakonam office reception desk and awards showcase"
+          <Image src="/images/office-interior-2.webp" alt="JK Construction & Promoters Thirubuvanam office reception desk and showcase"
             width={1280} height={960} sizes="(max-width: 720px) 46vw, 45vw"/>
         </figure>
       </div>
@@ -248,7 +248,7 @@ async function ServicePage({slug}:{slug?:string}) {
       inputs:'Site location, built-up area, and scope requirements.',
       process:'Consultation, technical planning, and supervised execution.',
       question:'How do we get started?',
-      answer:row.published.blocks[0]?.body||'Contact FM Builders to discuss scope, schedule, and site requirements.',
+      answer:row.published.blocks[0]?.body||'Contact JK Construction & Promoters to discuss scope, schedule, and site requirements.',
       coverSrc:cover,
     };
   });
@@ -291,10 +291,11 @@ async function Contact({query}:{query:Query}) {
   const [c,item]=await Promise.all([company(),entry('page','contact')]);
   const service=services.find(s=>s.slug===read(query,'service'));
   const project=read(query,'project')?await entry('project',read(query,'project')):null;
-  const directPhone=c.phone||'+91 95663 05001';
-  const directEmail=c.email||'fmbuilderskumbakonam@gmail.com';
+  const directPhone=c.phone||'+91 99408 50190';
+  const secondaryPhone='+91 97913 84384';
+  const directEmail=c.email||'jkconstructionpromoters@gmail.com';
   return <><PageLead className="contact-page-lead" title={item?.published.title||baseTitles.contact} summary={item?.published.summary||'Tell us what you’re planning and where the work will take place.'}/>
-    <section className="section" style={{paddingBlock:'28px 44px'}}><div className="wrap contact-grid"><div className="contact-side-stack"><aside className="panel contact-info-card"><div className="contact-office-top"><span className="contact-office-tag">Our Office</span><span className="contact-office-pin" aria-hidden="true"><MapPin size={17}/></span></div><h2>A.R.R. Road Office</h2><p className="contact-office-address">{c.address||'No. 76, A.R.R. Road (Opposite A.R.R. Wedding Hall / Mahal), Kumbakonam, Tamil Nadu'}</p><div className="contact-office-actions"><a href={c.map||'https://maps.app.goo.gl/6HMiHcu6WgWr7amp9'} target="_blank" rel="noopener noreferrer" className="contact-location-btn"><MapPin size={15} aria-hidden="true"/><span>Open location</span><ExternalLink size={14} aria-hidden="true"/></a></div><div className="contact-office-hours"><p><strong>Office working hours:</strong> Monday – Saturday, 10:00 AM – 8:30 PM</p><p><strong>Consulting time:</strong> 6:30 PM – 8:30 PM</p><p><strong>Site working hours:</strong> Monday – Saturday, 9:30 AM – 6:00 PM (Friday 12:30 PM – 3:00 PM Jumma hours)</p></div><Blocks item={item}/></aside><aside className="panel contact-direct-card"><h3>Direct contact</h3><ul className="contact-direct-list"><li><a href={'tel:'+directPhone.replace(/\s+/g,'')} className="contact-call-btn"><Phone size={15} aria-hidden="true"/><span>Call {directPhone}</span></a></li><li><a href={'mailto:'+directEmail}><Mail size={15} aria-hidden="true"/><span>{directEmail}</span></a></li></ul></aside></div>
+    <section className="section" style={{paddingBlock:'28px 44px'}}><div className="wrap contact-grid"><div className="contact-side-stack"><aside className="panel contact-info-card"><div className="contact-office-top"><span className="contact-office-tag">Our Office</span><span className="contact-office-pin" aria-hidden="true"><MapPin size={17}/></span></div><h2>Thirubuvanam Office</h2><p className="contact-office-address">{c.address||'Keela Salai Main Road, AJ Complex 1st Floor, Thirubuvanam - 612103, Thanjavur Dt'}</p><div className="contact-office-actions"><a href={c.map||'https://www.google.com/maps/search/?api=1&query=Keela+Salai+Main+Road+AJ+Complex+Thirubuvanam+612103+Thanjavur+Tamil+Nadu'} target="_blank" rel="noopener noreferrer" className="contact-location-btn"><MapPin size={15} aria-hidden="true"/><span>Open location</span><ExternalLink size={14} aria-hidden="true"/></a></div><div className="contact-office-hours"><p><strong>Customer motto:</strong> Your Satisfaction is Our Priority</p><p><strong>Services:</strong> Residential &amp; Commercial Construction, Interior Design, Planning &amp; Design, Real Estate Solutions</p></div><Blocks item={item}/></aside><aside className="panel contact-direct-card"><h3>Direct contact</h3><ul className="contact-direct-list"><li><a href={'tel:'+directPhone.replace(/\s+/g,'')} className="contact-call-btn"><Phone size={15} aria-hidden="true"/><span>Call {directPhone}</span></a></li><li><a href={'tel:'+secondaryPhone.replace(/\s+/g,'')} className="contact-call-btn"><Phone size={15} aria-hidden="true"/><span>Call {secondaryPhone}</span></a></li><li><a href={'mailto:'+directEmail}><Mail size={15} aria-hidden="true"/><span>{directEmail}</span></a></li></ul></aside></div>
     <div className="panel"><h2>{c.quoteLabel}</h2>{project&&<p>Discuss a project like {project.published.title}.</p>}
     <ContactWhatsappWizard initialEnquiry={service?.title} projectTitle={project?.published.title} enquiryOptions={c.consultationTypes.length?c.consultationTypes:undefined} districts={c.calculatorDistricts.length?c.calculatorDistricts:undefined} whatsappNumber={c.whatsapp||c.phone||undefined}/></div></div></section></>;
 }
@@ -303,8 +304,8 @@ async function Legal({slug}:{slug:typeof legalPaths[number]}) {
   const item=await entry('legal',slug);
   const fallback={
     privacy:'The enquiry form uses your contact information and project details to respond to your request. The calculator does not ask for contact information to produce an estimate. The production privacy policy is awaiting approval.',
-    terms:'FM Builders will confirm any agreed work, scope and terms in writing. Reviewed website terms are awaiting publication.',
-    'estimate-disclaimer':'An estimate is an approximate planning aid. FM Builders confirms project scope, quantities, pricing and timelines separately after reviewing the site and drawings. Partial estimates identify items that need a custom quote or tax confirmation.',
+    terms:'JK Construction & Promoters will confirm any agreed work, scope and terms in writing. Reviewed website terms are awaiting publication.',
+    'estimate-disclaimer':'An estimate is an approximate planning aid. JK Construction & Promoters confirms project scope, quantities, pricing and timelines separately after reviewing the site and drawings. Partial estimates identify items that need a custom quote or tax confirmation.',
   };
   return <><PageLead title={item?.published.title||baseTitles[slug]} summary={item?.published.summary}/><section className="section"><div className="wrap prose">{item?<Blocks item={item}/>:<p>{fallback[slug]}</p>}</div></section><ConstructionPhotos story="reference" compact/></>;
 }
@@ -327,7 +328,7 @@ export default async function Route({params,searchParams}:Props) {
     const config=rate?.config??(await hasEffectivePublishedRate('residential')?undefined:residentialPlanningRates);
     const customFaqs=calcFaqs.filter(f=>f.published.contexts.includes('cost-calculator')).map(f=>[f.published.title,f.published.summary] as const);
     const displayFaqs=customFaqs.length?customFaqs:[['What is built-up area?','For budgeting, enter the proposed built-up area of each floor. Agree the exact measurement method and billable scope before signing a contract.'],faq[1]] as const;
-    return <><PageLead className="calculator-page-lead" title={pageEntry?.published.title||'House construction cost calculator'} summary={pageEntry?.published.summary||'Plan your build floor by floor. Compare FM Builders packages and build an itemised estimate.'}/>
+    return <><PageLead className="calculator-page-lead" title={pageEntry?.published.title||'House construction cost calculator'} summary={pageEntry?.published.summary||'Plan your build floor by floor. Compare JK Construction & Promoters packages and build an itemised estimate.'}/>
       <section className="section estimate-section"><div className="wrap">
         <CalculatorWizard key={rate?.id??'area-planner'} config={config} version={rate?.id} effective={rate?.effective_at.toISOString()} preset={read(query,'tier')} enabled={enabled} districts={c.calculatorDistricts.length?c.calculatorDistricts:undefined}/>
       </div></section>

@@ -61,11 +61,17 @@ export const companySchema = z.object({
 });
 export type Company = z.infer<typeof companySchema>;
 export const defaultCompany = companySchema.parse({
-  title:'FM Builders', tagline:'Dream it ! Believe it ! Build it !', locality:'Kumbakonam, Tamil Nadu',
-  region:'Delta District', instagram:'https://www.instagram.com/fmbuilders_kumbakonam/',
-  founder:'Er. S. A. Farith Ahamed',
-  mission:'Deliver innovative, reliable and sustainable construction. Create living and working spaces that serve their communities, uphold quality and safety, and earn long-term trust through ethical, client-centred work.',
-  vision:'Build a leading engineering and design practice in the Delta District and beyond. Keep pace with industry developments, strengthen professional relationships, and contribute to more sustainable buildings and communities.',
+  title:'JK Construction & Promoters', tagline:'Your Dream... Our Construction...', locality:'Thirubuvanam, Thanjavur Dt, Tamil Nadu',
+  region:'Thanjavur District',
+  address:'Keela Salai Main Road, AJ Complex 1st Floor, Thirubuvanam - 612103, Thanjavur Dt',
+  phone:'+919940850190',
+  whatsapp:'+919940850190',
+  email:'jkconstructionpromoters@gmail.com',
+  map:'https://www.google.com/maps/search/?api=1&query=Keela+Salai+Main+Road+AJ+Complex+Thirubuvanam+612103+Thanjavur+Tamil+Nadu',
+  instagram:'https://www.instagram.com/jk_construction_promoters?gwpx=MWdhZjRnb3Z2OXY5ZA==',
+  founder:'Er. Abdur Rahman',
+  mission:'Turn every client’s dream into lasting reality with quality assurance, on-time delivery, a transparent process, and dedicated support across residential, commercial, interior, planning, and real estate projects.',
+  vision:'Serve Thirubuvanam, Thanjavur District, and the Delta District with dependable civil engineering, thoughtful planning & design, and customer-first construction where your satisfaction is our priority.',
 });
 export const leadTypes = ['GENERAL','SERVICE','ESTIMATE','PACKAGE','SITE_VISIT','JV','REFERRAL'] as const;
 export const leadStatuses = ['NEW','CONTACTED','QUALIFIED','QUOTE_SENT','WON','LOST','SPAM','ARCHIVED'] as const;

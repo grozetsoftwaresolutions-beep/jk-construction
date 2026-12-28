@@ -47,7 +47,7 @@ export async function POST(request:Request,{params}:Context) {
       const row=await snapshot(data.data.token,data.data.id);
       const brand=await company();
       const pdf=await estimatePdf(row.report,{id:row.id,version:row.rate_id,date:row.created_at,expires:row.expires_at,company:brand.title,contact:[brand.phone,brand.email].filter(Boolean).join(' | '),logo:await reportLogo(brand.logo),rateEffective:row.effective_at,rateExpiry:row.rate_expires_at});
-      return new Response(pdf.buffer as ArrayBuffer,{headers:{...privateHeaders,'Content-Type':'application/pdf','Content-Disposition':'attachment; filename="fm-builders-estimate.pdf"'}});
+      return new Response(pdf.buffer as ArrayBuffer,{headers:{...privateHeaders,'Content-Type':'application/pdf','Content-Disposition':'attachment; filename="jk-construction-estimate.pdf"'}});
     }
     if (action==='application') {
       if (!await intakeEnabled() || !resumeReady()) throw new HttpError(503,'Online applications are currently unavailable.');

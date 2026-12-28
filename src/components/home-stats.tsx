@@ -51,7 +51,7 @@ export function HomeStats() {
     };
   }, []);
 
-  return <div className="credibility" ref={strip} role="group" aria-label="FM Builders at a glance">
+  return <div className="credibility" ref={strip} role="group" aria-label="JK Construction & Promoters at a glance">
     <div className="wrap">
       <div className="credibility-stat">
         <ClipboardCheck size={22} aria-hidden="true"/>

@@ -5,7 +5,7 @@ import Link from 'next/link';
 import {MessageCircle} from 'lucide-react';
 import {phone} from '@/lib/content-schema';
 
-const DEFAULT_WHATSAPP = '+919566305001';
+const DEFAULT_WHATSAPP = '+919940850190';
 
 export function WhatsAppEstimate({recipient,company}:{recipient:string;company:string}) {
   const [error,setError]=useState('');
@@ -51,7 +51,7 @@ export function WhatsAppEstimate({recipient,company}:{recipient:string;company:s
     </div>
     <label>Email <span className="quick-optional">(optional)</span><input type="email" name="email" autoComplete="email" maxLength={150}/></label>
     <div className="form-grid">
-      <label>Plot location <span className="quick-optional">(optional)</span><input name="location" maxLength={120} placeholder="e.g. Kumbakonam"/></label>
+      <label>Plot location <span className="quick-optional">(optional)</span><input name="location" maxLength={120} placeholder="e.g. Thirubuvanam"/></label>
       <label>Plot area in sq.ft <span className="quick-optional">(optional)</span><input type="number" name="area" inputMode="decimal" min=".01" max="1000000" step=".01" placeholder="e.g. 1200"/></label>
     </div>
     <label>Additional notes <span className="quick-optional">(optional)</span><textarea name="notes" rows={3} maxLength={500} placeholder="Tell us about the floors, scope or features you have in mind."/></label>

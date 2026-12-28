@@ -5,8 +5,8 @@ import {publicImages} from './media';
 import {mediaSrc} from './paths';
 
 const featuredStories = [
-  { platform:'YouTube', title:'FM Builders project showcase', href:'https://youtube.com/shorts/AOspAzpjMHM?si=90zGVdimkxdlroiZ' },
-  { platform:'Instagram', title:'From the FM Builders team', href:'https://www.instagram.com/reel/Db5yXWNvr3O/?knvt=OWtrdmFtdDYyOXJz' },
+  { platform:'YouTube', title:'JK Construction & Promoters project showcase', href:'https://youtube.com/shorts/AOspAzpjMHM?si=90zGVdimkxdlroiZ' },
+  { platform:'Instagram', title:'From the JK Construction & Promoters team', href:'https://www.instagram.com/jk_construction_promoters?gwpx=MWdhZjRnb3Z2OXY5ZA==' },
   { platform:'Facebook', title:'A house owner shares her experience', href:'https://www.facebook.com/share/v/1AJeA1URiU/' },
 ] as const;
 
@@ -71,7 +71,7 @@ export async function homeownerStoryVideos():Promise<StoryVideo[]> {
     {
       id:'youtube-short-2',
       platform:'YouTube' as const,
-      title:'FM Builders construction story',
+      title:'JK Construction & Promoters construction story',
       href:directYouTubeShortHref,
       poster:'/images/youtube-short-2.jpg',
       embed:youtubeStoryEmbed(directYouTubeShortHref)+'&playsinline=1',
@@ -80,7 +80,7 @@ export async function homeownerStoryVideos():Promise<StoryVideo[]> {
     {
       id:'youtube-short-3',
       platform:'YouTube' as const,
-      title:'FM Builders site update',
+      title:'JK Construction & Promoters site update',
       href:directYouTubeShortHref2,
       poster:'/images/youtube-short-3.jpg',
       embed:youtubeStoryEmbed(directYouTubeShortHref2)+'&playsinline=1',

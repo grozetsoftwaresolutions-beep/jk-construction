@@ -149,7 +149,7 @@ export function ServicesPageEditor({
     .map(([key, ov]) => ({
       key,
       title: ov.title || key,
-      eyebrow: ov.eyebrow || 'FM Builders Services',
+      eyebrow: ov.eyebrow || 'JK Construction & Promoters Services',
       intro: ov.intro || '',
     }));
   const [categories, setCategories] = useState([
@@ -290,7 +290,7 @@ export function ServicesPageEditor({
         action: canPublish ? 'publish' : 'save',
         data: {
           title: newTitle.trim(),
-          summary: newSummary.trim() || `${newGroup} service by FM Builders.`,
+          summary: newSummary.trim() || `${newGroup} service by JK Construction & Promoters.`,
           type: newGroup,
           blocks,
           approved: true,
@@ -813,7 +813,7 @@ export function CareersPageEditor({
   const { busy, status, error, setStatus, setError, post } = useStatus();
   const [pagePtr, setPagePtr] = useState(pageEntry);
   const [pageTitle, setPageTitle] = useState(pageEntry?.data.title || 'Careers');
-  const [pageSummary, setPageSummary] = useState(pageEntry?.data.summary || 'Explore open roles at FM Builders.');
+  const [pageSummary, setPageSummary] = useState(pageEntry?.data.summary || 'Explore open roles at JK Construction & Promoters.');
 
   const [roleTitle, setRoleTitle] = useState('');
   const [location, setLocation] = useState('Kumbakonam, Tamil Nadu');
@@ -1002,12 +1002,12 @@ export function ContactPageEditor({
   const { busy, status, error, setStatus, setError, post } = useStatus();
   const [compPtr, setCompPtr] = useState(companyEntry);
 
-  const [phone, setPhone] = useState(companyData.phone || '+919566305001');
-  const [whatsapp, setWhatsapp] = useState(companyData.whatsapp || '+919566305001');
-  const [email, setEmail] = useState(companyData.email || 'fmbuilderskumbakonam@gmail.com');
-  const [address, setAddress] = useState(companyData.address || '');
-  const [locality, setLocality] = useState(companyData.locality || 'Kumbakonam, Tamil Nadu');
-  const [region, setRegion] = useState(companyData.region || 'Delta District');
+  const [phone, setPhone] = useState(companyData.phone || '+919940850190');
+  const [whatsapp, setWhatsapp] = useState(companyData.whatsapp || '+919940850190');
+  const [email, setEmail] = useState(companyData.email || 'jkconstructionpromoters@gmail.com');
+  const [address, setAddress] = useState(companyData.address || 'Keela Salai Main Road, AJ Complex 1st Floor, Thirubuvanam - 612103, Thanjavur Dt');
+  const [locality, setLocality] = useState(companyData.locality || 'Thirubuvanam, Thanjavur Dt, Tamil Nadu');
+  const [region, setRegion] = useState(companyData.region || 'Thanjavur District');
   const [hours, setHours] = useState(companyData.hours || '');
   const [map, setMap] = useState(companyData.map || '');
   const [quoteLabel, setQuoteLabel] = useState(companyData.quoteLabel || 'Request a consultation');
@@ -1070,15 +1070,15 @@ export function ContactPageEditor({
         <div className="form-grid">
           <label>
             Direct Phone (Call button)
-            <input value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="+91 95663 05001" />
+            <input value={phone} onChange={(e) => setPhone(e.target.value)} placeholder="+91 99408 50190" />
           </label>
           <label>
             WhatsApp Number
-            <input value={whatsapp} onChange={(e) => setWhatsapp(e.target.value)} placeholder="+91 95663 05001" />
+            <input value={whatsapp} onChange={(e) => setWhatsapp(e.target.value)} placeholder="+91 99408 50190" />
           </label>
           <label>
             Direct Email
-            <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="fmbuilderskumbakonam@gmail.com" />
+            <input type="email" value={email} onChange={(e) => setEmail(e.target.value)} placeholder="jkconstructionpromoters@gmail.com" />
           </label>
           <label>
             Consultation Form Heading

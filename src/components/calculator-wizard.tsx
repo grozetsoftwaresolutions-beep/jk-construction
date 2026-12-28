@@ -13,7 +13,7 @@ import pkgStyles from './calculator-packages.module.css';
 import './calculator-page.css';
 import {ReportView} from './calculator';
 
-const OWNER_WHATSAPP='919566305001';
+const OWNER_WHATSAPP='919940850190';
 const plotPresets=[600,800,1200,1500,2000,2400];
 const floorPresets=[600,800,1200,1500,2000,2500];
 const stageIcons=[House,Layers3,Package,SlidersHorizontal,UserRound];
@@ -155,7 +155,7 @@ export function CalculatorWizard({config,version,effective,preset,enabled,distri
       return ex?`  • ${ex.name}${ex.unit!=='fixed'&&!fixedExtraArea(ex)?` (${sel.quantity} ${ex.unit})`:''}`:null;
     }).filter((item):item is string=>Boolean(item));
     const lines=[
-      '*New Construction Estimate — FM Builders*',
+      '*New Construction Estimate — JK Construction & Promoters*',
       '',
       '*Client Details*',
       `• Name: ${clientName.trim()}`,
@@ -244,7 +244,7 @@ export function CalculatorWizard({config,version,effective,preset,enabled,distri
       const response=await fetch('/api/public/pdf',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:result.id,token:result.token})});
       if(!response.ok)throw new Error();
       const url=URL.createObjectURL(await response.blob());
-      const anchor=document.createElement('a');anchor.href=url;anchor.download='fm-builders-estimate.pdf';anchor.click();window.setTimeout(()=>URL.revokeObjectURL(url),1000);
+      const anchor=document.createElement('a');anchor.href=url;anchor.download='jk-construction-estimate.pdf';anchor.click();window.setTimeout(()=>URL.revokeObjectURL(url),1000);
     } catch {setError('Could not download the PDF. You can retry or print this estimate.');}
     finally {setBusy(false);}
   }
@@ -361,7 +361,7 @@ export function CalculatorWizard({config,version,effective,preset,enabled,distri
               <small className={pkgStyles.tierRate}>{upperRate!==null?`${inr(item.ratePaise!)}/${unitSymbol} ${t.groundTag} · ${inr(upperRate)}/${unitSymbol} ${t.upperFloorsTag}`:`${inr(item.ratePaise!)} ${t.perSqft}`}</small>
             </label>;})}
         </div>{activeTier&&config&&<PackageDetails lang={lang} key={activeTier.id} tier={activeTier} specs={config.specs} duration={duration} planning={!version}/>}{version&&<Link href="/pricing/residential" target="_blank" rel="noopener">Compare package specifications (opens in a new tab)</Link>}</fieldset>:
-          <div className="notice"><h3>{config?'No package covers these inputs':'Construction rates are awaiting publication'}</h3><p>Use the area summary to discuss your project with FM Builders.</p><Link href="/contact?service=estimation-budgeting">{t.requestDetailedQuote}</Link></div>)}
+          <div className="notice"><h3>{config?'No package covers these inputs':'Construction rates are awaiting publication'}</h3><p>Use the area summary to discuss your project with JK Construction &amp; Promoters.</p><Link href="/contact?service=estimation-budgeting">{t.requestDetailedQuote}</Link></div>)}
         {step===3&&<>
           {parkingOptions.filter(item=>extras.some(selection=>selection.id===item.id)).map(item=>extraCard(item,true))}
           <div className="extras-grid">{config?.extras.filter(item=>!parkingOptions.includes(item)).map(item=>extraCard(item,true))}</div>

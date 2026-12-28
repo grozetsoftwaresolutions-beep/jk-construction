@@ -55,7 +55,7 @@ export const DEFAULT_ENQUIRY_TYPES = [
   'General Enquiry',
 ] as const;
 
-const WHATSAPP_NUMBER = '919566305001';
+const WHATSAPP_NUMBER = '919940850190';
 
 export function ContactWhatsappWizard({
   initialEnquiry,
@@ -179,7 +179,7 @@ export function ContactWhatsappWizard({
     const chosenDistrict = district || districtQuery.trim() || 'Tamil Nadu';
     const locationLine = town.trim() ? `${town.trim()}, ${chosenDistrict}, Tamil Nadu` : `${chosenDistrict}, Tamil Nadu`;
     const lines = [
-      'Hello FM Builders,',
+      'Hello JK Construction & Promoters,',
       'I would like to enquire about a project:',
       '',
       `Enquiry Type: ${enquiryType}`,

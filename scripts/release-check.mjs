@@ -20,7 +20,7 @@ if(DATABASE_URL){
     const [settings]=await sql`SELECT published FROM content WHERE kind='company' AND slug='company' AND archived_at IS NULL`;
     const c=settings?.published;
     if(!c?.approved||(!c?.phone&&!c?.email))problems.push('Publish verified company contact details.');
-    for (const [name,field,path] of [['logo','logo','fm-builders-logo.svg'],['portrait','portrait','farith-ahamed-1120.webp']]) {
+    for (const [name,field,path] of [['logo','logo','jk-construction-logo.png'],['portrait','portrait','farith-ahamed-1120.webp']]) {
       if(c?.[field])continue;
       try { await access(new URL('../public/images/'+path,import.meta.url)); }
       catch { problems.push('Supply the company '+name+' through Company settings or restore the bundled artwork.'); }

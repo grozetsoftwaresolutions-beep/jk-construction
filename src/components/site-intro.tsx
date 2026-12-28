@@ -45,8 +45,8 @@ export function SiteIntro() {
             src={brochureSymbol}
             alt=""
             className={styles.logoImg}
-            width={180}
-            height={144}
+            width={140}
+            height={140}
             decoding="sync"
             loading="eager"
           />
@@ -56,8 +56,8 @@ export function SiteIntro() {
         <div className={styles.divider} />
 
         <div className={styles.brandText}>
-          <span className={styles.brandTitle}>FM BUILDERS</span>
-          <span className={styles.brandSub}>Dream it ! Believe it ! Build it !</span>
+          <span className={styles.brandTitle}>JK CONSTRUCTION &amp; PROMOTERS</span>
+          <span className={styles.brandSub}>Your Dream... Our Construction...</span>
         </div>
       </div>
     </div>
