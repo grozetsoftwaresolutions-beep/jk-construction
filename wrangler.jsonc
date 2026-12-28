@@ -1,0 +1,30 @@
+{
+  "name": "jk-construction",
+  "main": "cloudflare/worker.mjs",
+  "compatibility_date": "2026-12-09",
+  "workers_dev": true,
+  "preview_urls": false,
+  "secrets": {
+    "required": [
+      "APP_ORIGIN",
+      "DATABASE_URL"
+    ]
+  },
+  "containers": [
+    {
+      "class_name": "JKConstructionContainer",
+      "scheduling_policy": "durable_object",
+      "images": {
+        "base": {
+          "dockerfile": "./Dockerfile"
+        }
+      }
+    }
+  ],
+  "durable_objects": {
+    "bindings": [{"name": "JK_CONSTRUCTION", "class_name": "JKConstructionContainer"}]
+  },
+  "exports": {
+    "JKConstructionContainer": {"type": "durable-object", "storage": "sqlite"}
+  }
+}

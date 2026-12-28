@@ -1,0 +1,154 @@
+.section {
+  background: linear-gradient(135deg, #081624 0%, #102a45 55%, #163d61 100%);
+  color: #ffffff;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 14px 24px;
+}
+
+.header h2 { color: #ffffff; }
+.header em { color: #ff8a7e; font-style: normal; }
+.header p { color: #c8d9e8; margin: 8px 0 0; }
+.total {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: baseline;
+  gap: 8px;
+  padding: 8px 0 8px 14px;
+  border-inline-start: 3px solid var(--brand-red);
+  color: #ffffff;
+  font-weight: 750;
+}
+.total strong { font-size: 1.7rem; line-height: 1; }
+.section :global(.text-link) { color: #e2eef8; }
+.section :global(.text-link):is(:hover,:focus-visible) { color: #ffffff; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 24px);
+  margin: 26px 0 12px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  background: var(--surface);
+  box-shadow: 0 5px 16px #14243a0d;
+  transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.card:hover {
+  transform: translateY(-5px) scale(1.015);
+  box-shadow: 0 20px 40px rgba(4, 12, 22, 0.36);
+}
+
+.cover { position: relative; aspect-ratio: 4 / 3; background: var(--wash); overflow: hidden; }
+.cover img { object-fit: cover; transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1); }
+.card:hover .cover img { transform: scale(1.06); }
+.noPhoto { display: flex; align-items: center; justify-content: center; gap: 7px; height: 100%; color: var(--muted); }
+
+.status {
+  position: absolute;
+  inset: 12px auto auto 12px;
+  padding: 4px 10px;
+  border-radius: 5px;
+  background: var(--navy);
+  color: white;
+  font-size: .76rem;
+  font-weight: 800;
+}
+
+.body { display: flex; flex-direction: column; gap: 8px; flex: 1; padding: 16px; }
+.body h3 { overflow-wrap: anywhere; }
+.location { display: flex; align-items: center; gap: 6px; margin: 0; color: var(--muted); }
+.areas { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; }
+.areas div { display: flex; flex-wrap: wrap; gap: 0 5px; padding: 4px 8px; border-radius: 4px; background: var(--canvas); font-size: .86rem; }
+.areas dt { color: var(--muted); }
+.areas dd { margin: 0; font-weight: 750; color: var(--navy); }
+
+.link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 0 2px;
+  margin-top: auto;
+  border-top: 1px solid var(--border);
+  color: var(--brand-red);
+  font-weight: 800;
+  text-decoration: none;
+}
+.link:is(:hover,:focus-visible) { color: var(--brand-red-dark); text-decoration: underline; }
+.mobileControls { display: none; }
+
+@media (max-width: 880px) { .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 740px) {
+  .section:global(.section) { padding-block: 20px 24px; }
+  .header { gap: 8px 14px; }
+  .header p { margin-top: 4px; font-size: 0.86rem; }
+  .total { padding: 4px 0 4px 10px; }
+  .total strong { font-size: 1.35rem; }
+  .grid {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    gap: 14px;
+    margin: 12px 0 6px;
+    padding: 4px 12px 6px;
+    scrollbar-width: none;
+  }
+  .grid::-webkit-scrollbar { display: none; }
+  .card {
+    flex: 0 0 80%;
+    max-width: 290px;
+    scroll-snap-align: center;
+  }
+  .cover { aspect-ratio: 16 / 9; }
+  .body { padding: 12px; gap: 6px; }
+  .body h3 { font-size: 1rem; }
+  .areas div { font-size: 0.78rem; padding: 3px 7px; }
+  .link { padding: 7px 0 0; font-size: 0.88rem; }
+  .mobileControls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin: 6px 0 8px;
+  }
+  .slideBtn {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    background: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+  }
+  .slideBtn:disabled { opacity: 0.35; }
+  .slideDots { display: flex; align-items: center; gap: 7px; }
+  .slideDot {
+    width: 8px;
+    height: 8px;
+    padding: 0;
+    border: 0;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.35);
+    transition: width 0.25s ease, background-color 0.25s ease;
+  }
+  .slideDotActive {
+    width: 22px;
+    background: #ff8a7e;
+  }
+}
