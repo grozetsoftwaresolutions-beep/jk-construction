@@ -4,6 +4,10 @@
   gap: 14px;
 }
 
+.packageGrid[data-tiers='3'] {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .packageCard {
   position: relative;
   overflow: hidden;
@@ -14,11 +18,11 @@
   gap: 8px;
   padding: 16px;
   border-radius: 14px;
-  border: 1.5px solid #d7e4ee;
+  border: 1.5px solid #e2dacb;
   background: #ffffff;
-  color: #0b1b2b;
+  color: #2c353a;
   cursor: pointer;
-  box-shadow: 0 6px 16px rgba(11, 27, 43, 0.06);
+  box-shadow: 0 6px 16px rgba(30, 37, 42, 0.06);
   transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
     box-shadow 0.28s ease,
     border-color 0.22s ease;
@@ -53,7 +57,7 @@
 
 .packageCard:hover {
   transform: translateY(-4px);
-  box-shadow: 0 16px 30px rgba(11, 27, 43, 0.13);
+  box-shadow: 0 16px 30px rgba(30, 37, 42, 0.13);
 }
 
 .packageCard input[type='radio'] {
@@ -61,7 +65,7 @@
   top: 14px;
   left: 14px;
   margin: 0;
-  accent-color: #a52721;
+  accent-color: #855f10;
 }
 
 .cardTop {
@@ -79,9 +83,9 @@
   width: 38px;
   height: 38px;
   border-radius: 10px;
-  background: #f2f7fb;
-  border: 1px solid #d7e5f0;
-  color: #a52721;
+  background: #faf8f4;
+  border: 1px solid #e2dacb;
+  color: #855f10;
   transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
@@ -92,9 +96,9 @@
 .badge {
   padding: 3px 9px;
   border-radius: 999px;
-  background: #fff1ed;
-  border: 1px solid #f4cbc3;
-  color: #a52721;
+  background: #f7f1e3;
+  border: 1px solid #e0b048;
+  color: #855f10;
   font-size: 0.68rem;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -111,66 +115,66 @@
 .tierRate {
   font-size: 0.92rem;
   font-weight: 700;
-  color: #465b6c;
+  color: #565f65;
 }
 
 .selected {
-  border-color: #a52721;
-  box-shadow: 0 0 0 2px rgba(165, 39, 33, 0.28), 0 14px 28px rgba(11, 27, 43, 0.12);
+  border-color: #855f10;
+  box-shadow: 0 0 0 2px rgba(133, 95, 16, 0.28), 0 14px 28px rgba(30, 37, 42, 0.12);
 }
 
 .standard {
-  background: linear-gradient(160deg, #081624 0%, #102a45 60%, #163d61 100%);
-  border-color: #1e4b75;
+  background: linear-gradient(160deg, #262e33 0%, #2c353a 60%, #855f10 100%);
+  border-color: #855f10;
   color: #ffffff;
 }
 
 .standard .iconWrap {
   background: rgba(255, 255, 255, 0.12);
   border-color: rgba(255, 255, 255, 0.22);
-  color: #ff9c92;
+  color: #e0b048;
 }
 
 .standard .badge {
-  background: #a52721;
-  border-color: #c8443d;
-  color: #ffffff;
+  background: #e0b048;
+  border-color: #e0b048;
+  color: #1e252a;
 }
 
 .standard .tierRate {
-  color: #c8d9e8;
+  color: #e2dacb;
 }
 
 .standard.selected {
-  border-color: #ff8a7e;
-  box-shadow: 0 0 0 2px rgba(255, 138, 126, 0.45), 0 18px 34px rgba(8, 22, 36, 0.34);
+  border-color: #e0b048;
+  box-shadow: 0 0 0 2px rgba(255, 138, 126, 0.45), 0 18px 34px rgba(30, 37, 42, 0.34);
 }
 
 .premium {
-  background: linear-gradient(155deg, #fffdf7 0%, #faecc7 48%, #eed086 100%);
-  border-color: #d4af37;
-  color: #1d1607;
+  background: linear-gradient(155deg, #faf8f4 0%, #f7f1e3 55%, #eedca8 100%);
+  border-color: #e0b048;
+  color: #262e33;
 }
 
 .premium .iconWrap {
-  background: linear-gradient(135deg, #fff8e3, #f3d88e);
-  border-color: #d4af37;
-  color: #8a630a;
+  background: linear-gradient(135deg, #faf8f4, #eedca8);
+  border-color: #e0b048;
+  color: #855f10;
 }
 
 .premium .badge {
-  background: linear-gradient(135deg, #b8860b, #d4af37);
-  border-color: #9e740b;
-  color: #ffffff;
+  background: #1e252a;
+  border-color: #1e252a;
+  color: #e0b048;
 }
 
 .premium .tierRate {
-  color: #5a4004;
+  color: #2c353a;
 }
 
 .premium.selected {
-  border-color: #9e740b;
-  box-shadow: 0 0 0 2px rgba(184, 134, 11, 0.38), 0 16px 32px rgba(176, 132, 24, 0.24);
+  border-color: #855f10;
+  box-shadow: 0 0 0 2px rgba(224, 176, 72, 0.38), 0 16px 32px rgba(224, 176, 72, 0.24);
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -188,6 +192,10 @@
   .packageGrid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 10px;
+  }
+
+  .packageGrid[data-tiers='3'] {
+    grid-template-columns: 1fr;
   }
 
   .packageCard {

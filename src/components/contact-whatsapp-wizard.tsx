@@ -340,7 +340,7 @@ export function ContactWhatsappWizard({
               <input
                 type="text"
                 className={styles.textInput}
-                placeholder="Town / Village / Locality (optional, e.g. Kumbakonam)"
+                placeholder="Town / Village / Locality (optional, e.g. Thirubuvanam)"
                 value={town}
                 onChange={(e) => setTown(e.target.value)}
                 onKeyDown={(e) => { if (e.key === 'Enter') { e.preventDefault(); goNext(); } }}

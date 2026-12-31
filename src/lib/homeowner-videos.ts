@@ -96,7 +96,7 @@ export async function homeownerStoryVideos():Promise<StoryVideo[]> {
         platform:published.platform,
         title:published.title,
         caption:published.locality,
-        poster:cover&&covers.has(cover)?mediaSrc(cover,768):(ytPoster??'/images/construction/site-structure.webp'),
+        poster:cover&&covers.has(cover)?mediaSrc(cover,768):(ytPoster??'/images/construction/jk-structure.webp'),
         href:published.link,
         embed:embed&&isShort?embed+'&playsinline=1':embed,
         portrait:isShort,

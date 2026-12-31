@@ -6,7 +6,7 @@ export async function estimatePdf(report:Report, info:{id:string;version:string;
   file.setTitle('Construction estimate | '+info.company);
   const normal=await file.embedFont(StandardFonts.Helvetica);
   const bold=await file.embedFont(StandardFonts.HelveticaBold);
-  const ink=rgb(.08,.16,.26);
+  const ink=rgb(.12,.15,.16);
   let page=file.addPage([595.28,841.89]);
   let y=786;
   const clean=(text:string)=>text.replace(/₹/g,'INR ').replace(/[–—]/g,'-').replace(/[‘’]/g,"'").replace(/[“”]/g,'"').replace(/[^\x20-\x7e]/g,' ');
@@ -70,7 +70,7 @@ export async function estimatePdf(report:Report, info:{id:string;version:string;
   const pages=file.getPages();
   for(let i=0;i<pages.length;i++){
     const current=pages[i];
-    current.drawLine({start:{x:48,y:44},end:{x:547,y:44},thickness:.6,color:rgb(.74,.82,.87)});
+    current.drawLine({start:{x:48,y:44},end:{x:547,y:44},thickness:.6,color:rgb(.88,.85,.79)});
     current.drawText(clean(info.company)+' | Page '+(i+1)+' of '+pages.length,{x:48,y:29,size:9,font:normal,color:ink});
   }
   return file.save();

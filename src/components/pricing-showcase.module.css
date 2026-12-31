@@ -1,6 +1,6 @@
 .section {
   padding-block: clamp(44px, 5.5vw, 76px);
-  background: linear-gradient(180deg, #ffffff 0%, #f4f9fc 100%);
+  background: linear-gradient(180deg, #ffffff 0%, #faf8f4 100%);
 }
 
 .introRow {
@@ -18,19 +18,19 @@
   font-weight: 700;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: #a52721;
+  color: #855f10;
 }
 
 .heading {
   margin: 0;
   font-size: clamp(1.6rem, 2.8vw, 2.25rem);
-  color: #0b1b2b;
+  color: #2c353a;
 }
 
 .subtext {
   margin: 6px 0 0;
   max-width: 58ch;
-  color: #4b5d6b;
+  color: #565f65;
   font-size: 0.98rem;
   line-height: 1.55;
 }
@@ -41,7 +41,7 @@
   gap: 8px;
   padding: 10px 18px;
   border-radius: 999px;
-  background: #081624;
+  background: #262e33;
   color: #ffffff;
   font-size: 0.9rem;
   font-weight: 600;
@@ -50,9 +50,9 @@
 }
 
 .calcPill:hover {
-  background: #a52721;
+  background: #855f10;
   transform: translateY(-2px);
-  box-shadow: 0 10px 22px rgba(165, 39, 33, 0.24);
+  box-shadow: 0 10px 22px rgba(133, 95, 16, 0.24);
 }
 
 .calcPillShake {
@@ -96,6 +96,19 @@
   align-items: stretch;
 }
 
+.grid[data-tiers='3'] {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 1200px;
+}
+
+@media (max-width: 1080px) {
+  .grid[data-tiers='3'] {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+    margin-inline: auto;
+  }
+}
+
 @media (max-width: 980px) {
   .grid {
     grid-template-columns: 1fr;
@@ -112,8 +125,8 @@
   padding: 28px 26px 24px;
   border-radius: 18px;
   background: #ffffff;
-  border: 1px solid #d7e4ee;
-  box-shadow: 0 8px 24px rgba(11, 27, 43, 0.06);
+  border: 1px solid #e2dacb;
+  box-shadow: 0 8px 24px rgba(30, 37, 42, 0.06);
   transition: transform 0.36s cubic-bezier(0.22, 1, 0.36, 1),
     box-shadow 0.36s cubic-bezier(0.22, 1, 0.36, 1),
     border-color 0.28s ease;
@@ -149,43 +162,43 @@
 
 .card:hover {
   transform: translateY(-10px) scale(1.018);
-  border-color: #9ec0d9;
-  box-shadow: 0 26px 52px rgba(11, 27, 43, 0.16);
+  border-color: #e0b048;
+  box-shadow: 0 26px 52px rgba(30, 37, 42, 0.16);
 }
 
 .featured {
-  background: linear-gradient(160deg, #081624 0%, #102a45 60%, #163d61 100%);
-  border-color: #1e4b75;
+  background: linear-gradient(160deg, #262e33 0%, #2c353a 60%, #855f10 100%);
+  border-color: #855f10;
   color: #ffffff;
-  box-shadow: 0 18px 40px rgba(8, 22, 36, 0.24);
+  box-shadow: 0 18px 40px rgba(30, 37, 42, 0.24);
 }
 
 .featured:hover {
-  border-color: #4f86b8;
-  box-shadow: 0 28px 56px rgba(8, 22, 36, 0.34);
+  border-color: #e0b048;
+  box-shadow: 0 28px 56px rgba(30, 37, 42, 0.34);
 }
 
 .luxury {
-  background: linear-gradient(155deg, #fffdf7 0%, #faecc7 48%, #eed086 100%);
-  border-color: #d4af37;
-  box-shadow: 0 14px 32px rgba(176, 132, 24, 0.14);
+  background: linear-gradient(155deg, #faf8f4 0%, #f7f1e3 55%, #eedca8 100%);
+  border-color: #e0b048;
+  box-shadow: 0 14px 32px rgba(224, 176, 72, 0.14);
 }
 
 .luxury:hover {
-  border-color: #b6891b;
-  box-shadow: 0 26px 52px rgba(176, 132, 24, 0.24);
+  border-color: #855f10;
+  box-shadow: 0 26px 52px rgba(224, 176, 72, 0.24);
 }
 
 .luxury .iconWrap {
-  background: linear-gradient(135deg, #fff8e3, #f3d88e);
-  border-color: #d4af37;
-  color: #8a630a;
+  background: linear-gradient(135deg, #faf8f4, #eedca8);
+  border-color: #e0b048;
+  color: #855f10;
 }
 
 .luxury .badge {
-  background: linear-gradient(135deg, #b8860b, #d4af37);
-  border-color: #9e740b;
-  color: #ffffff;
+  background: #1e252a;
+  border-color: #1e252a;
+  color: #e0b048;
 }
 
 .luxury .rateRow {
@@ -193,18 +206,18 @@
 }
 
 .luxury .checkIcon {
-  color: #9a6e08;
+  color: #855f10;
 }
 
 .luxury .secondaryBtn {
   background: rgba(255, 255, 255, 0.72);
   border-color: rgba(168, 126, 22, 0.35);
-  color: #5a4004;
+  color: #2c353a;
 }
 
 .luxury .secondaryBtn:hover {
   background: rgba(255, 255, 255, 0.94);
-  border-color: #b6891b;
+  border-color: #855f10;
 }
 
 .cardTop {
@@ -221,16 +234,16 @@
   width: 48px;
   height: 48px;
   border-radius: 14px;
-  background: #f2f7fb;
-  border: 1px solid #d7e5f0;
-  color: #a52721;
+  background: #faf8f4;
+  border: 1px solid #e2dacb;
+  color: #855f10;
   transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.25s ease;
 }
 
 .featured .iconWrap {
   background: rgba(255, 255, 255, 0.12);
   border-color: rgba(255, 255, 255, 0.22);
-  color: #ff9c92;
+  color: #e0b048;
 }
 
 .card:hover .iconWrap {
@@ -240,9 +253,9 @@
 .badge {
   padding: 5px 12px;
   border-radius: 999px;
-  background: #fff1ed;
-  border: 1px solid #f4cbc3;
-  color: #a52721;
+  background: #f7f1e3;
+  border: 1px solid #e0b048;
+  color: #855f10;
   font-size: 0.76rem;
   font-weight: 700;
   letter-spacing: 0.04em;
@@ -250,8 +263,8 @@
 }
 
 .featured .badge {
-  background: #a52721;
-  border-color: #c8443d;
+  background: #855f10;
+  border-color: #855f10;
   color: #ffffff;
 }
 
@@ -259,7 +272,7 @@
   margin: 0 0 6px;
   font-size: 1.45rem;
   font-weight: 700;
-  color: #0b1b2b;
+  color: #2c353a;
 }
 
 .featured .tierName {
@@ -272,7 +285,7 @@
   gap: 6px;
   margin: 10px 0 14px;
   padding-bottom: 16px;
-  border-bottom: 1px solid #e6eff5;
+  border-bottom: 1px solid #f2ece0;
 }
 
 .rateMain {
@@ -285,11 +298,11 @@
 .upperRate {
   font-size: 0.92rem;
   font-weight: 600;
-  color: #364a5b;
+  color: #565f65;
 }
 
 .featured .upperRate {
-  color: #d6e4f0;
+  color: #e2dacb;
 }
 
 .upperRate strong {
@@ -306,7 +319,7 @@
   font-size: clamp(1.75rem, 2.8vw, 2.2rem);
   font-weight: 800;
   letter-spacing: -0.02em;
-  color: #0b1b2b;
+  color: #2c353a;
 }
 
 .featured .rateValue {
@@ -316,22 +329,22 @@
 .rateUnit {
   font-size: 0.92rem;
   font-weight: 600;
-  color: #556a7a;
+  color: #565f65;
 }
 
 .featured .rateUnit {
-  color: #c3d6e6;
+  color: #e2dacb;
 }
 
 .description {
   margin: 0 0 18px;
   font-size: 0.95rem;
   line-height: 1.58;
-  color: #364a5b;
+  color: #565f65;
 }
 
 .featured .description {
-  color: #d6e4f0;
+  color: #e2dacb;
 }
 
 .features {
@@ -354,9 +367,9 @@
   margin: 0 0 14px;
   padding: 9px 12px;
   border-radius: 10px;
-  border: 1px solid rgba(11, 27, 43, 0.14);
-  background: rgba(11, 27, 43, 0.04);
-  color: #0b1b2b;
+  border: 1px solid rgba(30, 37, 42, 0.14);
+  background: rgba(30, 37, 42, 0.04);
+  color: #2c353a;
   font-size: 0.86rem;
   font-weight: 700;
   cursor: pointer;
@@ -364,7 +377,7 @@
 }
 
 .specToggle:hover {
-  background: rgba(11, 27, 43, 0.08);
+  background: rgba(30, 37, 42, 0.08);
 }
 
 .featured .specToggle {
@@ -380,7 +393,7 @@
 .luxury .specToggle {
   border-color: rgba(168, 126, 22, 0.35);
   background: rgba(255, 255, 255, 0.58);
-  color: #5a4004;
+  color: #2c353a;
 }
 
 .specChevron {
@@ -395,8 +408,8 @@
   margin: 0 0 22px;
   padding: 12px 14px;
   border-radius: 12px;
-  background: rgba(11, 27, 43, 0.04);
-  border: 1px solid rgba(11, 27, 43, 0.08);
+  background: rgba(30, 37, 42, 0.04);
+  border: 1px solid rgba(30, 37, 42, 0.08);
   display: grid;
   gap: 7px;
 }
@@ -413,9 +426,9 @@
   margin: 0 0 14px;
   padding: 9px 12px;
   border-radius: 10px;
-  border: 1px solid rgba(11, 27, 43, 0.14);
-  background: rgba(11, 27, 43, 0.04);
-  color: #0b1b2b;
+  border: 1px solid rgba(30, 37, 42, 0.14);
+  background: rgba(30, 37, 42, 0.04);
+  color: #2c353a;
   font-size: 0.86rem;
   font-weight: 700;
   cursor: pointer;
@@ -423,7 +436,7 @@
 }
 
 .specToggle:hover {
-  background: rgba(11, 27, 43, 0.08);
+  background: rgba(30, 37, 42, 0.08);
 }
 
 .featured .specToggle {
@@ -439,7 +452,7 @@
 .luxury .specToggle {
   border-color: rgba(168, 126, 22, 0.35);
   background: rgba(255, 255, 255, 0.58);
-  color: #5a4004;
+  color: #2c353a;
 }
 
 .specChevron {
@@ -467,9 +480,9 @@
   margin: 0 0 14px;
   padding: 9px 12px;
   border-radius: 10px;
-  border: 1px solid rgba(11, 27, 43, 0.14);
-  background: rgba(11, 27, 43, 0.04);
-  color: #0b1b2b;
+  border: 1px solid rgba(30, 37, 42, 0.14);
+  background: rgba(30, 37, 42, 0.04);
+  color: #2c353a;
   font-size: 0.86rem;
   font-weight: 700;
   cursor: pointer;
@@ -477,7 +490,7 @@
 }
 
 .specToggle:hover {
-  background: rgba(11, 27, 43, 0.08);
+  background: rgba(30, 37, 42, 0.08);
 }
 
 .featured .specToggle {
@@ -493,7 +506,7 @@
 .luxury .specToggle {
   border-color: rgba(168, 126, 22, 0.35);
   background: rgba(255, 255, 255, 0.58);
-  color: #5a4004;
+  color: #2c353a;
 }
 
 .specChevron {
@@ -505,8 +518,8 @@
 }
 
 .featured .specList {
-  background: rgba(6, 17, 30, 0.72);
-  border-color: rgba(132, 184, 226, 0.28);
+  background: rgba(30, 37, 42, 0.72);
+  border-color: rgba(224, 176, 72, 0.28);
 }
 
 .luxury .specList {
@@ -520,7 +533,7 @@
   align-items: baseline;
   gap: 12px;
   padding-bottom: 6px;
-  border-bottom: 1px dashed rgba(11, 27, 43, 0.1);
+  border-bottom: 1px dashed rgba(30, 37, 42, 0.1);
   font-size: 0.85rem;
 }
 
@@ -530,24 +543,24 @@
 }
 
 .featured .specItem {
-  border-bottom-color: rgba(132, 184, 226, 0.18);
+  border-bottom-color: rgba(224, 176, 72, 0.18);
 }
 
 .specItem dt {
   font-weight: 700;
-  color: #364a5b;
+  color: #565f65;
   flex-shrink: 0;
 }
 
 .featured .specItem dt {
-  color: #8ec8f6;
+  color: #e0b048;
 }
 
 .specItem dd {
   margin: 0;
   text-align: right;
   font-weight: 600;
-  color: #0b1b2b;
+  color: #2c353a;
 }
 
 .featured .specItem dd {
@@ -560,21 +573,21 @@
   gap: 9px;
   font-size: 0.9rem;
   line-height: 1.45;
-  color: #243747;
+  color: #2c353a;
 }
 
 .featured .features li {
-  color: #eaf2f9;
+  color: #faf8f4;
 }
 
 .checkIcon {
   flex: 0 0 auto;
   margin-top: 2px;
-  color: #a52721;
+  color: #855f10;
 }
 
 .featured .checkIcon {
-  color: #ff9c92;
+  color: #e0b048;
 }
 
 .specToggle {
@@ -588,8 +601,40 @@
 }
 
 .specToggle + .actions,
-.specList + .actions {
+.specList + .actions,
+.excludesNote + .actions {
   margin-top: 0;
+}
+
+.excludesNote {
+  margin: 0 0 14px;
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: rgba(133, 95, 16, 0.08);
+  border: 1px solid rgba(133, 95, 16, 0.2);
+  color: #565f65;
+  font-size: 0.8rem;
+  line-height: 1.45;
+}
+
+.excludesNote strong {
+  color: #855f10;
+}
+
+.featured .excludesNote {
+  background: rgba(255, 255, 255, 0.09);
+  border-color: rgba(224, 176, 72, 0.28);
+  color: #e2dacb;
+}
+
+.featured .excludesNote strong {
+  color: #e0b048;
+}
+
+.luxury .excludesNote {
+  background: rgba(255, 255, 255, 0.62);
+  border-color: rgba(168, 126, 22, 0.3);
+  color: #2c353a;
 }
 
 .primaryBtn {
@@ -599,7 +644,7 @@
   gap: 8px;
   padding: 12px 18px;
   border-radius: 10px;
-  background: #a52721;
+  background: #855f10;
   color: #ffffff;
   font-weight: 700;
   font-size: 0.94rem;
@@ -608,9 +653,9 @@
 }
 
 .primaryBtn:hover {
-  background: #801d19;
+  background: #2c353a;
   transform: translateY(-2px);
-  box-shadow: 0 10px 22px rgba(165, 39, 33, 0.28);
+  box-shadow: 0 10px 22px rgba(133, 95, 16, 0.28);
 }
 
 .primaryBtn svg {
@@ -628,9 +673,9 @@
   gap: 6px;
   padding: 10px 16px;
   border-radius: 10px;
-  border: 1px solid #d3e1ec;
-  background: #f8fbfd;
-  color: #153b72;
+  border: 1px solid #e2dacb;
+  background: #faf8f4;
+  color: #2c353a;
   font-weight: 600;
   font-size: 0.88rem;
   text-decoration: none;
@@ -638,8 +683,8 @@
 }
 
 .secondaryBtn:hover {
-  background: #edf5fb;
-  border-color: #a9c6dd;
+  background: #faf8f4;
+  border-color: #e0b048;
 }
 
 .featured .secondaryBtn {
@@ -655,7 +700,7 @@
 .disclaimer {
   margin: 24px 0 0;
   font-size: 0.87rem;
-  color: #556a7a;
+  color: #565f65;
   line-height: 1.55;
 }
 
@@ -704,9 +749,9 @@
   gap: 6px;
   padding: 10px 16px;
   border-radius: 999px;
-  border: 1px solid #081624;
+  border: 1px solid #262e33;
   background: #ffffff;
-  color: #081624;
+  color: #262e33;
   font-size: 0.9rem;
   font-weight: 700;
   cursor: pointer;
@@ -715,31 +760,35 @@
 }
 
 .mobileCompareBtn:hover {
-  background: #f0f6fa;
+  background: #faf8f4;
   transform: translateY(-1px);
 }
 
 .mobileCompareBtnActive {
-  background: #a52721;
-  border-color: #a52721;
+  background: #855f10;
+  border-color: #855f10;
   color: #ffffff;
 }
 
 .mobileCompareBtnActive:hover {
-  background: #801d19;
-  border-color: #801d19;
+  background: #2c353a;
+  border-color: #2c353a;
 }
 
 .mobileCompareView {
   display: block;
-  max-width: 880px;
+  max-width: 1080px;
   margin-inline: auto;
   border-radius: 18px;
-  border: 1px solid #d7e4ee;
+  border: 1px solid #e2dacb;
   background: #ffffff;
   overflow: hidden;
-  box-shadow: 0 8px 24px rgba(11, 27, 43, 0.08);
+  box-shadow: 0 8px 24px rgba(30, 37, 42, 0.08);
   animation: cardRise 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.mobileCompareScroll {
+  overflow-x: auto;
 }
 
 .mobileCompareHeader {
@@ -752,13 +801,19 @@
   flex-direction: column;
   gap: 3px;
   padding: 16px 20px;
-  background: #081624;
+  background: #262e33;
   color: #ffffff;
 }
 
+.mobileCompareColBasic {
+  background: #faf8f4;
+  color: #262e33;
+  border-right: 1px solid #e2dacb;
+}
+
 .mobileCompareColPremium {
-  background: linear-gradient(135deg, #f9efc8 0%, #edd382 100%);
-  color: #2f2102;
+  background: linear-gradient(135deg, #f7f1e3 0%, #e0b048 100%);
+  color: #262e33;
 }
 
 .mobileCompareTierLabel {
@@ -779,7 +834,7 @@
 }
 
 .mobileCompareRow {
-  border-top: 1px solid #e4edf4;
+  border-top: 1px solid #f2ece0;
   padding: 12px 18px;
 }
 
@@ -788,7 +843,7 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: #a52721;
+  color: #855f10;
   margin-bottom: 6px;
 }
 
@@ -801,15 +856,15 @@
 .mobileCompareCell {
   font-size: 0.9rem;
   line-height: 1.45;
-  color: #16283a;
-  background: #f4f8fb;
+  color: #2c353a;
+  background: #faf8f4;
   padding: 9px 12px;
   border-radius: 10px;
 }
 
 .mobileCompareCellPremium {
-  background: #fdf9ec;
-  color: #3d2b02;
+  background: #faf8f4;
+  color: #2c353a;
 }
 
 .mobileCarouselViewport {
@@ -851,9 +906,9 @@
     gap: 6px;
     padding: 10px 14px;
     border-radius: 999px;
-    border: 1px solid #081624;
+    border: 1px solid #262e33;
     background: #ffffff;
-    color: #081624;
+    color: #262e33;
     font-size: 0.85rem;
     font-weight: 700;
     cursor: pointer;
@@ -862,40 +917,51 @@
   }
 
   .mobileCompareBtnActive {
-    background: #a52721;
-    border-color: #a52721;
+    background: #855f10;
+    border-color: #855f10;
     color: #ffffff;
   }
 
   .mobileTierTabs {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 10px;
+    gap: 8px;
     margin-bottom: 14px;
   }
 
+  .mobileTierTabs[data-tiers='3'] {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
   .mobileTierBtn {
-    padding: 10px 12px;
+    padding: 10px 8px;
     border-radius: 12px;
-    border: 1px solid #c9dae6;
+    border: 1px solid #e2dacb;
     background: #ffffff;
-    color: #0b1b2b;
-    font-size: 0.92rem;
+    color: #2c353a;
+    font-size: 0.9rem;
     font-weight: 700;
     cursor: pointer;
     transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
   }
 
+  .mobileTierBtnBasic.mobileTierBtnActive {
+    background: #faf8f4;
+    border-color: #855f10;
+    color: #262e33;
+    box-shadow: 0 6px 16px rgba(133, 95, 16, 0.14);
+  }
+
   .mobileTierBtnStandard.mobileTierBtnActive {
-    background: #081624;
-    border-color: #081624;
+    background: #262e33;
+    border-color: #262e33;
     color: #ffffff;
-    box-shadow: 0 6px 16px rgba(8, 22, 36, 0.2);
+    box-shadow: 0 6px 16px rgba(30, 37, 42, 0.2);
   }
 
   .mobileTierBtnPremium.mobileTierBtnActive {
-    background: linear-gradient(135deg, #c6961d, #9f7510);
-    border-color: #9f7510;
+    background: linear-gradient(135deg, #c99b38, #855f10);
+    border-color: #855f10;
     color: #ffffff;
     box-shadow: 0 6px 16px rgba(159, 117, 16, 0.24);
   }
@@ -910,24 +976,23 @@
     display: none;
   }
 
-  .grid {
+  .grid,
+  .grid[data-tiers='3'] {
     display: flex;
     flex-direction: row;
-    width: 200%;
+    width: calc(var(--mobile-tier-count, 2) * 100%);
     max-width: none;
     gap: 0;
     align-items: flex-start;
+    transform: translateX(var(--mobile-tier-offset, 0%));
     transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1);
     will-change: transform;
   }
 
-  .gridShowPremium {
-    transform: translateX(-50%);
-  }
-
-  .grid .card {
-    flex: 0 0 50%;
-    width: 50%;
+  .grid .card,
+  .grid[data-tiers='3'] .card {
+    flex: 0 0 calc(100% / var(--mobile-tier-count, 2));
+    width: calc(100% / var(--mobile-tier-count, 2));
     box-sizing: border-box;
     padding: 18px 16px 16px;
   }
@@ -995,30 +1060,37 @@
   .mobileCompareView {
     display: block;
     border-radius: 16px;
-    border: 1px solid #d7e4ee;
+    border: 1px solid #e2dacb;
     background: #ffffff;
     overflow: hidden;
-    box-shadow: 0 8px 22px rgba(11, 27, 43, 0.08);
+    box-shadow: 0 8px 22px rgba(30, 37, 42, 0.08);
     animation: cardRise 0.3s cubic-bezier(0.22, 1, 0.36, 1) both;
   }
 
   .mobileCompareHeader {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    min-width: 440px;
   }
 
   .mobileCompareColHead {
     display: flex;
     flex-direction: column;
     gap: 2px;
-    padding: 12px;
-    background: #081624;
+    padding: 10px 10px;
+    background: #262e33;
     color: #ffffff;
   }
 
+  .mobileCompareColBasic {
+    background: #faf8f4;
+    color: #262e33;
+    border-right: 1px solid #e2dacb;
+  }
+
   .mobileCompareColPremium {
-    background: linear-gradient(135deg, #f9efc8 0%, #edd382 100%);
-    color: #2f2102;
+    background: linear-gradient(135deg, #f7f1e3 0%, #e0b048 100%);
+    color: #262e33;
   }
 
   .mobileCompareTierLabel {
@@ -1030,16 +1102,17 @@
   }
 
   .mobileCompareRate {
-    font-size: 0.96rem;
+    font-size: 0.92rem;
     font-weight: 800;
   }
 
   .mobileCompareRows {
     display: grid;
+    min-width: 440px;
   }
 
   .mobileCompareRow {
-    border-top: 1px solid #e4edf4;
+    border-top: 1px solid #f2ece0;
     padding: 8px 10px;
   }
 
@@ -1048,7 +1121,7 @@
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 0.04em;
-    color: #a52721;
+    color: #855f10;
     margin-bottom: 4px;
   }
 
@@ -1061,14 +1134,14 @@
   .mobileCompareCell {
     font-size: 0.78rem;
     line-height: 1.35;
-    color: #16283a;
-    background: #f4f8fb;
+    color: #2c353a;
+    background: #faf8f4;
     padding: 6px 8px;
     border-radius: 8px;
   }
 
   .mobileCompareCellPremium {
-    background: #fdf9ec;
-    color: #3d2b02;
+    background: #faf8f4;
+    color: #2c353a;
   }
 }

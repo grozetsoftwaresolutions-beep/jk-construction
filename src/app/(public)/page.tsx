@@ -12,13 +12,13 @@ import {Structured,absolute} from '@/components/structured';
 import {brochureLogo,mediaSrc} from '@/lib/paths';
 import { HomeHeroPhoto, desktopHero } from '@/components/home-hero-photo';
 import { HeroCalculateButton } from '@/components/hero-calculate-button';
-import {ConstructionPhotos} from '@/components/construction-photos';
 import {HomeSocial} from '@/components/home-social';
 import {HomeVendors} from '@/components/home-vendors';
 import {HomeHandover} from '@/components/home-handover';
 import {HomeProjects} from '@/components/home-projects';
 import {HomeBranches} from '@/components/home-branches';
 import {HomeownerStories} from '@/components/homeowner-stories';
+import {ProcessTimeline} from '@/components/process-timeline';
 import {homeownerStoryVideos} from '@/lib/homeowner-videos';
 import { Blocks, Faq, ReasonCards, ServiceCards } from '@/components/common';
 
@@ -94,7 +94,7 @@ export default async function Home() {
       <HomeHeroPhoto image={heroImage}/>
       <div className="wrap hero-grid">
         <div className="hero-text">
-        <h1>{home?.published.title||<>Where visionary architecture meets <em>unyielding craftsmanship.</em></>}</h1>
+        <h1>{home?.published.title||<>Building your dream home with <em>lasting precision.</em></>}</h1>
         <p className="hero-intro">{home?.published.summary||'Plan, design and build with a civil engineering team based in '+c.locality+', serving house owners across the '+c.region+'.'}</p>
         <div className="actions"><HeroCalculateButton/><Link className="button button-outline" href="/contact">{c.quoteLabel}</Link></div>
         </div>
@@ -104,7 +104,7 @@ export default async function Home() {
     <section className="section quick-estimate" aria-labelledby="quick-estimate-title">
       <div className="wrap quick-estimate-layout">
         <figure className="quick-estimate-photo">
-          <Image src="/images/free-estimate-house.webp" alt="Illustration of a contemporary Tamil Nadu home with a shaded balcony and landscaped entrance" fill sizes="(max-width: 900px) 94vw, 44vw"/>
+          <Image src="/images/jk-free-estimate-house.webp" alt="Modern two-storey house exterior with warm lighting and landscaped yard" fill sizes="(max-width: 900px) 94vw, 44vw"/>
           <figcaption>Architectural illustration</figcaption>
         </figure>
         <div className="quick-estimate-card">
@@ -114,19 +114,20 @@ export default async function Home() {
         </div>
       </div>
     </section>
+    <div className="home-featured-reorder">
     <HomeownerStories videos={storyVideos} eyebrow={c.storiesEyebrow} heading={c.storiesHeading}/>
     <section className={`section ${aboutStyles.section}`} aria-labelledby="home-about-title">
       <div className="wrap">
         <p className="eyebrow">About us</p>
-        <h2 id="home-about-title">Building homes with <em>a clear plan.</em></h2>
+        <h2 id="home-about-title">Crafting homes with <em>clarity &amp; care.</em></h2>
         <div className={aboutStyles.grid}>
           <div className={aboutStyles.copy}>
             <p>We’re a civil engineering and construction firm based in <strong>Thirubuvanam, Thanjavur Dt</strong>, working with house owners across the Delta District. We help you make the decisions that shape your home, from the layout and first estimate to the work on site.</p>
             <p>Our team handles planning, structural design, approval support and construction. We agree on the scope with you, keep you informed as work progresses, and review the finished details together at handover.</p>
-            <p>With <strong>220+ projects</strong> and <strong>180,000 sq. ft. completed</strong>, we carry that approach through to aftercare. Our brochure outlines six months of maintenance after completion, with the scope confirmed for your project.</p>
+            <p>With <strong>50+ projects</strong> and <strong>38,000+ sq. ft. completed</strong>, we carry that approach through to aftercare with dedicated support and quality assurance for your project.</p>
           </div>
           <figure className={aboutStyles.photo}>
-            <Image src="/images/fm-builders-home-handover.webp" alt="A group celebrating a home handover with a wrapped gift" width={1080} height={1242}
+            <Image src="/images/jk-key-handover-v2.webp" alt="Celebrating a home key handover with the homeowners" width={1080} height={1242}
               sizes="(max-width: 520px) 92vw, (max-width: 760px) 490px, (max-width: 1160px) 42vw, 490px"/>
             <figcaption><span>Home handover</span>Celebrating with the homeowners</figcaption>
           </figure>
@@ -135,24 +136,24 @@ export default async function Home() {
     </section>
     <HomeHandover/>
     <HomeProjects projects={projects.filter((p) => p.published.showOnHome !== false)}/>
-    <section className="section"><div className="wrap"><div className="section-title"><div><p className="eyebrow">Our services</p><h2>Build with the right scope.</h2><p>Get help with a single stage or coordinate your entire build with one team.</p></div><Link className="text-link" href="/services">Explore all services</Link></div><ServiceCards items={cards}/></div></section>
-    <ConstructionPhotos story="home"/>
+    </div>
+    <section className="section"><div className="wrap"><div className="section-title"><div><p className="eyebrow">Our services</p><h2>End-to-end construction &amp; design.</h2><p>Get help with a single stage or coordinate your entire build with one team.</p></div><Link className="text-link" href="/services">Explore all services</Link></div><ServiceCards items={cards}/></div></section>
     <section className="section section-sky" aria-labelledby="home-process-title"><div className="wrap story-grid">
       <div>
-        <h2 id="home-process-title">Know what happens at every stage.</h2>
+        <h2 id="home-process-title">Our step-by-step building process.</h2>
         <div className="home-process-photos">
           {processPhotos.map(row=><div className="home-process-photo-row" key={row[0].number}>
             {row.map(({number,title,image,alt})=><figure key={image}>
               <figcaption><span>{number}</span>{title}</figcaption>
               <div className="home-process-photo">
-                <Image src={'/images/home-process/'+image+'.webp'} alt={alt} fill
+                <Image src={'/images/jk-process/'+image+'.webp'} alt={alt} fill
                   sizes="(max-width: 880px) 46vw, (max-width: 1440px) 22vw, 305px"/>
               </div>
             </figure>)}
           </div>)}
         </div>
       </div>
-      <ol className="timeline">{process.map(([title,text])=><li key={title}><div><h3>{title}</h3><p>{text}</p></div></li>)}</ol>
+      <ProcessTimeline items={process} />
     </div></section>
     <section className="section"><div className="wrap"><Blocks item={home}/><div className="section-title"><div><p className="eyebrow">Why JK Construction &amp; Promoters</p><h2>Your satisfaction is our priority.</h2></div><Link href="/about" className="text-link">Meet the team</Link></div>
       <ReasonCards showPhotos/>
@@ -164,7 +165,7 @@ export default async function Home() {
     />
     <HomeVendors/>
     {testimonials.length>0&&<section className="section"><div className="wrap"><h2>What clients say</h2><div className="reason-grid">{testimonials.map(t=><figure key={t.id}><blockquote>{t.published.summary}</blockquote><figcaption>{t.published.title}</figcaption>{t.published.link&&<a href={t.published.link}>Watch testimonial</a>}</figure>)}</div></div></section>}
-    <section className="section"><div className="wrap split"><div><p className="eyebrow">Common questions</p><h2>Before you get started.</h2></div><Faq items={questions.length?questions:faq}/></div></section>
+    <section className="section"><div className="wrap split"><div><p className="eyebrow">Common questions</p><h2>Answers to common questions.</h2></div><Faq items={questions.length?questions:faq}/></div></section>
     <HomeBranches/>
   </>;
 }

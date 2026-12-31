@@ -32,7 +32,7 @@ function VendorLogos({clone=false}:{clone?:boolean}) {
 export function HomeVendors() {
   return <section className={`section ${styles.section}`} aria-labelledby="home-vendors-title">
     <div className="wrap">
-      <h2 id="home-vendors-title">Our <em>vendors</em></h2>
+      <h2 id="home-vendors-title">Trusted <em>material partners</em></h2>
       <div className={styles.viewport}>
         <div className={styles.track}>
           <VendorLogos/>

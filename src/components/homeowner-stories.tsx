@@ -31,8 +31,8 @@ function StoryPoster({src, title}:{src:string; title:string}) {
       setPosterSrc(posterSrc.replace(/\/maxresdefault\.jpg$/, '/hqdefault.jpg'));
       return;
     }
-    if (posterSrc !== '/images/construction/site-structure.webp') {
-      setPosterSrc('/images/construction/site-structure.webp');
+    if (posterSrc !== '/images/construction/jk-structure.webp') {
+      setPosterSrc('/images/construction/jk-structure.webp');
     }
   }
 
@@ -121,38 +121,43 @@ export function HomeownerStories({
 
   return <section className={`section ${styles.section}`} aria-labelledby="homeowner-stories-title">
     <div className="wrap">
-      <p className="eyebrow">{eyebrow || '200+ house owners'}</p>
+      <p className="eyebrow">{eyebrow || '50+ house owners'}</p>
       <h2 id="homeowner-stories-title" className={styles.heading}>
-        {heading && heading !== 'House owner stories & construction insights' ? heading : <><em>House owner stories</em> &amp; construction insights</>}
+        {heading && heading !== 'Client journeys & building updates' ? heading : <><em>Client journeys</em> &amp; building updates</>}
       </h2>
-      <ul
-        className={styles.reel}
-        role="list"
-        ref={reelRef}
-        onScroll={handleReelScroll}
-        onTouchStart={() => setPaused(true)}
-        onTouchEnd={() => window.setTimeout(() => setPaused(false), 4500)}
-      >
-        {videos.map((video, idx)=>{
-          const PlatformIcon = video.platform ? platforms[video.platform] : ExternalLink;
-          const card = <>
-            <StoryPoster key={video.poster} src={video.poster} title={video.title}/>
-            <span className={styles.play}><Play size={20} fill="currentColor" aria-hidden="true"/></span>
-            {!video.platform&&<span className={styles.caption}><strong>{video.title}</strong>{video.caption&&<small>{video.caption}</small>}</span>}
-          </>;
-          return <li key={video.id} className={idx === slideIndex ? styles.slideActive : styles.slideInactive}>
-            {video.source||video.embed
-              ?<button type="button" className={styles.card} aria-label={'Play '+video.title} onClick={()=>{setActive(video);dialog.current?.showModal();}}>
-                {card}
-              </button>
-              :<a className={styles.card} href={video.href}>{card}</a>}
-            {video.href&&<a className={styles.platform} data-platform={video.platform} href={video.href}
-              target="_blank" rel="noopener noreferrer" aria-label={video.platform?'Watch on '+video.platform:'Open '+video.title+' on the original site'}>
-              <PlatformIcon size={23} aria-hidden="true"/>
-            </a>}
-          </li>;
-        })}
-      </ul>
+      <div className={styles.reelViewport}>
+        <ul
+          className={`${styles.reel} ${active !== null ? styles.reelPaused : ''}`}
+          role="list"
+          ref={reelRef}
+          onScroll={handleReelScroll}
+          onTouchStart={() => setPaused(true)}
+          onTouchEnd={() => window.setTimeout(() => setPaused(false), 4500)}
+        >
+          {[false, true].map((isClone) => videos.map((video, idx)=>{
+            const PlatformIcon = video.platform ? platforms[video.platform] : ExternalLink;
+            const card = <>
+              <StoryPoster key={video.poster} src={video.poster} title={video.title}/>
+              <span className={styles.play}><Play size={20} fill="currentColor" aria-hidden="true"/></span>
+              {!video.platform&&<span className={styles.caption}><strong>{video.title}</strong>{video.caption&&<small>{video.caption}</small>}</span>}
+            </>;
+            const liClass = isClone
+              ? styles.desktopClone
+              : (idx === slideIndex ? styles.slideActive : styles.slideInactive);
+            return <li key={isClone ? `clone-${video.id}` : video.id} className={liClass} aria-hidden={isClone || undefined}>
+              {video.source||video.embed
+                ?<button type="button" className={styles.card} tabIndex={isClone ? -1 : undefined} aria-label={'Play '+video.title} onClick={()=>{setActive(video);dialog.current?.showModal();}}>
+                  {card}
+                </button>
+                :<a className={styles.card} tabIndex={isClone ? -1 : undefined} href={video.href}>{card}</a>}
+              {video.href&&<a className={styles.platform} data-platform={video.platform} tabIndex={isClone ? -1 : undefined} href={video.href}
+                target="_blank" rel="noopener noreferrer" aria-label={video.platform?'Watch on '+video.platform:'Open '+video.title+' on the original site'}>
+                <PlatformIcon size={23} aria-hidden="true"/>
+              </a>}
+            </li>;
+          }))}
+        </ul>
+      </div>
       {videos.length > 1 && (
         <div className={styles.mobileControls} aria-label="Slide stories">
           <button

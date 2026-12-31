@@ -53,6 +53,7 @@ export function PublicMotion() {
 
     const register = (el: HTMLElement, kind: 'heading' | 'image' | 'card') => {
       if (el.dataset.revealed === 'true' || el.hasAttribute('data-reveal')) return;
+      if (el.closest('.timeline-slide-in')) return;
       if (kind !== 'card' && el.closest('[data-reveal="card"]')) return;
       if (kind === 'card' && el.parentElement?.closest('[data-reveal="card"]')) return;
       const rect = el.getBoundingClientRect();

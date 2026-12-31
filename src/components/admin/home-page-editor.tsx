@@ -277,7 +277,7 @@ export function HomePageEditor({
               <input
                 value={videoTitle}
                 onChange={(e) => setVideoTitle(e.target.value)}
-                placeholder="e.g. Kumbakonam Handover Story"
+                placeholder="e.g. Thirubuvanam Handover Story"
                 required
                 minLength={2}
                 maxLength={160}

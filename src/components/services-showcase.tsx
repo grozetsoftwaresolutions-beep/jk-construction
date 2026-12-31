@@ -16,55 +16,55 @@ export interface ShowcaseService {
 
 export const servicePhotos: Record<string, { src: string; alt: string }> = {
   'architectural-planning': {
-    src: '/images/planning.webp',
+    src: '/images/jk-shared/planning.webp',
     alt: 'Architectural floor plans beside timber and stone material samples',
   },
   'elevation-design': {
-    src: '/images/services/elevation-design.webp',
+    src: '/images/jk-shared/elevation.webp',
     alt: 'Contemporary architectural facade with clean proportions and glazing',
   },
   'estimation-budgeting': {
-    src: '/images/home-process/planning.webp',
+    src: '/images/jk-process/planning.webp',
     alt: 'Detailed project planning and construction cost budgeting',
   },
   'building-plan-approval': {
-    src: '/images/home-process/consultation.webp',
+    src: '/images/jk-process/consultation.webp',
     alt: 'Engineer reviewing building approval drawings and project brief',
   },
   'structural-design': {
-    src: '/images/construction/site-structure.webp',
+    src: '/images/construction/jk-structure.webp',
     alt: 'Reinforced concrete columns and steel formwork at a construction site',
   },
   'total-contract': {
-    src: '/images/construction/finished-house.webp',
-    alt: 'Completed residential home with terracotta roof and landscaped garden',
+    src: '/images/jk-shared/finished-house.webp',
+    alt: 'Completed residential home with modern elevation and landscaped garden',
   },
   'labour-contract': {
-    src: '/images/construction/brickwork.webp',
+    src: '/images/jk-shared/brickwork.webp',
     alt: 'Skilled masonry and brickwork execution on a residential site',
   },
   'commercial-construction': {
-    src: '/images/services/commercial-construction.webp',
+    src: '/images/jk-shared/commercial.webp',
     alt: 'Modern commercial building architecture and structural facade',
   },
   'civil-engineering-consulting': {
-    src: '/images/about-engineering-site.webp',
+    src: '/images/jk-shared/about-site.webp',
     alt: 'Civil engineers reviewing structural drawings on a building site',
   },
   'renovation-repairs': {
-    src: '/images/home-process/quality.webp',
+    src: '/images/jk-process/quality.webp',
     alt: 'Site quality inspection and structural renovation review',
   },
   'interior-exterior-finishing': {
-    src: '/images/construction/finishes.webp',
+    src: '/images/jk-shared/finishes.webp',
     alt: 'Timber, stone and surface finishing materials for a residential build',
   },
   'sustainable-construction': {
-    src: '/images/services/sustainable-construction.webp',
+    src: '/images/jk-shared/sustainable.webp',
     alt: 'Rooftop solar panels integrated on a residential house',
   },
   'real-estate-solutions': {
-    src: '/images/free-estimate-house.webp',
+    src: '/images/jk-free-estimate-house.webp',
     alt: 'Residential property and real estate solutions by JK Construction & Promoters',
   },
 };
@@ -121,9 +121,9 @@ export function ServicesShowcase({
             })}
           </nav>
           <div className={styles.trustStats}>
-            <div className={styles.trustItem}><strong>10+ yrs</strong><span>Civil engineering</span></div>
+            <div className={styles.trustItem}><strong>50+</strong><span>Projects delivered</span></div>
             <div className={styles.trustItem}><strong>7-Stage</strong><span>Structured delivery</span></div>
-            <div className={styles.trustItem}><strong>6-Mo</strong><span>Post-handover care</span></div>
+            <div className={styles.trustItem}><strong>38,000+</strong><span>Sq.ft completed</span></div>
           </div>
         </div>
       </div>
@@ -166,7 +166,7 @@ export function ServicesShowcase({
                   const photo = service.coverSrc
                     ? { src: service.coverSrc, alt: service.title }
                     : (servicePhotos[service.slug] ?? {
-                        src: '/images/construction/site-structure.webp',
+                        src: '/images/construction/jk-structure.webp',
                         alt: service.title,
                       });
 

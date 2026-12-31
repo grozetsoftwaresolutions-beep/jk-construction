@@ -4,8 +4,8 @@ import { useEffect, useRef, useState } from 'react';
 import { ClipboardCheck, Ruler, ShieldCheck } from 'lucide-react';
 
 const countFormat = new Intl.NumberFormat('en-US');
-const projectCount = 220;
-const completedArea = 187000;
+const projectCount = 50;
+const completedArea = 38000;
 const duration = 1400;
 
 export function HomeStats() {

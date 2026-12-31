@@ -20,7 +20,7 @@ const stageIcons=[House,Layers3,Package,SlidersHorizontal,UserRound];
 type Selection=EstimateInput['extras'][number];
 type Saved={id:string;token:string;effective:string;report:Report};
 type PlanningResult={report:Report;id?:never;token?:never;effective?:never};
-const packageIcons=new Map([['standard',House],['premium',Building2]]);
+const packageIcons=new Map([['basic',Package],['standard',House],['premium',Building2]]);
 
 export function CalculatorWizard({config,version,effective,preset,enabled,districts}:{config?:Catalog;version?:string;effective?:string;preset?:string;enabled:boolean;districts?:string[]}) {
   const districtList=districts?.length?districts:[...TAMIL_NADU_DISTRICTS];
@@ -348,7 +348,7 @@ export function CalculatorWizard({config,version,effective,preset,enabled,distri
           {available.filter(i=>i.id!=='luxury').map(item=>{
             const Icon=packageIcons.get(item.id)??Package;
             const themeClass=item.id==='standard'?pkgStyles.standard:item.id==='premium'?pkgStyles.premium:'';
-            const badgeText=item.id==='premium'?t.badges.popular:t.badges.practical;
+            const badgeText=item.id==='premium'?t.badges.popular:item.id==='basic'?t.badges.economy:t.badges.practical;
             const selectedClass=tier===item.id?pkgStyles.selected:'';
             const upperRate=tierUpperFloorRatePaise(item);
             return <label className={`${pkgStyles.packageCard} ${themeClass} ${selectedClass}`} key={item.id}>

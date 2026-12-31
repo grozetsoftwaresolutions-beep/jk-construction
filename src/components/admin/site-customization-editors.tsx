@@ -695,7 +695,7 @@ export function PricingPageEditor({
       <StatusBanner status={status} error={error} />
 
       <div className="panel form-stack">
-        <h2>1. Construction Packages (Standard / Premium)</h2>
+        <h2>1. Construction Packages (Basic / Standard / Premium)</h2>
         <label>
           Select Package to Edit
           <select value={activeTier?.id ?? ''} onChange={(e) => setSelectedTierId(e.target.value)}>
@@ -816,7 +816,7 @@ export function CareersPageEditor({
   const [pageSummary, setPageSummary] = useState(pageEntry?.data.summary || 'Explore open roles at JK Construction & Promoters.');
 
   const [roleTitle, setRoleTitle] = useState('');
-  const [location, setLocation] = useState('Kumbakonam, Tamil Nadu');
+  const [location, setLocation] = useState('Thirubuvanam, Thanjavur Dt');
   const [jobType, setJobType] = useState('Full-time');
   const [roleSummary, setRoleSummary] = useState('');
   const [responsibilities, setResponsibilities] = useState('');
@@ -926,7 +926,7 @@ export function CareersPageEditor({
           </label>
           <label>
             Location
-            <input value={location} onChange={(e) => setLocation(e.target.value)} placeholder="Kumbakonam, Tamil Nadu" />
+            <input value={location} onChange={(e) => setLocation(e.target.value)} placeholder="Thirubuvanam, Thanjavur Dt" />
           </label>
           <label>
             Employment type
@@ -964,7 +964,7 @@ export function CareersPageEditor({
                 <div>
                   <h3>{job.data.title}</h3>
                   <p className="muted">
-                    {job.published ? 'Published' : 'Draft'} · {job.data.locality || 'Kumbakonam'} · {job.data.type || 'Full-time'}
+                    {job.published ? 'Published' : 'Draft'} · {job.data.locality || 'Thirubuvanam'} · {job.data.type || 'Full-time'}
                   </p>
                 </div>
                 <div className="actions">

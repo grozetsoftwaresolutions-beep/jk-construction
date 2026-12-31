@@ -1,5 +1,5 @@
 .headerBand {
-  background: linear-gradient(135deg, #081624 0%, #102a45 60%, #163d61 100%);
+  background: linear-gradient(135deg, #1e252a 0%, #2c353a 100%);
   color: #ffffff;
   padding-block: 22px 26px;
 }
@@ -9,12 +9,12 @@
   flex-wrap: wrap;
   gap: 6px 10px;
   font-size: 0.85rem;
-  color: #b7cadb;
+  color: #e2dacb;
   margin-bottom: 10px;
 }
 
 .breadcrumb a {
-  color: #e6f0f8;
+  color: #f7f1e3;
   text-decoration: none;
 }
 
@@ -42,7 +42,7 @@
   max-width: 66ch;
   font-size: 0.96rem;
   line-height: 1.55;
-  color: #d2e1ee;
+  color: #e2dacb;
 }
 
 .quoteBtn {
@@ -51,8 +51,8 @@
   gap: 8px;
   padding: 10px 18px;
   border-radius: 10px;
-  background: #a52721;
-  color: #ffffff;
+  background: #e0b048;
+  color: #1e252a;
   font-size: 0.9rem;
   font-weight: 700;
   text-decoration: none;
@@ -61,9 +61,9 @@
 }
 
 .quoteBtn:hover {
-  background: #c2312a;
+  background: #f0d07a;
   transform: translateY(-2px);
-  box-shadow: 0 10px 22px rgba(165, 39, 33, 0.3);
+  box-shadow: 0 10px 22px rgba(133, 95, 16, 0.3);
 }
 
 .metaPills {
@@ -81,7 +81,7 @@
   border-radius: 999px;
   background: rgba(255, 255, 255, 0.1);
   border: 1px solid rgba(255, 255, 255, 0.2);
-  color: #eef5fb;
+  color: #faf8f4;
   font-size: 0.8rem;
   font-weight: 600;
 }
@@ -96,8 +96,8 @@
 
 .galleryBand {
   padding-block: 26px 12px;
-  background: #f7fafd;
-  border-bottom: 1px solid #dfebf3;
+  background: #faf8f4;
+  border-bottom: 1px solid #f2ece0;
 }
 
 .galleryBand :global(.entry-grid) {

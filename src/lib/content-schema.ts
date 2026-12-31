@@ -55,8 +55,8 @@ export const companySchema = z.object({
   calculatorDistricts:z.array(z.string().trim().min(1).max(120)).max(60).default([]),
   bannerItems:z.array(z.string().trim().min(1).max(200)).max(20).default([]),
   commercial:z.boolean().default(false), jv:z.boolean().default(false), referral:z.boolean().default(false),
-  storiesEyebrow:z.string().trim().max(80).default('200+ house owners'),
-  storiesHeading:z.string().trim().max(160).default('House owner stories & construction insights'),
+  storiesEyebrow:z.string().trim().max(80).default('50+ house owners'),
+  storiesHeading:z.string().trim().max(160).default('Client journeys & building updates'),
   approved:z.boolean().default(false),
 });
 export type Company = z.infer<typeof companySchema>;
@@ -67,7 +67,7 @@ export const defaultCompany = companySchema.parse({
   phone:'+919940850190',
   whatsapp:'+919940850190',
   email:'jkconstructionpromoters@gmail.com',
-  map:'https://www.google.com/maps/search/?api=1&query=Keela+Salai+Main+Road+AJ+Complex+Thirubuvanam+612103+Thanjavur+Tamil+Nadu',
+  map:'https://www.google.com/maps?q=10.990082740783691,79.43853759765625&z=17&hl=en',
   instagram:'https://www.instagram.com/jk_construction_promoters?gwpx=MWdhZjRnb3Z2OXY5ZA==',
   founder:'Er. Abdur Rahman',
   mission:'Turn every client’s dream into lasting reality with quality assurance, on-time delivery, a transparent process, and dedicated support across residential, commercial, interior, planning, and real estate projects.',

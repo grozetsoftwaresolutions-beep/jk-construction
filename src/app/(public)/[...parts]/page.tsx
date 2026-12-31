@@ -163,9 +163,9 @@ async function About() {
     <section className="section founder-section">
       <div className="wrap founder-grid">
         {portrait?<Asset image={portrait} className="founder-photo" sizes="(max-width: 740px) 88vw, 34vw" showCaption/>:
-          <figure className="founder-photo founder-photo-circle">
-            <Image src="/images/founder-portrait.webp" sizes="(max-width: 740px) 88vw, 34vw"
-              alt={c.founder} width={1200} height={1200}/>
+          <figure className="founder-photo founder-photo-circle" style={{ background: '#ffffff', display: 'grid', placeItems: 'center', padding: '24px' }}>
+            <Image src="/images/jk-construction-logo.png" sizes="(max-width: 740px) 88vw, 34vw"
+              alt={c.founder + ' — JK Construction & Promoters'} width={512} height={512} style={{ objectFit: 'contain' }}/>
           </figure>}
         <div className="founder-copy">
           <p className="eyebrow">Founder</p>
@@ -180,13 +180,13 @@ async function About() {
     <section className="section section-sky">
       <div className="wrap">
         <div className="about-overview-row">
-          <div className="about-overview"><h2>Planning, engineering and construction</h2>
+          <div className="about-overview"><h2>Design, build &amp; real estate under one roof</h2>
             <p>JK Construction &amp; Promoters coordinates residential construction, commercial construction, interior design, planning &amp; design, and real estate solutions tailored to each client’s site, scope and budget.</p>
-            <p>{c.experience||'The company brochure cites 10 years of experience. It describes a focus on reliable work, clear communication and construction tailored to each client’s site, scope and budget.'}</p>
+            <p>{c.experience||'Guided by our motto — "Your Satisfaction is Our Priority" — we focus on quality assurance, on-time delivery, a transparent process and dedicated support tailored to each client’s site, scope and budget.'}</p>
             <Blocks item={item}/>
           </div>
           <div className="about-overview-photo">
-            <Image src="/images/about-engineering-site.webp" alt="Two engineers reviewing a blueprint on a construction site"
+            <Image src="/images/jk-shared/about-site.webp" alt="Civil engineers and site team at a construction project"
               fill sizes="(min-width: 1400px) 480px, 33vw"/>
           </div>
         </div>
@@ -195,12 +195,12 @@ async function About() {
     </section>
     <HomeownerStories videos={storyVideos} eyebrow={c.storiesEyebrow} heading={c.storiesHeading}/>
     <section className="section section-sky"><div className="wrap">
-      <h2>What guides our work</h2><ReasonCards/>
+      <h2>Our customer promises</h2><ReasonCards/>
     </div></section>
     <section className="section affiliations-section" aria-labelledby="affiliations-title"><div className="wrap split affiliations">
-      <h2 id="affiliations-title">Professional and community affiliations</h2>
-      <Image className="affiliation-photo" src="/images/fm-builders-professional-gathering.webp"
-        alt="Group photo at a professional gathering" width={1440} height={1005}
+      <h2 id="affiliations-title">Why clients trust us</h2>
+      <Image className="affiliation-photo" src="/images/jk-shared/about-team.webp"
+        alt="Engineering and planning team reviewing project milestones" width={1200} height={840}
         sizes="(max-width: 610px) 92vw, (max-width: 1400px) 44vw, 605px"/>
       <ul>{affiliations.map(([name,role,logo])=><li key={name}>
         <div><strong>{name}</strong>{role&&<span>{role}</span>}</div>
@@ -209,15 +209,15 @@ async function About() {
     </div></section>
     <section className="section section-sky about-office-section" aria-labelledby="about-office-title"><div className="wrap">
       <p className="eyebrow">Our office</p>
-      <h2 id="about-office-title">Inside our Thirubuvanam studio &amp; office</h2>
+      <h2 id="about-office-title">Visit our Thirubuvanam workspace</h2>
       <div className="about-office-grid">
         <figure className="about-office-photo">
-          <Image src="/images/office-interior-1.webp" alt="JK Construction & Promoters Thirubuvanam office reception and client lounge"
-            width={1448} height={1086} sizes="(max-width: 720px) 46vw, 45vw"/>
+          <Image src="/images/jk-shared/office-1.webp" alt="Modern architectural consultation lounge and workspace"
+            width={1200} height={900} sizes="(max-width: 720px) 46vw, 45vw"/>
         </figure>
         <figure className="about-office-photo">
-          <Image src="/images/office-interior-2.webp" alt="JK Construction & Promoters Thirubuvanam office reception desk and showcase"
-            width={1280} height={960} sizes="(max-width: 720px) 46vw, 45vw"/>
+          <Image src="/images/jk-shared/office-2.webp" alt="Clean modern engineering studio and meeting desk"
+            width={1200} height={900} sizes="(max-width: 720px) 46vw, 45vw"/>
         </figure>
       </div>
     </div></section>
@@ -295,7 +295,7 @@ async function Contact({query}:{query:Query}) {
   const secondaryPhone='+91 97913 84384';
   const directEmail=c.email||'jkconstructionpromoters@gmail.com';
   return <><PageLead className="contact-page-lead" title={item?.published.title||baseTitles.contact} summary={item?.published.summary||'Tell us what you’re planning and where the work will take place.'}/>
-    <section className="section" style={{paddingBlock:'28px 44px'}}><div className="wrap contact-grid"><div className="contact-side-stack"><aside className="panel contact-info-card"><div className="contact-office-top"><span className="contact-office-tag">Our Office</span><span className="contact-office-pin" aria-hidden="true"><MapPin size={17}/></span></div><h2>Thirubuvanam Office</h2><p className="contact-office-address">{c.address||'Keela Salai Main Road, AJ Complex 1st Floor, Thirubuvanam - 612103, Thanjavur Dt'}</p><div className="contact-office-actions"><a href={c.map||'https://www.google.com/maps/search/?api=1&query=Keela+Salai+Main+Road+AJ+Complex+Thirubuvanam+612103+Thanjavur+Tamil+Nadu'} target="_blank" rel="noopener noreferrer" className="contact-location-btn"><MapPin size={15} aria-hidden="true"/><span>Open location</span><ExternalLink size={14} aria-hidden="true"/></a></div><div className="contact-office-hours"><p><strong>Customer motto:</strong> Your Satisfaction is Our Priority</p><p><strong>Services:</strong> Residential &amp; Commercial Construction, Interior Design, Planning &amp; Design, Real Estate Solutions</p></div><Blocks item={item}/></aside><aside className="panel contact-direct-card"><h3>Direct contact</h3><ul className="contact-direct-list"><li><a href={'tel:'+directPhone.replace(/\s+/g,'')} className="contact-call-btn"><Phone size={15} aria-hidden="true"/><span>Call {directPhone}</span></a></li><li><a href={'tel:'+secondaryPhone.replace(/\s+/g,'')} className="contact-call-btn"><Phone size={15} aria-hidden="true"/><span>Call {secondaryPhone}</span></a></li><li><a href={'mailto:'+directEmail}><Mail size={15} aria-hidden="true"/><span>{directEmail}</span></a></li></ul></aside></div>
+    <section className="section" style={{paddingBlock:'28px 44px'}}><div className="wrap contact-grid"><div className="contact-side-stack"><aside className="panel contact-info-card"><div className="contact-office-top"><span className="contact-office-tag">Our Office</span><span className="contact-office-pin" aria-hidden="true"><MapPin size={17}/></span></div><h2>Thirubuvanam Office</h2><p className="contact-office-address">{c.address||'Keela Salai Main Road, AJ Complex 1st Floor, Thirubuvanam - 612103, Thanjavur Dt'}</p><div className="contact-office-actions"><a href={c.map||'https://www.google.com/maps?q=10.990082740783691,79.43853759765625&z=17&hl=en'} target="_blank" rel="noopener noreferrer" className="contact-location-btn"><MapPin size={15} aria-hidden="true"/><span>Open location</span><ExternalLink size={14} aria-hidden="true"/></a></div><div className="contact-office-hours"><p><strong>Customer motto:</strong> Your Satisfaction is Our Priority</p><p><strong>Services:</strong> Residential &amp; Commercial Construction, Interior Design, Planning &amp; Design, Real Estate Solutions</p></div><Blocks item={item}/></aside><aside className="panel contact-direct-card"><h3>Direct contact</h3><ul className="contact-direct-list"><li><a href={'tel:'+directPhone.replace(/\s+/g,'')} className="contact-call-btn"><Phone size={15} aria-hidden="true"/><span>Call {directPhone}</span></a></li><li><a href={'tel:'+secondaryPhone.replace(/\s+/g,'')} className="contact-call-btn"><Phone size={15} aria-hidden="true"/><span>Call {secondaryPhone}</span></a></li><li><a href={'mailto:'+directEmail}><Mail size={15} aria-hidden="true"/><span>{directEmail}</span></a></li></ul></aside></div>
     <div className="panel"><h2>{c.quoteLabel}</h2>{project&&<p>Discuss a project like {project.published.title}.</p>}
     <ContactWhatsappWizard initialEnquiry={service?.title} projectTitle={project?.published.title} enquiryOptions={c.consultationTypes.length?c.consultationTypes:undefined} districts={c.calculatorDistricts.length?c.calculatorDistricts:undefined} whatsappNumber={c.whatsapp||c.phone||undefined}/></div></div></section></>;
 }

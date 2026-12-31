@@ -1,25 +1,25 @@
 .public-site {
-  --brand-red: #a52721;
-  --brand-red-dark: #801d19;
-  --brand-red-wash: #fff1ed;
+  --brand-accent: #e0b048;
+  --brand-accent-dark: #c99b38;
+  --brand-accent-wash: #f7f1e3;
   --motion-quick: 170ms;
   --motion-ui: 260ms;
   --motion-ease: cubic-bezier(.22, .72, .28, 1);
-  --lift-shadow: 0 12px 27px #12334e22;
+  --lift-shadow: 0 12px 27px #2c353a22;
 }
 
 .public-site .page-lead {
-  background-image: linear-gradient(to right, #24658d0a 1px, transparent 1px),
-    linear-gradient(to bottom, #24658d0a 1px, transparent 1px),
-    linear-gradient(115deg, #f5fbff, #dfeff8);
+  background-image: linear-gradient(to right, #855f100a 1px, transparent 1px),
+    linear-gradient(to bottom, #855f100a 1px, transparent 1px),
+    linear-gradient(115deg, #faf8f4, #f2ece0);
   background-size: 36px 36px, 36px 36px, cover;
 }
 
 @media screen {
   .public-site .page-lead.about-page-lead {
-    --about-banner: url('/images/about-banner.webp');
-    --about-overlay: linear-gradient(90deg, #081624f2 0%, #081624d9 46%, #08162499 65%, #0816241a 100%);
-    background-color: #081624;
+    --about-banner: url('/images/jk-banners/about.webp');
+    --about-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.96) 0%, rgba(247, 241, 227, 0.88) 46%, rgba(247, 241, 227, 0.56) 65%, rgba(247, 241, 227, 0.14) 100%);
+    background-color: #f7f1e3;
     background-image: var(--about-overlay), var(--about-banner);
     background-position: center, center 43%;
     background-size: cover;
@@ -27,9 +27,9 @@
   }
 
   .public-site .page-lead.services-page-lead {
-    --services-banner: url('/images/services-banner.webp');
-    --services-overlay: linear-gradient(90deg, #081624f2 0%, #081624d9 46%, #08162499 65%, #0816241a 100%);
-    background-color: #081624;
+    --services-banner: url('/images/jk-banners/services.webp');
+    --services-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.96) 0%, rgba(247, 241, 227, 0.88) 46%, rgba(247, 241, 227, 0.56) 65%, rgba(247, 241, 227, 0.14) 100%);
+    background-color: #f7f1e3;
     background-image: var(--services-overlay), var(--services-banner);
     background-position: center, center 52%;
     background-size: cover;
@@ -37,9 +37,9 @@
   }
 
   .public-site .page-lead.pricing-page-lead {
-    --pricing-banner: url('/images/pricing-banner.webp');
-    --pricing-overlay: linear-gradient(90deg, #081624f2 0%, #081624d9 46%, #08162499 65%, #0816241a 100%);
-    background-color: #081624;
+    --pricing-banner: url('/images/jk-banners/pricing.webp');
+    --pricing-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.96) 0%, rgba(247, 241, 227, 0.88) 46%, rgba(247, 241, 227, 0.56) 65%, rgba(247, 241, 227, 0.14) 100%);
+    background-color: #f7f1e3;
     background-image: var(--pricing-overlay), var(--pricing-banner);
     background-position: center, center center;
     background-size: cover;
@@ -47,9 +47,9 @@
   }
 
   .public-site .page-lead.careers-page-lead {
-    --careers-banner: url('/images/careers-banner.webp');
-    --careers-overlay: linear-gradient(90deg, #081624f2 0%, #081624d9 46%, #08162499 65%, #0816241a 100%);
-    background-color: #081624;
+    --careers-banner: url('/images/jk-banners/careers.webp');
+    --careers-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.96) 0%, rgba(247, 241, 227, 0.88) 46%, rgba(247, 241, 227, 0.56) 65%, rgba(247, 241, 227, 0.14) 100%);
+    background-color: #f7f1e3;
     background-image: var(--careers-overlay), var(--careers-banner);
     background-position: center, center 25%;
     background-size: cover;
@@ -57,9 +57,9 @@
   }
 
   .public-site .page-lead.contact-page-lead {
-    --contact-banner: url('/images/contact-banner.webp');
-    --contact-overlay: linear-gradient(90deg, #081624f2 0%, #081624d9 46%, #08162499 65%, #0816241a 100%);
-    background-color: #081624;
+    --contact-banner: url('/images/jk-banners/contact.webp');
+    --contact-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.96) 0%, rgba(247, 241, 227, 0.88) 46%, rgba(247, 241, 227, 0.56) 65%, rgba(247, 241, 227, 0.14) 100%);
+    background-color: #f7f1e3;
     background-image: var(--contact-overlay), var(--contact-banner);
     background-position: center, center 55%;
     background-size: cover;
@@ -68,9 +68,9 @@
   }
 
   .public-site .page-lead.projects-page-lead {
-    --projects-banner: url('/images/projects-banner.webp');
-    --projects-overlay: linear-gradient(90deg, #081624f2 0%, #081624d9 46%, #08162499 65%, #0816241a 100%);
-    background-color: #081624;
+    --projects-banner: url('/images/jk-banners/projects.webp');
+    --projects-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.96) 0%, rgba(247, 241, 227, 0.88) 46%, rgba(247, 241, 227, 0.56) 65%, rgba(247, 241, 227, 0.14) 100%);
+    background-color: #f7f1e3;
     background-image: var(--projects-overlay), var(--projects-banner);
     background-position: center, center center;
     background-size: cover;
@@ -78,9 +78,9 @@
   }
 
   .public-site .page-lead.calculator-page-lead {
-    --calculator-banner: url('/images/hero-villa-4.webp');
-    --calculator-overlay: linear-gradient(90deg, #081624f2 0%, #081624d9 46%, #08162499 65%, #0816241a 100%);
-    background-color: #081624;
+    --calculator-banner: url('/images/jk-banners/calculator.webp');
+    --calculator-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.96) 0%, rgba(247, 241, 227, 0.88) 46%, rgba(247, 241, 227, 0.56) 65%, rgba(247, 241, 227, 0.14) 100%);
+    background-color: #f7f1e3;
     background-image: var(--calculator-overlay), var(--calculator-banner);
     background-position: center, center center;
     background-size: cover;
@@ -88,89 +88,91 @@
   }
 
   .public-site :is(.about-page-lead, .services-page-lead, .pricing-page-lead, .careers-page-lead, .contact-page-lead, .projects-page-lead, .calculator-page-lead) :is(h1, p, .breadcrumb, .breadcrumb a) {
-    color: #fff;
+    color: #2c353a;
   }
 }
 
 @media screen and (max-width:1100px) {
   .public-site .page-lead.about-page-lead {
-    --about-overlay: linear-gradient(90deg, #081624ed 0%, #081624d9 57%, #0816247d 100%);
+    --about-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.95) 0%, rgba(247, 241, 227, 0.86) 57%, rgba(247, 241, 227, 0.45) 100%);
   }
 
   .public-site .page-lead.services-page-lead {
-    --services-overlay: linear-gradient(90deg, #081624ed 0%, #081624d9 57%, #0816247d 100%);
+    --services-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.95) 0%, rgba(247, 241, 227, 0.86) 57%, rgba(247, 241, 227, 0.45) 100%);
   }
 
   .public-site .page-lead.pricing-page-lead {
-    --pricing-overlay: linear-gradient(90deg, #081624ed 0%, #081624d9 57%, #0816247d 100%);
+    --pricing-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.95) 0%, rgba(247, 241, 227, 0.86) 57%, rgba(247, 241, 227, 0.45) 100%);
   }
 
   .public-site .page-lead.careers-page-lead {
-    --careers-overlay: linear-gradient(90deg, #081624ed 0%, #081624d9 57%, #0816247d 100%);
+    --careers-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.95) 0%, rgba(247, 241, 227, 0.86) 57%, rgba(247, 241, 227, 0.45) 100%);
   }
 
   .public-site .page-lead.contact-page-lead {
-    --contact-overlay: linear-gradient(90deg, #081624ed 0%, #081624d9 57%, #0816247d 100%);
+    --contact-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.95) 0%, rgba(247, 241, 227, 0.86) 57%, rgba(247, 241, 227, 0.45) 100%);
   }
 
   .public-site .page-lead.projects-page-lead {
-    --projects-overlay: linear-gradient(90deg, #081624ed 0%, #081624d9 57%, #0816247d 100%);
+    --projects-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.95) 0%, rgba(247, 241, 227, 0.86) 57%, rgba(247, 241, 227, 0.45) 100%);
   }
 
   .public-site .page-lead.calculator-page-lead {
-    --calculator-overlay: linear-gradient(90deg, #081624ed 0%, #081624d9 57%, #0816247d 100%);
+    --calculator-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.95) 0%, rgba(247, 241, 227, 0.86) 57%, rgba(247, 241, 227, 0.45) 100%);
   }
 }
 
 @media screen and (max-width:650px) {
   .public-site .page-lead.about-page-lead {
-    --about-banner: url('/images/about-banner-mobile.webp');
-    --about-overlay: linear-gradient(90deg, #081624bf, #08162473);
+    --about-banner: url('/images/jk-banners/about-mobile.webp');
+    --about-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.94), rgba(247, 241, 227, 0.76));
   }
 
   .public-site .page-lead.services-page-lead {
-    --services-overlay: linear-gradient(90deg, #081624bf, #08162473);
+    --services-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.94), rgba(247, 241, 227, 0.76));
   }
 
   .public-site .page-lead.pricing-page-lead {
-    --pricing-overlay: linear-gradient(90deg, #081624bf, #08162473);
+    --pricing-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.94), rgba(247, 241, 227, 0.76));
   }
 
   .public-site .page-lead.careers-page-lead {
-    --careers-overlay: linear-gradient(90deg, #081624bf, #08162473);
+    --careers-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.94), rgba(247, 241, 227, 0.76));
   }
 
   .public-site .page-lead.contact-page-lead {
-    --contact-overlay: linear-gradient(90deg, #081624bf, #08162473);
+    --contact-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.94), rgba(247, 241, 227, 0.76));
   }
 
   .public-site .page-lead.projects-page-lead {
-    --projects-overlay: linear-gradient(90deg, #081624bf, #08162473);
+    --projects-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.94), rgba(247, 241, 227, 0.76));
   }
 
   .public-site .page-lead.calculator-page-lead {
-    --calculator-overlay: linear-gradient(90deg, #081624bf, #08162473);
+    --calculator-overlay: linear-gradient(90deg, rgba(250, 248, 244, 0.94), rgba(247, 241, 227, 0.76));
   }
 }
 
 .public-site .photo-story {
-  background: linear-gradient(135deg, #081624 0%, #102a45 55%, #163d61 100%);
+  background: linear-gradient(135deg, #1e252a 0%, #283036 55%, #2c353a 100%);
 }
 
 .public-site .consult-band {
-  background: linear-gradient(120deg, #153b72 12%, #205a82 77%, #24658d);
+  background: linear-gradient(120deg, #1e252a 0%, #2c353a 100%);
+  border-top: 3px solid #e0b048;
 }
 
 .public-site .button:not(.button-outline, .button-white) {
-  background-color: var(--brand-red);
-  background-image: linear-gradient(120deg, transparent, #0003);
-  border-color: var(--brand-red);
-  color: white;
+  background-color: #1e252a;
+  background-image: none;
+  border-color: #1e252a;
+  color: #ffffff;
 }
 
 .public-site .button:not(.button-outline, .button-white):is(:hover, :focus-visible):not(:disabled) {
-  background-color: var(--brand-red-dark);
-  border-color: var(--brand-red-dark);
+  background-color: #e0b048;
+  border-color: #e0b048;
+  color: #1e252a;
 }
 
 .public-site .main-nav>.nav-group>a {
@@ -184,7 +186,7 @@
   inset: auto 0 7px;
   height: 2px;
   border-radius: 2px;
-  background: var(--brand-red);
+  background: var(--brand-accent);
   transform: scaleX(0);
   transform-origin: left;
 }
@@ -195,11 +197,12 @@
 
 .public-site .main-nav a:is([aria-current="page"], :hover),
 .public-site .drawer nav a[aria-current="page"] {
-  color: var(--brand-red);
+  color: #2c353a;
 }
 
 .public-site :is(.service-card, .reason-cards article) .card-icon {
-  color: var(--brand-red);
+  color: #e0b048;
+  background: #1e252a;
 }
 
 .public-site .nav-group details[open] summary svg {
@@ -257,7 +260,7 @@
   }
 
   .public-site :is(input, select, textarea):focus-visible {
-    box-shadow: 0 0 0 4px #2c779522;
+    box-shadow: 0 0 0 4px #855f1022;
   }
 
   .public-site .button:active:not(:disabled) {
@@ -283,10 +286,10 @@
   }
 
   .public-site .header-engineer-guide {
-    display: inline-flex;
+    display: none;
     align-items: center;
     gap: 2px;
-    color: #a52721;
+    color: #855f10;
     pointer-events: none;
     user-select: none;
     flex-shrink: 0;
@@ -370,7 +373,9 @@
   }
 
   .public-site .header-estimate.header-estimate-shake {
-    animation: estimateShake 2.4s ease-in-out infinite;
+    animation: estimateFlip 2.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    transform-origin: center;
+    backface-visibility: visible;
     will-change: transform;
   }
 
@@ -378,6 +383,18 @@
   .public-site .drawer-inner > .button {
     position: relative;
     overflow: hidden;
+  }
+
+  .public-site .hero .button.hero-calc-shine {
+    background-color: #e0b048;
+    border-color: #e0b048;
+    color: #1e252a;
+  }
+
+  .public-site .hero .button.hero-calc-shine:is(:hover, :focus-visible):not(:disabled) {
+    background-color: #f0d07a;
+    border-color: #f0d07a;
+    color: #1e252a;
   }
 
   .public-site .hero .button.hero-calc-shine::after,
@@ -408,32 +425,15 @@
     }
   }
 
-  @keyframes estimateShake {
-
+  @keyframes estimateFlip {
     0%,
-    55%,
+    60% {
+      transform: perspective(600px) rotateX(0deg);
+    }
+
+    88%,
     100% {
-      transform: translateX(0) rotate(0deg);
-    }
-
-    62% {
-      transform: translateX(-3px) rotate(-2.2deg);
-    }
-
-    68% {
-      transform: translateX(3px) rotate(2.2deg);
-    }
-
-    74% {
-      transform: translateX(-2.5px) rotate(-1.6deg);
-    }
-
-    80% {
-      transform: translateX(2.5px) rotate(1.6deg);
-    }
-
-    86% {
-      transform: translateX(-1px) rotate(-0.8deg);
+      transform: perspective(600px) rotateX(360deg);
     }
   }
 
@@ -622,8 +622,8 @@
 }
 
 .public-site .service-card .card-icon {
-  background: linear-gradient(140deg, var(--brand-red-wash), #fff9f6);
-  border: 1px solid #edcfc8;
+  background: #1e252a;
+  border: 1px solid #2c353a;
 }
 
 .public-site .consult-icon {
@@ -632,16 +632,16 @@
   height: 43px;
   place-items: center;
   border-radius: 12px;
-  background: #ffffff24;
-  color: #fff;
+  background: #faf8f4;
+  color: #2c353a;
   margin-bottom: 11px;
 }
 
 .public-site .reason-cards article {
-  border: 1px solid #d2e4ee;
+  border: 1px solid #e2dacb;
   border-radius: 11px;
   padding: 17px;
-  background: linear-gradient(145deg, #fff, #f1f8fc);
+  background: linear-gradient(145deg, #fff, #faf8f4);
 }
 
 .public-site .reason-cards h3 {
@@ -658,19 +658,19 @@
   border: 0;
   border-radius: 14px;
   padding: clamp(16px, 2.1vw, 26px);
-  background: #15324d;
-  color: #f1f9ff;
+  background: #1e252a;
+  color: #ffffff;
 }
 
 .public-site .reason-photo-cards h3 {
-  color: #fff;
+  color: #ffffff;
   margin: 0;
   width: fit-content;
   font-size: min(1.35rem, 5.6cqi);
   white-space: nowrap;
-  background: #0a1b30;
-  border-radius: 3px;
-  box-shadow: 0 0 0 5px #0a1b30;
+  background: rgba(30, 37, 42, 0.88);
+  border-radius: 4px;
+  box-shadow: 0 0 0 5px rgba(30, 37, 42, 0.88);
 }
 
 .reason-photo {
@@ -788,5 +788,39 @@
       opacity: 1;
       transform: translateY(0) scale(1);
     }
+  }
+}
+
+.section-sky:has(.timeline-slide-in) {
+  overflow-x: clip;
+}
+
+.timeline-slide-in li {
+  opacity: 0;
+  transform: translate3d(calc(100% + 80px), 0, 0);
+  will-change: transform, opacity;
+}
+
+.timeline-slide-in[data-visible='true'] li {
+  animation: timelineSlideInRight 680ms cubic-bezier(0.22, 1, 0.36, 1) calc(var(--step-idx, 0) * 140ms) both;
+}
+
+@keyframes timelineSlideInRight {
+  0% {
+    opacity: 0;
+    transform: translate3d(calc(100% + 80px), 0, 0);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .timeline-slide-in li,
+  .timeline-slide-in[data-visible='true'] li {
+    opacity: 1;
+    transform: none;
+    animation: none;
   }
 }

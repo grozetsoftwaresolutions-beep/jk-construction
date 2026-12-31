@@ -1,9 +1,9 @@
-.quick-estimate { background:linear-gradient(130deg,#eaf6fb,#f7fbfd 75%); border-bottom:1px solid #d9e8f0; }
+.quick-estimate { background:linear-gradient(130deg,#f7f1e3,#faf8f4 75%); border-bottom:1px solid #e2dacb; }
 .quick-estimate-layout { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.18fr); gap:clamp(18px,3.5vw,48px); align-items:stretch; }
-.quick-estimate-photo { position:relative; overflow:hidden; min-height:420px; border-radius:15px; background:#214356; margin:0; }
+.quick-estimate-photo { position:relative; overflow:hidden; min-height:420px; border-radius:15px; background:#e0b048; margin:0; }
 .quick-estimate-photo img { object-fit:cover; object-position:50% 53%; }
-.quick-estimate-photo figcaption { position:absolute; inset:auto auto 15px 15px; background:#12283ce8; color:#fff; padding:4px 10px; border-radius:5px; font-size:.8rem; }
-.quick-estimate-card { min-width:0; padding:clamp(18px,3vw,38px); border:1px solid #d2e4ee; border-top:3px solid var(--brand-red); border-radius:15px; background:white; box-shadow:0 12px 30px #17395010; }
+.quick-estimate-photo figcaption { position:absolute; inset:auto auto 15px 15px; background:rgba(224, 176, 72, 0.91); color:#2c353a; padding:4px 10px; border-radius:5px; font-size:.8rem; }
+.quick-estimate-card { min-width:0; padding:clamp(18px,3vw,38px); border:1px solid #e2dacb; border-top:3px solid var(--brand-accent); border-radius:15px; background:white; box-shadow:0 12px 30px #855f1010; }
 .quick-estimate-card > p { color:var(--muted); margin:8px 0 20px; }
 .quick-estimate-form { gap:13px; }
 .quick-estimate-form label { display:block; }
@@ -24,8 +24,23 @@
   .quick-estimate-layout { grid-template-columns:minmax(0,1fr); }
   .quick-estimate-photo { min-height:clamp(215px,53vw,360px); }
 }
+@media (min-width:741px) {
+  .quick-estimate { display:none; }
+  .home-featured-reorder {
+    display:flex;
+    flex-direction:column;
+  }
+  .home-featured-reorder > * {
+    min-width:0;
+    width:100%;
+  }
+  .home-featured-reorder > section[aria-labelledby="home-projects-title"] {
+    order:-1;
+  }
+}
 @media (max-width:740px) {
   .quick-estimate { display:none; }
+  .home-featured-reorder { display:contents; }
 }
 @media(max-width:480px) {
   .quick-estimate-form .form-grid { grid-template-columns:minmax(0,1fr); }

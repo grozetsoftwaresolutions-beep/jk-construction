@@ -1,6 +1,7 @@
 import type {Metadata} from 'next';
 import {publicOrigin} from '@/lib/http';
 import '@fontsource-variable/manrope';
+import '@fontsource-variable/playfair-display';
 import './style.css';
 import './(public)/estimate.css';
 

@@ -7,26 +7,35 @@ import { inr, tierUpperFloorRatePaise, type Catalog } from '@/lib/estimate';
 import styles from './pricing-showcase.module.css';
 
 const tierMeta: Record<string, { badge: string; highlights: string[]; featured?: boolean }> = {
+  basic: {
+    badge: 'Economy & Quality',
+    highlights: [
+      '550D CRS steel & Ultratech / Dalmia cement',
+      'Flyash / Country Brick with M-Sand & P-Sand',
+      'Finolex plumbing, Berger paint & Godrej locks',
+    ],
+  },
   standard: {
-    badge: 'Practical Build',
+    badge: 'Value for Money',
     featured: true,
     highlights: [
-      'Durable everyday structural & finishing materials',
-      'Straightforward, low-maintenance fixture budget',
-      'Stage-wise site quality & curing checks',
+      'JSW / Shyam (Primary) steel & Chamber Bricks',
+      'Parryware fittings & Legrand / Lisha switches',
+      'Tiles ₹60 / ₹60 (up to) & MS / SS railing',
     ],
   },
   premium: {
-    badge: 'Most Popular',
+    badge: 'Premium Home',
     highlights: [
-      'Upgraded flooring & refined interior detailing',
-      'Wider choice of kitchen & bathroom fixtures',
-      'Balanced specification for modern family homes',
+      'TATA steel & Wirecut Bricks with Ultratech / Dalmia',
+      'Finolex wires, Parryware fittings & Legrand switches',
+      'Teak Wood / UPVC windows & tiles ₹70 / ₹50 (up to)',
     ],
   },
 };
 
 const tierIcons = new Map([
+  ['basic', Package],
   ['standard', House],
   ['premium', Building2],
 ]);
@@ -35,14 +44,15 @@ export function PricingShowcase({ config }: { config: Catalog }) {
   const tiers = config.tiers.filter((t) => t.unit === 'area' && t.id !== 'luxury');
   const [expandedId, setExpandedId] = useState<string | null>(null);
   const [calcClicked, setCalcClicked] = useState(false);
-  const [mobileTier, setMobileTier] = useState<'standard' | 'premium'>('standard');
+  const [mobileTierIndex, setMobileTierIndex] = useState(0);
   const [mobileCompare, setMobileCompare] = useState(false);
 
-  const standardTier = tiers.find((t) => t.id === 'standard');
-  const premiumTier = tiers.find((t) => t.id === 'premium');
-  const compareSpecs = config.specs.filter(
-    (s) => Boolean(standardTier?.specs[s.id]?.trim()) || Boolean(premiumTier?.specs[s.id]?.trim())
+  const safeMobileIndex = Math.min(mobileTierIndex, Math.max(0, tiers.length - 1));
+  const compareSpecs = config.specs.filter((s) =>
+    tiers.some((tier) => Boolean(tier.specs[s.id]?.trim()))
   );
+  const compareExcludes = tiers.some((tier) => tier.excludes.length > 0);
+  const slideOffset = tiers.length > 0 ? -(safeMobileIndex * 100) / tiers.length : 0;
 
   return (
     <section className={styles.section} aria-labelledby="pricing-tiers-heading">
@@ -50,9 +60,9 @@ export function PricingShowcase({ config }: { config: Catalog }) {
         <div className={styles.introRow}>
           <div>
             <p className={styles.eyebrow}>Residential Construction Packages</p>
-            <h2 id="pricing-tiers-heading" className={styles.heading}>Choose a specification tier to estimate</h2>
+            <h2 id="pricing-tiers-heading" className={styles.heading}>Compare our building packages</h2>
             <p className={styles.subtext}>
-              Compare our Standard and Premium planning tiers, then calculate a floor-by-floor estimate for your plot.
+              Compare our Basic, Standard and Premium planning tiers, then calculate a floor-by-floor estimate for your plot.
             </p>
           </div>
           <div className={styles.calcActions}>
@@ -76,69 +86,110 @@ export function PricingShowcase({ config }: { config: Catalog }) {
           </div>
         </div>
 
-        <div className={styles.mobileTierTabs} role="tablist" aria-label="Choose package tier">
-          <button
-            type="button"
-            role="tab"
-            aria-selected={!mobileCompare && mobileTier === 'standard'}
-            className={`${styles.mobileTierBtn} ${styles.mobileTierBtnStandard} ${!mobileCompare && mobileTier === 'standard' ? styles.mobileTierBtnActive : ''}`}
-            onClick={() => {
-              setMobileCompare(false);
-              setMobileTier('standard');
-            }}
-          >
-            Standard
-          </button>
-          <button
-            type="button"
-            role="tab"
-            aria-selected={!mobileCompare && mobileTier === 'premium'}
-            className={`${styles.mobileTierBtn} ${styles.mobileTierBtnPremium} ${!mobileCompare && mobileTier === 'premium' ? styles.mobileTierBtnActive : ''}`}
-            onClick={() => {
-              setMobileCompare(false);
-              setMobileTier('premium');
-            }}
-          >
-            Premium
-          </button>
+        <div className={styles.mobileTierTabs} data-tiers={tiers.length} role="tablist" aria-label="Choose package tier">
+          {tiers.map((tier, idx) => {
+            const tabTone =
+              tier.id === 'standard'
+                ? styles.mobileTierBtnStandard
+                : tier.id === 'premium'
+                  ? styles.mobileTierBtnPremium
+                  : styles.mobileTierBtnBasic;
+            const active = !mobileCompare && safeMobileIndex === idx;
+            return (
+              <button
+                key={tier.id}
+                type="button"
+                role="tab"
+                aria-selected={active}
+                className={`${styles.mobileTierBtn} ${tabTone} ${active ? styles.mobileTierBtnActive : ''}`}
+                onClick={() => {
+                  setMobileCompare(false);
+                  setMobileTierIndex(idx);
+                }}
+              >
+                {tier.name}
+              </button>
+            );
+          })}
         </div>
 
-        {mobileCompare && standardTier && premiumTier && (
-          <div className={styles.mobileCompareView} aria-label="Standard vs Premium vendor and specification comparison">
-            <div className={styles.mobileCompareHeader}>
-              <div className={styles.mobileCompareColHead}>
-                <span className={styles.mobileCompareTierLabel}>Standard</span>
-                <strong className={styles.mobileCompareRate}>
-                  {standardTier.ratePaise !== null ? `${inr(standardTier.ratePaise)}/sq.ft` : 'Custom'}
-                </strong>
+        {mobileCompare && tiers.length >= 2 && (
+          <div className={styles.mobileCompareView} aria-label="Package specification comparison">
+            <div className={styles.mobileCompareScroll}>
+              <div
+                className={styles.mobileCompareHeader}
+                style={{ gridTemplateColumns: `repeat(${tiers.length}, minmax(0, 1fr))` }}
+              >
+                {tiers.map((tier) => (
+                  <div
+                    key={tier.id}
+                    className={`${styles.mobileCompareColHead} ${
+                      tier.id === 'premium'
+                        ? styles.mobileCompareColPremium
+                        : tier.id === 'basic'
+                          ? styles.mobileCompareColBasic
+                          : ''
+                    }`}
+                  >
+                    <span className={styles.mobileCompareTierLabel}>{tier.name}</span>
+                    <strong className={styles.mobileCompareRate}>
+                      {tier.ratePaise !== null ? `${inr(tier.ratePaise)}/sq.ft` : 'Custom'}
+                    </strong>
+                  </div>
+                ))}
               </div>
-              <div className={`${styles.mobileCompareColHead} ${styles.mobileCompareColPremium}`}>
-                <span className={styles.mobileCompareTierLabel}>Premium</span>
-                <strong className={styles.mobileCompareRate}>
-                  {premiumTier.ratePaise !== null ? `${inr(premiumTier.ratePaise)}/sq.ft` : 'Custom'}
-                </strong>
-              </div>
-            </div>
-            <div className={styles.mobileCompareRows}>
-              {compareSpecs.map((spec) => (
-                <div key={spec.id} className={styles.mobileCompareRow}>
-                  <div className={styles.mobileCompareSpecName}>{spec.name}</div>
-                  <div className={styles.mobileCompareCols}>
-                    <div className={styles.mobileCompareCell}>
-                      {standardTier.specs[spec.id]?.trim() || '—'}
-                    </div>
-                    <div className={`${styles.mobileCompareCell} ${styles.mobileCompareCellPremium}`}>
-                      {premiumTier.specs[spec.id]?.trim() || '—'}
+              <div className={styles.mobileCompareRows}>
+                {compareSpecs.map((spec) => (
+                  <div key={spec.id} className={styles.mobileCompareRow}>
+                    <div className={styles.mobileCompareSpecName}>{spec.name}</div>
+                    <div
+                      className={styles.mobileCompareCols}
+                      style={{ gridTemplateColumns: `repeat(${tiers.length}, minmax(0, 1fr))` }}
+                    >
+                      {tiers.map((tier) => (
+                        <div
+                          key={tier.id}
+                          className={`${styles.mobileCompareCell} ${
+                            tier.id === 'premium' ? styles.mobileCompareCellPremium : ''
+                          }`}
+                        >
+                          {tier.specs[spec.id]?.trim() || '—'}
+                        </div>
+                      ))}
                     </div>
                   </div>
-                </div>
-              ))}
+                ))}
+                {compareExcludes && (
+                  <div className={styles.mobileCompareRow}>
+                    <div className={styles.mobileCompareSpecName}>Exclusions / Extra Charges</div>
+                    <div
+                      className={styles.mobileCompareCols}
+                      style={{ gridTemplateColumns: `repeat(${tiers.length}, minmax(0, 1fr))` }}
+                    >
+                      {tiers.map((tier) => (
+                        <div key={tier.id} className={styles.mobileCompareCell}>
+                          {tier.excludes.join(' ') || '—'}
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
+              </div>
             </div>
           </div>
         )}
 
         <div className={`${styles.mobileCarouselViewport} ${mobileCompare ? styles.mobileViewportHidden : ''}`}>
-          <div className={`${styles.grid} ${mobileTier === 'premium' ? styles.gridShowPremium : ''}`}>
+          <div
+            className={styles.grid}
+            data-tiers={tiers.length}
+            style={
+              {
+                '--mobile-tier-count': String(Math.max(1, tiers.length)),
+                '--mobile-tier-offset': `${slideOffset}%`,
+              } as React.CSSProperties
+            }
+          >
           {tiers.map((tier, idx) => {
             const Icon = tierIcons.get(tier.id) ?? Package;
             const meta = tierMeta[tier.id];
@@ -229,6 +280,12 @@ export function PricingShowcase({ config }: { config: Catalog }) {
                       </dl>
                     )}
                   </>
+                )}
+
+                {tier.excludes.length > 0 && (
+                  <p className={styles.excludesNote}>
+                    <strong>Exclusions:</strong> {tier.excludes.join(' ')}
+                  </p>
                 )}
 
                 <div className={styles.actions}>

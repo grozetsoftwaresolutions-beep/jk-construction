@@ -49,7 +49,7 @@ export function HomeSocial({
 
   return <section className={`section ${styles.section}`} aria-labelledby="home-social-title">
     <div className="wrap">
-      <h2 id="home-social-title">Connect with <span className={styles.headingAccent}>JK Construction &amp; Promoters</span></h2>
+      <h2 id="home-social-title">Follow our <span className={styles.headingAccent}>latest work</span></h2>
       <ul className={styles.grid}>
         {profiles.map(({platform,account,action,href,icon:Icon,theme})=>{
           const stat=counts[platform];

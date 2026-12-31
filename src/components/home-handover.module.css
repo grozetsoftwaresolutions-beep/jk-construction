@@ -1,9 +1,9 @@
 .section {
-  background:#f5f9fc;
+  background:#faf8f4;
 }
 
 .section h2 em {
-  color:var(--brand-red);
+  color:var(--brand-accent);
   font-style:normal;
 }
 
@@ -27,7 +27,7 @@
   aspect-ratio:3 / 2;
   overflow:hidden;
   border-radius:14px;
-  background:#e5f1f8;
+  background:#f7f1e3;
 }
 
 .photo img {
@@ -59,8 +59,8 @@
   height:44px;
   margin-bottom:12px;
   border-radius:10px;
-  background:var(--brand-red-wash);
-  color:var(--brand-red);
+  background:var(--brand-accent-wash);
+  color:var(--brand-accent);
 }
 
 .details p {

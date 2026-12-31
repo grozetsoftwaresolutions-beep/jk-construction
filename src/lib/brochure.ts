@@ -26,16 +26,16 @@ export const reasons = [
 export const aftercare = 'Your satisfaction is our priority. Confirm the maintenance scope and support terms with JK Construction & Promoters for your project.';
 
 export const faq = [
-  ['Can I start with planning only?','Yes. At JK Construction & Promoters, you can begin with architectural planning, 3D elevation, structural design, interior design, or cost estimation as a standalone scope before committing to full construction.'],
-  ['What should I bring to a consultation?','Visit our office at Keela Salai Main Road, AJ Complex 1st Floor, Thirubuvanam - 612103, Thanjavur Dt (or call/WhatsApp +91 99408 50190 / +91 97913 84384) with your plot dimensions, site locality, and room requirements. Keep private ownership documents for secure review only.'],
-  ['Do you take on labour contract work?','Yes. JK Construction & Promoters undertakes turnkey Total Contracts, Labour Contracts, Residential & Commercial Construction, Interior Design, Planning & Design, and Real Estate Solutions—with clear site supervision, material procurement, and stage-wise measurement terms before starting.'],
-  ['How much does house construction cost per sq.ft?','At JK Construction & Promoters, residential construction estimates depend on built-up area, soil conditions, structural design, package tier, and finishing selections. Use our cost calculator for a quick estimate or call +91 99408 50190 for a tailored quote.'],
-  ['How do Standard and Premium construction packages differ?','Our Standard package covers durable everyday structural and finishing materials, while our Premium package offers upgraded flooring, refined interior detailing, and a wider choice of kitchen and bathroom fixtures.'],
-  ['How are payments structured during construction?','JK Construction & Promoters follows a transparent, milestone-based process tied to verified site progress—such as foundation, plinth beam, lintel, roof slab, masonry, plastering, and finishing—led by Er. Abdur Rahman.'],
-  ['How long does a typical residential build take?','On-time delivery is one of our core commitments. Typical timelines depend on built-up area, site conditions, and finishing selections, and are confirmed in a stage-wise schedule before work begins.'],
-  ['Can I customise the floor plan or material brands?','Yes. Every layout is customised to your plot orientation, Vastu, and family needs during planning, and material brands or fixtures can be upgraded at finishing stages with clear rate differences agreed in advance.'],
-  ['What support is available after completion?','Your satisfaction is our priority. JK Construction & Promoters provides dedicated support and technical guidance for your home, with aftercare scope confirmed in your written agreement.'],
-  ['Where do you work?','JK Construction & Promoters is headquartered at Keela Salai Main Road, AJ Complex 1st Floor, Thirubuvanam - 612103, Thanjavur Dt, and serves Thirubuvanam, Kumbakonam, Thanjavur, and the surrounding Delta District.'],
+  ['Can you handle design and planning first before construction?','Yes. At JK Construction & Promoters, you can begin with architectural planning, 3D elevation, structural design, interior design, or cost estimation as a standalone scope before committing to full construction.'],
+  ['What details do I need for our first meeting?','Visit our office at Keela Salai Main Road, AJ Complex 1st Floor, Thirubuvanam - 612103, Thanjavur Dt (or call/WhatsApp +91 99408 50190 / +91 97913 84384) with your plot dimensions, site locality, and room requirements. Keep private ownership documents for secure review only.'],
+  ['Do you offer labour-only construction contracts?','Yes. JK Construction & Promoters undertakes turnkey Total Contracts, Labour Contracts, Residential & Commercial Construction, Interior Design, Planning & Design, and Real Estate Solutions—with clear site supervision, material procurement, and stage-wise measurement terms before starting.'],
+  ['How is the construction cost per sq.ft calculated?','At JK Construction & Promoters, residential construction estimates depend on built-up area, soil conditions, structural design, package tier, and finishing selections. Use our cost calculator for a quick estimate or call +91 99408 50190 for a tailored quote.'],
+  ['What is the difference between Basic, Standard and Premium packages?','JK Construction & Promoters offers three residential packages: Basic (₹2,400/sq.ft) for economy and quality construction, Standard (₹2,500/sq.ft) for value-for-money upgrades like JSW / Shyam (Primary) steel, Chamber Bricks, Parryware fittings and Legrand / Lisha switches, and Premium (₹2,600/sq.ft) with TATA steel, Wirecut Bricks, Finolex wires, Legrand switches and Teak Wood / UPVC windows. Septic tank, water tank and compound wall charges are extra.'],
+  ['How do stage-wise payments work?','JK Construction & Promoters follows a transparent, milestone-based process tied to verified site progress—such as foundation, plinth beam, lintel, roof slab, masonry, plastering, and finishing—led by Er. Abdur Rahman.'],
+  ['What is the usual timeline to complete a home?','On-time delivery is one of our core commitments. Typical timelines depend on built-up area, site conditions, and finishing selections, and are confirmed in a stage-wise schedule before work begins.'],
+  ['Can I choose my own layout, Vastu, and material brands?','Yes. Every layout is customised to your plot orientation, Vastu, and family needs during planning, and material brands or fixtures can be upgraded at finishing stages with clear rate differences agreed in advance.'],
+  ['Do you provide support after key handover?','Your satisfaction is our priority. JK Construction & Promoters provides dedicated support and technical guidance for your home, with aftercare scope confirmed in your written agreement.'],
+  ['Which locations do you serve?','JK Construction & Promoters is headquartered at Keela Salai Main Road, AJ Complex 1st Floor, Thirubuvanam - 612103, Thanjavur Dt, and serves Thirubuvanam, Kumbakonam, Thanjavur, and the surrounding Delta District.'],
 ] as const;
 export const process = [
   ['Consultation','Tell us the locality, scope and priorities.'],
@@ -48,18 +48,15 @@ export const process = [
 ];
 
 export const founderTimeline = [
-  ['2012 · Civil engineering', 'Completed a B.E. in Civil Engineering and began his career at Landmark & Planners in Kumbakonam, working alongside Er. Gandhi.'],
-  ['2014 · Quality assurance at L&T', 'Joined L&T as a Quality Assurance and Quality Control (QA/QC) Engineer.'],
-  ['Project engineering in the UAE', 'Worked as a Project Engineer at Al Bader Construction & General Contracting.'],
-  ['JK Construction & Promoters · Thirubuvanam', 'Leads the company’s civil engineering and construction work in Thirubuvanam and the Delta District, with a focus on quality assurance, on-time delivery, transparent process and dedicated support.'],
+  ['Planning & Design', 'Thoughtful floor plans, elevations and cost estimation shaped around your plot, budget and lifestyle.'],
+  ['Quality Assurance', 'Trusted materials and stage-by-stage site checks to deliver strong, lasting construction.'],
+  ['On-Time Delivery', 'Structured scheduling and coordinated execution designed to keep your project on timeline.'],
+  ['JK Construction & Promoters · Thirubuvanam', 'Led by Er. Abdur Rahman across Thirubuvanam and the Delta District, driven by a transparent process and dedicated support.'],
 ] as const;
 
 export const founderAffiliations = [
-  ['Building Technocrats Welfare Association of Kumbakonam','Joint Secretary, 2024–2025','building-technocrats'],
-  ['Federation of All Civil Engineers Association of Tamilnadu and Pondi','','faceat'],
-  ['Junior Chamber International','Past Treasurer, 2022','jci'],
-  ['Builders Association of India','','builders-association-india'],
-  ['BNI (Business Network International)','','bni'],
-  ['YES (Young Entrepreneur School)','','yes'],
-  ['Rotary International','','rotary'],
+  ['Quality Assurance','Strict quality checks at every stage of construction',''],
+  ['On-Time Delivery','Clear schedules and coordinated site supervision',''],
+  ['Transparent Process','Honest communication and milestone-based updates',''],
+  ['Dedicated Support','Responsive guidance from planning through handover',''],
 ] as const;

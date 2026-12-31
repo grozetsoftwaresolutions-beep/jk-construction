@@ -31,6 +31,7 @@ export interface CalcText {
   publishedPackages: string;
   planningPackages: string;
   badges: {
+    economy: string;
     practical: string;
     popular: string;
   };
@@ -157,8 +158,8 @@ export const CALC_TEXT: Record<CalcLang, CalcText> = {
     floorsShownInPreview: (n) => `${n} ${n === 1 ? 'floor' : 'floors'} shown in preview.`,
     publishedPackages: 'Published residential packages',
     planningPackages: 'Residential planning packages',
-    badges: { practical: 'Practical Build', popular: 'Most Popular' },
-    tierNames: { standard: 'Standard', premium: 'Premium' },
+    badges: { economy: 'Economy & Quality', practical: 'Value for Money', popular: 'Premium Home' },
+    tierNames: { basic: 'Basic', standard: 'Standard', premium: 'Premium' },
     perSqft: 'per sq.ft',
     groundTag: 'Ground',
     upperFloorsTag: '1st–3rd floors',
@@ -288,8 +289,8 @@ export const CALC_TEXT: Record<CalcLang, CalcText> = {
     floorsShownInPreview: (n) => `முன்னோட்டத்தில் ${n} ${n === 1 ? 'தளம்' : 'தளங்கள்'} காட்டப்படுகிறது.`,
     publishedPackages: 'வெளியிடப்பட்ட குடியிருப்பு தொகுப்புகள்',
     planningPackages: 'குடியிருப்பு திட்டமிடல் தொகுப்புகள்',
-    badges: { practical: 'நடைமுறை தொகுப்பு', popular: 'அதிகம் விரும்பப்படுவது' },
-    tierNames: { standard: 'ஸ்டாண்டர்ட் (Standard)', premium: 'பிரீமியம் (Premium)' },
+    badges: { economy: 'பொருளாதார தொகுப்பு', practical: 'மதிப்பு மிக்க தொகுப்பு', popular: 'பிரீமியம் இல்லம்' },
+    tierNames: { basic: 'பேசிக் (Basic)', standard: 'ஸ்டாண்டர்ட் (Standard)', premium: 'பிரீமியம் (Premium)' },
     perSqft: 'ஒரு ச.அடிக்கு',
     groundTag: 'தரை தளம்',
     upperFloorsTag: '1–3வது தளங்கள்',

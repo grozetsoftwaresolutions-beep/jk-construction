@@ -1,10 +1,10 @@
 .section {
-  background:linear-gradient(145deg, #f3f8fb, var(--surface));
+  background:linear-gradient(145deg, #faf8f4, var(--surface));
   border-bottom:1px solid var(--border);
   text-align:center;
 }
 
-.section h2 em { color:var(--brand-red); font-style:normal; }
+.section h2 em { color:var(--brand-accent); font-style:normal; }
 
 .viewport {
   --gap:14px;

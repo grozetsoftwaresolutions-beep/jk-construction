@@ -1,5 +1,5 @@
 .heroBand {
-  background: linear-gradient(135deg, #081624 0%, #0f2942 65%, #163b5e 100%);
+  background: linear-gradient(135deg, #1e252a 0%, #2c353a 100%);
   color: #ffffff;
   padding-block: clamp(28px, 4vw, 52px);
 }
@@ -22,12 +22,12 @@
   flex-wrap: wrap;
   gap: 6px 10px;
   font-size: 0.88rem;
-  color: #b7cadb;
+  color: #e2dacb;
   margin-bottom: 16px;
 }
 
 .breadcrumb a {
-  color: #e6f0f8;
+  color: #f7f1e3;
   text-decoration: none;
 }
 
@@ -39,9 +39,9 @@
   display: inline-block;
   padding: 4px 12px;
   border-radius: 999px;
-  background: rgba(165, 39, 33, 0.25);
-  border: 1px solid rgba(255, 160, 150, 0.35);
-  color: #ffd7d2;
+  background: rgba(224, 176, 72, 0.25);
+  border: 1px solid rgba(224, 176, 72, 0.35);
+  color: #2c353a;
   font-size: 0.78rem;
   font-weight: 700;
   letter-spacing: 0.06em;
@@ -60,7 +60,7 @@
   margin: 0 0 22px;
   font-size: 1.08rem;
   line-height: 1.6;
-  color: #d6e4f0;
+  color: #e2dacb;
   max-width: 56ch;
 }
 
@@ -76,8 +76,8 @@
   gap: 8px;
   padding: 11px 20px;
   border-radius: 10px;
-  background: #a52721;
-  color: #ffffff;
+  background: #e0b048;
+  color: #1e252a;
   font-weight: 700;
   font-size: 0.95rem;
   text-decoration: none;
@@ -85,9 +85,9 @@
 }
 
 .primaryCta:hover {
-  background: #c2312a;
+  background: #f0d07a;
   transform: translateY(-2px);
-  box-shadow: 0 10px 24px rgba(165, 39, 33, 0.32);
+  box-shadow: 0 10px 24px rgba(133, 95, 16, 0.32);
 }
 
 .secondaryCta {
@@ -128,8 +128,8 @@
 }
 
 .gallerySection {
-  background: #f5f9fc;
-  border-bottom: 1px solid #dce8f1;
+  background: #faf8f4;
+  border-bottom: 1px solid #e2dacb;
   padding-block: clamp(32px, 4vw, 52px);
 }
 
@@ -139,13 +139,13 @@
   font-weight: 700;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #a52721;
+  color: #855f10;
 }
 
 .sectionHeading {
   margin: 0 0 20px;
   font-size: clamp(1.45rem, 2.4vw, 1.95rem);
-  color: #0b1b2b;
+  color: #2c353a;
 }
 
 .photoStrip {
@@ -163,23 +163,23 @@
 .photoCard {
   margin: 0;
   background: #ffffff;
-  border: 1px solid #d7e4ee;
+  border: 1px solid #e2dacb;
   border-radius: 14px;
   overflow: hidden;
-  box-shadow: 0 4px 14px rgba(12, 34, 56, 0.05);
+  box-shadow: 0 4px 14px rgba(44, 53, 58, 0.05);
   transition: transform 0.32s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.32s ease;
   animation: fadeUp 0.5s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
 .photoCard:hover {
   transform: translateY(-5px);
-  box-shadow: 0 18px 34px rgba(12, 34, 56, 0.12);
+  box-shadow: 0 18px 34px rgba(44, 53, 58, 0.12);
 }
 
 .photoWrap {
   aspect-ratio: 16 / 10;
   overflow: hidden;
-  background: #0d2236;
+  background: #e0b048;
 }
 
 .photoImg {
@@ -198,7 +198,7 @@
   padding: 12px 15px;
   font-size: 0.89rem;
   font-weight: 600;
-  color: #1c2f40;
+  color: #2c353a;
 }
 
 .detailSection {
@@ -225,21 +225,21 @@
 
 .proseCard {
   background: #ffffff;
-  border: 1px solid #dce8f1;
+  border: 1px solid #e2dacb;
   border-radius: 16px;
   padding: clamp(22px, 3vw, 32px);
-  box-shadow: 0 4px 16px rgba(12, 34, 56, 0.04);
+  box-shadow: 0 4px 16px rgba(44, 53, 58, 0.04);
 }
 
 .proseCard h2 {
   margin: 0 0 12px;
   font-size: 1.45rem;
-  color: #0b1b2b;
+  color: #2c353a;
 }
 
 .proseCard p {
   margin: 0 0 14px;
-  color: #34495a;
+  color: #565f65;
   line-height: 1.68;
   font-size: 0.98rem;
 }
@@ -267,33 +267,33 @@
   gap: 10px;
   padding: 14px;
   border-radius: 12px;
-  background: #f6fafd;
-  border: 1px solid #dfebf3;
+  background: #faf8f4;
+  border: 1px solid #f2ece0;
   transition: transform 0.25s ease, border-color 0.25s ease;
 }
 
 .deliverItem:hover {
   transform: translateY(-2px);
-  border-color: #b4cde0;
+  border-color: #e2dacb;
 }
 
 .deliverIcon {
   flex: 0 0 auto;
   margin-top: 2px;
-  color: #a52721;
+  color: #855f10;
 }
 
 .deliverItem strong {
   display: block;
   font-size: 0.94rem;
-  color: #0b1b2b;
+  color: #2c353a;
   margin-bottom: 3px;
 }
 
 .deliverItem span {
   font-size: 0.87rem;
   line-height: 1.48;
-  color: #4b5f70;
+  color: #565f65;
 }
 
 .stepsGrid {
@@ -313,13 +313,13 @@
   padding: 16px;
   border-radius: 12px;
   background: #ffffff;
-  border: 1px solid #d9e6ef;
+  border: 1px solid #e2dacb;
   transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
 }
 
 .stepBox:hover {
   transform: translateY(-3px);
-  box-shadow: 0 12px 24px rgba(12, 34, 56, 0.08);
+  box-shadow: 0 12px 24px rgba(44, 53, 58, 0.08);
 }
 
 .stepBadge {
@@ -328,8 +328,8 @@
   width: 28px;
   height: 28px;
   border-radius: 8px;
-  background: #081624;
-  color: #ffffff;
+  background: #1e252a;
+  color: #e0b048;
   font-size: 0.78rem;
   font-weight: 700;
   margin-bottom: 10px;
@@ -338,14 +338,14 @@
 .stepBox h3 {
   margin: 0 0 6px;
   font-size: 1rem;
-  color: #0b1b2b;
+  color: #2c353a;
 }
 
 .stepBox p {
   margin: 0;
   font-size: 0.88rem;
   line-height: 1.5;
-  color: #495d6e;
+  color: #565f65;
 }
 
 .sideColumn {
@@ -357,23 +357,23 @@
 
 .sidePanel {
   background: #ffffff;
-  border: 1px solid #d7e4ee;
+  border: 1px solid #e2dacb;
   border-radius: 16px;
   padding: 22px;
-  box-shadow: 0 8px 24px rgba(12, 34, 56, 0.06);
+  box-shadow: 0 8px 24px rgba(44, 53, 58, 0.06);
 }
 
 .sidePanel h2 {
   margin: 0 0 10px;
   font-size: 1.2rem;
-  color: #0b1b2b;
+  color: #2c353a;
 }
 
 .sidePanel p {
   margin: 0 0 14px;
   font-size: 0.93rem;
   line-height: 1.55;
-  color: #3f5364;
+  color: #565f65;
 }
 
 .checkList {
@@ -390,7 +390,7 @@
   gap: 8px;
   font-size: 0.89rem;
   line-height: 1.45;
-  color: #243747;
+  color: #2c353a;
 }
 
 .sideBtn {
@@ -401,16 +401,17 @@
   width: 100%;
   padding: 11px 16px;
   border-radius: 10px;
-  background: #a52721;
+  background: #1e252a;
   color: #ffffff;
   font-weight: 700;
   font-size: 0.94rem;
   text-decoration: none;
-  transition: background-color 0.2s ease, transform 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
 .sideBtn:hover {
-  background: #801d19;
+  background: #e0b048;
+  color: #1e252a;
   transform: translateY(-1px);
 }
 
@@ -421,7 +422,7 @@
   margin-top: 12px;
   font-size: 0.9rem;
   font-weight: 600;
-  color: #153b72;
+  color: #2c353a;
   text-decoration: none;
 }
 

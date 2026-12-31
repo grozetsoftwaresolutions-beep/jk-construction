@@ -1,6 +1,6 @@
-.section :global(.eyebrow) { color:var(--brand-red); margin-bottom:8px; }
+.section :global(.eyebrow) { color:var(--brand-accent); margin-bottom:8px; }
 .section h2 { max-width:25ch; }
-.section h2 em { color:var(--brand-red); font-style:normal; }
+.section h2 em { color:var(--brand-accent); font-style:normal; }
 
 .grid {
   display:grid;
@@ -32,11 +32,11 @@
   border-radius:8px;
   background:var(--surface);
   color:var(--navy);
-  box-shadow:0 3px 12px #14243a25;
+  box-shadow:0 3px 12px #2c353a25;
   font-size:.85rem;
   font-weight:800;
 }
-.photo figcaption span { display:block; color:var(--brand-red); font-size:.72rem; font-weight:800; }
+.photo figcaption span { display:block; color:var(--brand-accent); font-size:.72rem; font-weight:800; }
 
 @media (min-width:761px) {
   .section:global(.section) { padding-block:clamp(24px,4vh,44px); }

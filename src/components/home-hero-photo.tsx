@@ -5,15 +5,15 @@ import { mediaSrc } from '@/lib/paths';
 import type { PublicImage } from '@/lib/media';
 import styles from './home-hero-photo.module.css';
 
-export const desktopHero = '/images/home-panorama-hero.webp';
-const desktopVariants = '/images/home-panorama-hero-1280.webp 1280w, ' + desktopHero + ' 1920w';
+export const desktopHero = '/images/hero-desktop-1.webp';
+const desktopVariants = '/images/hero-desktop-1-1280.webp 1280w, ' + desktopHero + ' 1672w';
 const mobileHeroFirst = '/images/hero-mobile-1.jpg';
 
 const extraSlides = [
-  { src: '/images/hero-villa-4.webp', mobileSrc: '/images/hero-mobile-2.jpg', alt: 'Contemporary two-storey tropical residence with landscaped courtyard' },
-  { src: '/images/hero-villa-5.webp', mobileSrc: '/images/hero-mobile-3.jpg', alt: 'Warmly lit tropical home surrounded by coconut palms at twilight' },
-  { src: '/images/hero-villa-6.webp', mobileSrc: '/images/hero-mobile-4.jpg', alt: 'Modern tropical home with sloped roof and covered carport' },
-  { src: '/images/hero-villa-7.webp', mobileSrc: '/images/hero-mobile-1.jpg', alt: 'Modern white stone two-storey villa illuminated at twilight' },
+  { src: '/images/hero-desktop-2.webp?v=2', mobileSrc: '/images/hero-mobile-2.jpg', alt: 'Warmly illuminated two-storey residence framed by trees and lawn at sunset', position: '60% 0%' },
+  { src: '/images/hero-desktop-3.webp?v=2', mobileSrc: '/images/hero-mobile-3.jpg', alt: 'Stone-clad cottage residence with glass conservatory and garden seating at dusk', position: '60% 58%' },
+  { src: '/images/hero-desktop-4.webp?v=2', mobileSrc: '/images/hero-mobile-4.jpg', alt: 'Contemporary hip-roof villa with warm soffit lighting and paved courtyard at twilight', position: '58% 82%', shiftRight: '8%' },
+  { src: '/images/hero-desktop-5.webp?v=2', mobileSrc: '/images/hero-mobile-1.jpg', alt: 'Modern two-storey tropical home surrounded by palms and garden lighting at dusk', position: '62% 58%' },
 ];
 
 export function HomeHeroPhoto({ image }: { image?: PublicImage }) {
@@ -63,12 +63,13 @@ export function HomeHeroPhoto({ image }: { image?: PublicImage }) {
               <img
                 src={slide.src}
                 sizes="100vw"
-              alt={slide.alt}
-              width={1920}
-              height={800}
-              loading="eager"
-              decoding="async"
-            />
+                alt={slide.alt}
+                width={1672}
+                height={941}
+                style={{ objectPosition: slide.position, ...('shiftRight' in slide && slide.shiftRight ? { marginLeft: slide.shiftRight } : {}) }}
+                loading="eager"
+                decoding="async"
+              />
             </picture>
           </div>
         );

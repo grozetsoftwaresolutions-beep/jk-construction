@@ -38,9 +38,9 @@ const topicDetails: Record<string, TopicDetail> = {
     ],
     checklist: ['Plot survey / FMB sketch & dimensions', 'Road width & facing direction', 'Number of floors & bedrooms needed', 'Parking & setback preferences'],
     gallery: [
-      { src: '/images/planning.webp', alt: 'Architectural floor plans and material samples', caption: 'Floor plan drafting & material coordination' },
-      { src: '/images/home-process/planning.webp', alt: 'Design team reviewing layout plans', caption: 'Space planning & circulation review' },
-      { src: '/images/construction/courtyard.webp', alt: 'Daylit residential courtyard home', caption: 'Daylight, shade & cross-ventilation' },
+      { src: '/images/jk-shared/planning.webp', alt: 'Architectural floor plans and material samples', caption: 'Floor plan drafting & material coordination' },
+      { src: '/images/jk-process/planning.webp', alt: 'Design team reviewing layout plans', caption: 'Space planning & circulation review' },
+      { src: '/images/jk-shared/courtyard.webp', alt: 'Daylit residential courtyard home', caption: 'Daylight, shade & cross-ventilation' },
     ],
   },
   'elevation-design': {
@@ -62,9 +62,9 @@ const topicDetails: Record<string, TopicDetail> = {
     ],
     checklist: ['Approved or draft floor plans', 'Preferred facade style references', 'Compound wall & gate requirements', 'Exterior material preferences'],
     gallery: [
-      { src: '/images/services/elevation-design.webp', alt: 'Modern architectural facade and glazing', caption: 'Clean facade proportions & glazing' },
-      { src: '/images/construction/finished-house.webp', alt: 'Completed residential elevation with tiled roof', caption: 'Balanced roofline & veranda detailing' },
-      { src: '/images/construction/finishes.webp', alt: 'Exterior stone and timber finish palette', caption: 'Material & texture coordination' },
+      { src: '/images/jk-shared/elevation.webp', alt: 'Modern architectural facade and glazing', caption: 'Clean facade proportions & glazing' },
+      { src: '/images/jk-shared/finished-house.webp', alt: 'Completed residential elevation with tiled roof', caption: 'Balanced roofline & veranda detailing' },
+      { src: '/images/jk-shared/finishes.webp', alt: 'Exterior stone and timber finish palette', caption: 'Material & texture coordination' },
     ],
   },
   'estimation-budgeting': {
@@ -86,9 +86,9 @@ const topicDetails: Record<string, TopicDetail> = {
     ],
     checklist: ['Proposed built-up area per floor', 'Draft floor plans (if available)', 'Preferred package or material tier', 'External works (sump, compound, gate)'],
     gallery: [
-      { src: '/images/home-process/planning.webp', alt: 'Construction cost planning and drawings', caption: 'Built-up area & scope review' },
-      { src: '/images/planning.webp', alt: 'Material samples and architectural plans', caption: 'Material grade & finish comparison' },
-      { src: '/images/home-process/construction.webp', alt: 'Active residential construction stage', caption: 'Stage-wise milestone budgeting' },
+      { src: '/images/jk-process/planning.webp', alt: 'Construction cost planning and drawings', caption: 'Built-up area & scope review' },
+      { src: '/images/jk-shared/planning.webp', alt: 'Material samples and architectural plans', caption: 'Material grade & finish comparison' },
+      { src: '/images/jk-process/construction.webp', alt: 'Active residential construction stage', caption: 'Stage-wise milestone budgeting' },
     ],
   },
   'building-plan-approval': {
@@ -110,9 +110,9 @@ const topicDetails: Record<string, TopicDetail> = {
     ],
     checklist: ['Plot locality & local body name', 'Exact plot measurements & road width', 'Draft or proposed floor plan', 'Keep original deeds off public forms'],
     gallery: [
-      { src: '/images/home-process/consultation.webp', alt: 'Project consultation and approval checklist', caption: 'Authority checklist & scope review' },
-      { src: '/images/planning.webp', alt: 'Architectural drawings prepared for review', caption: 'Engineer-reviewed drawing sets' },
-      { src: '/images/about-engineering-site.webp', alt: 'Engineers reviewing site drawings', caption: 'Site verification & coordination' },
+      { src: '/images/jk-process/consultation.webp', alt: 'Project consultation and approval checklist', caption: 'Authority checklist & scope review' },
+      { src: '/images/jk-shared/planning.webp', alt: 'Architectural drawings prepared for review', caption: 'Engineer-reviewed drawing sets' },
+      { src: '/images/jk-shared/about-site.webp', alt: 'Engineers reviewing site drawings', caption: 'Site verification & coordination' },
     ],
   },
   'structural-design': {
@@ -134,21 +134,21 @@ const topicDetails: Record<string, TopicDetail> = {
     ],
     checklist: ['Architectural floor plans & sections', 'Soil test report (if available)', 'Number of current & future floors', 'Overhead tank / lift / terrace loads'],
     gallery: [
-      { src: '/images/construction/site-structure.webp', alt: 'Steel reinforcement and concrete formwork', caption: 'Column & slab reinforcement detailing' },
-      { src: '/images/construction/inspection.webp', alt: 'Civil engineers checking site drawings', caption: 'Pre-pour QA/QC inspection' },
-      { src: '/images/about-engineering-site.webp', alt: 'Engineering blueprint review on site', caption: 'Structural & architectural coordination' },
+      { src: '/images/construction/jk-structure.webp', alt: 'Steel reinforcement and concrete formwork', caption: 'Column & slab reinforcement detailing' },
+      { src: '/images/jk-shared/inspection.webp', alt: 'Civil engineers checking site drawings', caption: 'Pre-pour QA/QC inspection' },
+      { src: '/images/jk-shared/about-site.webp', alt: 'Engineering blueprint review on site', caption: 'Structural & architectural coordination' },
     ],
   },
   'total-contract': {
     overview: [
       'Our turnkey Total Contract service gives you a single accountable partner from excavation to key handover. We coordinate materials, skilled trades, site supervision, quality checks and milestone schedules under one written agreement.',
-      'You receive transparent stage updates, material brand verification and six months of post-completion maintenance support as outlined in our aftercare terms.',
+      'You receive transparent stage updates, material quality checks and dedicated post-handover support as agreed in your project terms.',
     ],
     focusPoints: [
       { title: 'Single-Point Accountability', detail: 'Materials, labour, machinery and site coordination managed under one contract.' },
       { title: 'Verified Material Brands', detail: 'Agreed cement, steel, brick, plumbing, electrical and finishing specifications.' },
       { title: 'QA/QC Stage Inspections', detail: 'Formwork, reinforcement, concrete curing, waterproofing and plumb checks.' },
-      { title: 'Post-Handover Support', detail: 'Structured handover checklist and 6-month maintenance support window.' },
+      { title: 'Post-Handover Support', detail: 'Structured handover checklist and dedicated support as agreed in your contract.' },
     ],
     workflow: [
       { title: 'Scope & Spec Agreement', detail: 'Lock drawings, material brands, exclusions, payment stages and timeline.' },
@@ -158,9 +158,9 @@ const topicDetails: Record<string, TopicDetail> = {
     ],
     checklist: ['Approved architectural & structural drawings', 'Target start month & completion timeline', 'Preferred package tier (material specs)', 'Site access & water/power availability'],
     gallery: [
-      { src: '/images/construction/finished-house.webp', alt: 'Completed turnkey residential home', caption: 'Turnkey residential delivery' },
-      { src: '/images/home-process/construction.webp', alt: 'Active building construction stage', caption: 'Managed site execution & curing' },
-      { src: '/images/home-process/handover.webp', alt: 'Project completion and home handover', caption: 'Snag-checked key handover' },
+      { src: '/images/jk-shared/finished-house.webp', alt: 'Completed turnkey residential home', caption: 'Turnkey residential delivery' },
+      { src: '/images/jk-process/construction.webp', alt: 'Active building construction stage', caption: 'Managed site execution & curing' },
+      { src: '/images/jk-process/handover.webp', alt: 'Project completion and home handover', caption: 'Snag-checked key handover' },
     ],
   },
   'labour-contract': {
@@ -182,9 +182,9 @@ const topicDetails: Record<string, TopicDetail> = {
     ],
     checklist: ['Working architectural & structural drawings', 'List of owner-supplied materials & tools', 'Expected mobilisation date', 'Site water & temporary power status'],
     gallery: [
-      { src: '/images/construction/brickwork.webp', alt: 'Brick masonry work in progress', caption: 'Skilled masonry & wall alignment' },
-      { src: '/images/construction/site-structure.webp', alt: 'Reinforcement and formwork crew', caption: 'Shuttering & bar-bending teams' },
-      { src: '/images/home-process/quality.webp', alt: 'Site quality and level check', caption: 'Milestone supervision & sign-off' },
+      { src: '/images/jk-shared/brickwork.webp', alt: 'Brick masonry work in progress', caption: 'Skilled masonry & wall alignment' },
+      { src: '/images/construction/jk-structure.webp', alt: 'Reinforcement and formwork crew', caption: 'Shuttering & bar-bending teams' },
+      { src: '/images/jk-process/quality.webp', alt: 'Site quality and level check', caption: 'Milestone supervision & sign-off' },
     ],
   },
   'commercial-construction': {
@@ -206,9 +206,9 @@ const topicDetails: Record<string, TopicDetail> = {
     ],
     checklist: ['Business type & floor-wise usage', 'Site dimensions & main-road frontage', 'Parking, lift & power load needs', 'Target launch timeline'],
     gallery: [
-      { src: '/images/services/commercial-construction.webp', alt: 'Modern commercial building exterior', caption: 'Commercial facade & structural span' },
-      { src: '/images/construction/site-structure.webp', alt: 'Multi-storey RCC structural framing', caption: 'Heavy-duty RCC framing' },
-      { src: '/images/construction/inspection.webp', alt: 'Engineers reviewing commercial drawings', caption: 'MEP & quality coordination' },
+      { src: '/images/jk-shared/commercial.webp', alt: 'Modern commercial building exterior', caption: 'Commercial facade & structural span' },
+      { src: '/images/construction/jk-structure.webp', alt: 'Multi-storey RCC structural framing', caption: 'Heavy-duty RCC framing' },
+      { src: '/images/jk-shared/inspection.webp', alt: 'Engineers reviewing commercial drawings', caption: 'MEP & quality coordination' },
     ],
   },
   'civil-engineering-consulting': {
@@ -230,9 +230,9 @@ const topicDetails: Record<string, TopicDetail> = {
     ],
     checklist: ['Clear description of the technical question', 'Site location & building age', 'Existing drawings or photos', 'Urgency or upcoming work milestone'],
     gallery: [
-      { src: '/images/about-engineering-site.webp', alt: 'Civil engineers reviewing site plans', caption: 'On-site engineering evaluation' },
-      { src: '/images/construction/inspection.webp', alt: 'QA/QC inspection on site', caption: 'Quality & structural audit' },
-      { src: '/images/home-process/survey.webp', alt: 'Site survey and measurement check', caption: 'Feasibility & site diagnostics' },
+      { src: '/images/jk-shared/about-site.webp', alt: 'Civil engineers reviewing site plans', caption: 'On-site engineering evaluation' },
+      { src: '/images/jk-shared/inspection.webp', alt: 'QA/QC inspection on site', caption: 'Quality & structural audit' },
+      { src: '/images/jk-process/survey.webp', alt: 'Site survey and measurement check', caption: 'Feasibility & site diagnostics' },
     ],
   },
   'renovation-repairs': {
@@ -254,9 +254,9 @@ const topicDetails: Record<string, TopicDetail> = {
     ],
     checklist: ['Building age & construction type', 'Photos of cracks, leaks or areas to upgrade', 'Whether the home is occupied', 'Desired layout or finish changes'],
     gallery: [
-      { src: '/images/home-process/quality.webp', alt: 'Inspection of existing building finishes', caption: 'Existing condition & quality check' },
-      { src: '/images/construction/brickwork.webp', alt: 'Masonry repair and wall reconstruction', caption: 'Masonry & structural repairs' },
-      { src: '/images/construction/finishes.webp', alt: 'Refreshed interior and surface finishes', caption: 'Waterproofing & surface renewal' },
+      { src: '/images/jk-process/quality.webp', alt: 'Inspection of existing building finishes', caption: 'Existing condition & quality check' },
+      { src: '/images/jk-shared/brickwork.webp', alt: 'Masonry repair and wall reconstruction', caption: 'Masonry & structural repairs' },
+      { src: '/images/jk-shared/finishes.webp', alt: 'Refreshed interior and surface finishes', caption: 'Waterproofing & surface renewal' },
     ],
   },
   'interior-exterior-finishing': {
@@ -278,9 +278,9 @@ const topicDetails: Record<string, TopicDetail> = {
     ],
     checklist: ['Current site stage (plastered / bare shell)', 'Rooms or exterior elevations in scope', 'Reference photos of preferred finishes', 'Whether materials are owner-supplied'],
     gallery: [
-      { src: '/images/construction/finishes.webp', alt: 'Timber and stone finish materials', caption: 'Curated timber, stone & tile finishes' },
-      { src: '/images/construction/finished-house.webp', alt: 'Crisp exterior paint and roof finish', caption: 'Weather-ready exterior finishing' },
-      { src: '/images/construction/courtyard.webp', alt: 'Finished courtyard living space', caption: 'Indoor-outdoor finish harmony' },
+      { src: '/images/jk-shared/finishes.webp', alt: 'Timber and stone finish materials', caption: 'Curated timber, stone & tile finishes' },
+      { src: '/images/jk-shared/finished-house.webp', alt: 'Crisp exterior paint and roof finish', caption: 'Weather-ready exterior finishing' },
+      { src: '/images/jk-shared/courtyard.webp', alt: 'Finished courtyard living space', caption: 'Indoor-outdoor finish harmony' },
     ],
   },
   'sustainable-construction': {
@@ -302,9 +302,9 @@ const topicDetails: Record<string, TopicDetail> = {
     ],
     checklist: ['Plot facing & surrounding building heights', 'Target solar kW or backup goals', 'Interest in rainwater harvesting', 'Roof usage preferences (terrace garden / utility)'],
     gallery: [
-      { src: '/images/services/sustainable-construction.webp', alt: 'Rooftop solar panels on residential home', caption: 'Rooftop solar integration planning' },
-      { src: '/images/construction/courtyard.webp', alt: 'Shaded ventilated courtyard home', caption: 'Passive cooling & natural daylight' },
-      { src: '/images/planning.webp', alt: 'Sustainable material and layout planning', caption: 'Climate-responsive material selection' },
+      { src: '/images/jk-shared/sustainable.webp', alt: 'Rooftop solar panels on residential home', caption: 'Rooftop solar integration planning' },
+      { src: '/images/jk-shared/courtyard.webp', alt: 'Shaded ventilated courtyard home', caption: 'Passive cooling & natural daylight' },
+      { src: '/images/jk-shared/planning.webp', alt: 'Sustainable material and layout planning', caption: 'Climate-responsive material selection' },
     ],
   },
 };
@@ -327,7 +327,7 @@ export function ServiceDetailShowcase({
   children?: ReactNode;
 }) {
   const heroPhoto = servicePhotos[service.slug] ?? {
-    src: '/images/construction/site-structure.webp',
+    src: '/images/construction/jk-structure.webp',
     alt: service.title,
   };
   const detail = topicDetails[service.slug] ?? {
@@ -340,8 +340,8 @@ export function ServiceDetailShowcase({
     checklist: [service.inputs],
     gallery: [
       { src: heroPhoto.src, alt: heroPhoto.alt, caption: service.title },
-      { src: '/images/construction/inspection.webp', alt: 'Quality check on site', caption: 'Site review & quality assurance' },
-      { src: '/images/home-process/handover.webp', alt: 'Completed handover', caption: 'Structured delivery & handover' },
+      { src: '/images/jk-shared/inspection.webp', alt: 'Quality check on site', caption: 'Site review & quality assurance' },
+      { src: '/images/jk-process/handover.webp', alt: 'Completed handover', caption: 'Structured delivery & handover' },
     ],
   };
 

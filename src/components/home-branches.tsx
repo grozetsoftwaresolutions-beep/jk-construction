@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { ExternalLink, MapPin } from 'lucide-react';
 import styles from './home-branches.module.css';
 
-const OFFICE_MAPS_URL = 'https://www.google.com/maps/search/?api=1&query=Keela+Salai+Main+Road+AJ+Complex+Thirubuvanam+612103+Thanjavur+Tamil+Nadu';
+const OFFICE_MAPS_URL = 'https://www.google.com/maps?q=10.990082740783691,79.43853759765625&z=17&hl=en';
 
 export function HomeBranches() {
   return (
@@ -11,7 +11,7 @@ export function HomeBranches() {
         <div className={styles.header}>
           <div>
             <p className={styles.eyebrow}>Our Office</p>
-            <h2 id="home-branches-title">Visit JK Construction &amp; Promoters in Thirubuvanam</h2>
+            <h2 id="home-branches-title">Find us in Thirubuvanam</h2>
             <p>Meet our civil engineering team at our office in Thirubuvanam, Thanjavur Dt.</p>
           </div>
           <Link className="text-link" href="/contact">View contact options</Link>
@@ -57,12 +57,11 @@ export function HomeBranches() {
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
-              src="/images/jk-construction-logo.png"
-              alt="JK Construction & Promoters — Thirubuvanam, Thanjavur Dt"
+              src="/images/jk-office-map.webp"
+              alt="Satellite map showing JK Construction & Promoters office in Thirubuvanam, Thanjavur Dt"
               className={styles.mapImg}
-              width={512}
-              height={512}
-              style={{ objectFit: 'contain', background: '#ffffff', padding: '24px' }}
+              width={900}
+              height={540}
               loading="lazy"
               decoding="async"
             />

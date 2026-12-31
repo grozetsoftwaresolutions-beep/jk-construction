@@ -1,16 +1,19 @@
 const photos = {
-  planning: {src:'/images/planning.webp',alt:'Architectural floor plans beside timber and stone samples',caption:'Drawings and material planning'},
-  structure: {src:'/images/construction/site-structure.webp',alt:'Steel reinforcement and formwork at a concrete construction site',caption:'Reinforcement and concrete work'},
-  brickwork: {src:'/images/construction/brickwork.webp',alt:'Brick masonry in progress on a building site',caption:'Masonry and wall construction'},
-  inspection: {src:'/images/construction/inspection.webp',alt:'Civil engineering professionals reviewing drawings on a construction site',caption:'Site review and quality checks'},
-  finishes: {src:'/images/construction/finishes.webp',alt:'Close-up of timber and stone finishes on a residential site',caption:'Materials and finishing details'},
-  finishedHouse: {src:'/images/construction/finished-house.webp',alt:'White house with a dark tiled roof and palm trees in the front garden',caption:'Materials and finishing details'},
-  courtyard: {src:'/images/construction/courtyard.webp',alt:'Contemporary South Indian home with a shaded, planted courtyard',caption:'Daylight, shade and ventilation'},
+  planning: {src:'/images/jk-shared/planning.webp',alt:'Architectural floor plans beside timber and stone samples',caption:'Drawings and material planning'},
+  structure: {src:'/images/construction/jk-structure.webp',alt:'Engineers inspecting steel reinforcement and concrete slab work at a construction site',caption:'Reinforcement and concrete work'},
+  brickwork: {src:'/images/jk-shared/brickwork.webp',alt:'Brick masonry in progress on a building site',caption:'Masonry and wall construction'},
+  inspection: {src:'/images/jk-shared/inspection.webp',alt:'Civil engineering professionals reviewing drawings on a construction site',caption:'Site review and quality checks'},
+  finishes: {src:'/images/jk-shared/finishes.webp',alt:'Modern residential interior and stone finishing details',caption:'Materials and finishing details'},
+  finishedHouse: {src:'/images/jk-shared/finished-house.webp',alt:'Completed modern residential villa with landscaped front yard',caption:'Materials and finishing details'},
+  courtyard: {src:'/images/jk-shared/courtyard.webp',alt:'Contemporary home with a shaded, planted courtyard',caption:'Daylight, shade and ventilation'},
+  jkStructure: {src:'/images/construction/jk-structure.webp',alt:'Engineers inspecting steel reinforcement and concrete slab work at a construction site',caption:'Reinforcement and concrete work'},
+  jkInspection: {src:'/images/construction/jk-inspection.webp',alt:'Architect reviewing detailed building drawings with a scale ruler',caption:'Site review and quality checks'},
+  jkFinishes: {src:'/images/construction/jk-finishes.webp',alt:'Modern residential interior with timber wall, stone accent and clean finishing details',caption:'Materials and finishing details'},
 } as const;
 
 type Photo = keyof typeof photos;
 const stories = {
-  home: {title:'From drawing board to building site', sequence:['structure','inspection','finishedHouse']},
+  home: {title:'From concept to finished structure', sequence:['jkStructure','jkInspection','jkFinishes']},
   about: {title:'Engineering on site', sequence:['inspection','structure','brickwork']},
   design: {title:'Planning and detailing', sequence:['planning','courtyard','finishes']},
   structure: {title:'From drawings to structure', sequence:['structure','inspection','brickwork']},

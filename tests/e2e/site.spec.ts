@@ -153,17 +153,17 @@ test('planning packages generate an estimate at mobile width before rates are pu
   await expect(page.getByText('1,400 sq.ft',{exact:true})).toBeVisible();
   await page.getByRole('button',{name:/^Continue to /}).click();
   const packages=page.getByRole('group',{name:'Residential planning packages'});
-  await expect(packages.getByRole('radio')).toHaveCount(2);
-  for(const [tier,rate] of [['Standard','2,500'],['Premium','3,000']]) {
+  await expect(packages.getByRole('radio')).toHaveCount(3);
+  for(const [tier,rate] of [['Basic','2,400'],['Standard','2,500'],['Premium','2,600']]) {
     await expect(packages.getByRole('radio',{name:new RegExp(tier+'.*'+rate)})).toBeVisible();
   }
-  await packages.getByRole('radio',{name:/Premium.*3,000/}).check();
+  await packages.getByRole('radio',{name:/Premium.*2,600/}).check();
   await expect(packages.getByRole('group',{name:'Specification groups'})).toHaveCount(1);
-  await expect(packages.getByText('Allow more room in your budget for upgraded flooring, refined interior details and a wider choice of kitchen and bathroom fixtures.')).toBeVisible();
+  await expect(packages.getByText('Premium Home Construction Package')).toBeVisible();
   await page.getByRole('button',{name:'Continue to extras'}).click();
   const extras=page.locator('.extras-grid');
   await expect(extras.getByRole('checkbox')).toHaveCount(6);
-  await extras.getByRole('checkbox',{name:/Headroom.*6,00,000/}).check();
+  await extras.getByRole('checkbox',{name:/Headroom.*4,40,000/}).check();
   await extras.getByRole('checkbox',{name:/Concrete Tank.*55/}).check();
   await extras.getByRole('spinbutton',{name:/Concrete Tank quantity/}).fill('1000');
   await page.getByRole('button',{name:'Continue to your details'}).click();
@@ -182,6 +182,6 @@ test('planning packages generate an estimate at mobile width before rates are pu
     document.dispatchEvent(new Event('visibilitychange'));
   });
   await expect(page.getByRole('heading',{name:'Your construction estimate'})).toBeVisible();
-  await expect(page.locator('.estimate-total > strong')).toContainText('48,55,000');
+  await expect(page.locator('.estimate-total > strong')).toContainText('41,35,000');
 
 });
